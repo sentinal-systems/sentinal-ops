@@ -98,5 +98,25 @@
     "artifacts": [],
     "next_gate": "Decide if node-graph UX belongs in ShowControl matrix UI.",
     "doctrine_notes": []
+  },
+  {
+    "id": "claritybox",
+    "name": "TheBox / ClarityBox",
+    "lane": "pipeline",
+    "cluster": "show-control",
+    "state": "r-d",
+    "maturity": 2,
+    "summary": "Audio-routing box project — AUDIO_ROUTING + BUILD_COMPATIBILITY docs; three sibling trees (TheClarityBox-main, 256-62-thebox-clarity box, 256-62-TheBox-main).",
+    "local_path": "D:\\Home Projects\\TheClarityBox-main",
+    "repos": {"dev": null, "public": null, "sdk": null},
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "Dedupe three sibling trees; adjudicate vs ShowControl matrix overlap.",
+    "doctrine_notes": ["three sibling copies in D:\\Home Projects — canonical tree needs declaring"]
   }
 ]

@@ -3,13 +3,20 @@
 const LANES = ['product', 'pipeline', 'infra', 'private-rd', 'archived'];
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
+let lastCheck = null; // result of the last RUN DOCTRINE CHECK invocation
+
 async function refresh() {
   const st = await ops.getState();
   const { entities, queue, status, ledgerBodies, proposals } = st;
 
-  document.getElementById('meta').textContent = status
-    ? `${status.generated_utc} · ${status.entities} entities · ${status.violations} violations · ${status.unverifiable} unverifiable`
-    : 'no status.json — run a doctrine check';
+  const metaEl = document.getElementById('meta');
+  if (status) {
+    metaEl.textContent = `${status.generated_utc} · ${status.entities} entities · ${status.violations} violations · ${status.unverifiable} unverifiable`;
+  } else if (lastCheck && !lastCheck.ok) {
+    metaEl.textContent = `check failed to run: ${lastCheck.stderr || 'exit ' + lastCheck.code}`;
+  } else {
+    metaEl.textContent = 'no status.json — run a doctrine check';
+  }
 
   const fx = document.getElementById('findings');
   fx.innerHTML = (status?.findings || [])
@@ -58,8 +65,15 @@ async function refresh() {
 }
 
 document.getElementById('runCheck').onclick = async () => {
-  document.getElementById('meta').textContent = 'running doctrine check…';
-  await ops.runCheck();
+  const metaEl = document.getElementById('meta');
+  metaEl.textContent = 'running doctrine check…';
+  lastCheck = await ops.runCheck();
+  if (lastCheck.ok) {
+    metaEl.textContent = `check exit ${lastCheck.code} — refreshing…`;
+  } else {
+    metaEl.textContent = `check failed: ${(lastCheck.stderr || '').split('\n')[0] || 'spawn error'}`;
+    return; // surface the error; don't mask it with stale state
+  }
   refresh();
 };
 refresh();

@@ -99,5 +99,25 @@
     "artifacts": [],
     "next_gate": "Near-product: accessibility niche; decide ship vs fold into AI lane learnings.",
     "doctrine_notes": []
+  },
+  {
+    "id": "codesurfer-mobileide",
+    "name": "CodeSurfer MobileIDE",
+    "lane": "pipeline",
+    "cluster": "local-ai",
+    "state": "r-d",
+    "maturity": 2,
+    "summary": "Mobile IDE with local Qwen Coder integration — AI-assisted coding on-device. Two trees: E:\\CodeSurfer-MobileIDE (remote) and E:\\codesurfer_mobile (dup?).",
+    "local_path": "E:\\CodeSurfer-MobileIDE",
+    "repos": {"dev": "CodeSurfer-MobileIDE", "public": null, "sdk": null},
+    "contracts_out": [],
+    "contracts_in": ["ollama-local"],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "Dedupe the two trees (codesurfer_mobile has no remote); adjudicate product vs tooling.",
+    "doctrine_notes": ["duplicate tree E:\\codesurfer_mobile — needs merge-or-delete adjudication"]
   }
 ]

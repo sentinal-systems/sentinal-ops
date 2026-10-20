@@ -9,7 +9,11 @@ const path = require('path');
 const REPO = path.resolve(__dirname, '..');
 
 function loadJson(p, fallback) {
-  try { return JSON.parse(fs.readFileSync(p, 'utf8')); }
+  // PowerShell's Set-Content -Encoding UTF8 writes a BOM (\uFEFF);
+  // JSON.parse throws on it, so strip it here — PS-written files
+  // (status.json, proposal merges) must read the same as plain UTF-8.
+  try { return JSON.parse(fs.readFileSync(p, 'utf8').replace(/^\uFEFF/, '')); }
+
   catch { return fallback; }
 }
 
@@ -43,10 +47,19 @@ function collectState() {
 function listDir(d) { try { return fs.readdirSync(d).filter(n => n.endsWith('.json')); } catch { return []; } }
 
 function runCheck(apply) {
-  const args = [path.join(REPO, 'checks', 'Invoke-DoctrineCheck.ps1'), '-RepoRoot', REPO];
+  const script = path.join(REPO, 'checks', 'Invoke-DoctrineCheck.ps1');
+  const args = ['-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', script, '-RepoRoot', REPO];
   return new Promise(resolve => {
-    execFile('powershell', ['-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', ...args],
-      { cwd: REPO }, (err, stdout, stderr) => resolve({ ok: !err, stdout, stderr }));
+    execFile('powershell', args, { cwd: REPO, timeout: 120000 }, (err, stdout, stderr) => {
+      // Exit 1 = doctrine violations found (still a valid run); spawn
+      // errors are the true failure — report distinctly.
+      resolve({
+        spawned: true,
+        code: err ? err.code : 0,
+        ok: !err || typeof err.code === 'number',
+        stdout, stderr: stderr || (err && typeof err.code !== 'number' ? String(err) : ''),
+      });
+    });
   });
 }
 

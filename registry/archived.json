@@ -6,7 +6,7 @@
     "cluster": null,
     "state": "archived",
     "maturity": 1,
-    "summary": "AudioVisualizer, gpu_audio_visualizer, NEWAudioVisuliser, windsurf-project (JUCE/C++), StageSim* — superseded by RTX AV v2. Mine for algorithms; never resurrect.",
+    "summary": "AudioVisualizer, gpu_audio_visualizer, NEWAudioVisuliser, windsurf-project (JUCE/C++), StageSim* (CascadeProjects); E:\\AudioVisualizer, E:\\CascadeProjects\\NEWAudioVisuliser, D:\\Home Projects\\audio visulizer — superseded by RTX AV v2. Mine for algorithms; never resurrect.",
     "local_path": "C:\\Users\\htsou\\CascadeProjects",
     "repos": {"dev": null, "public": null, "sdk": null},
     "contracts_out": [],
@@ -26,7 +26,7 @@
     "cluster": null,
     "state": "archived",
     "maturity": 1,
-    "summary": "windsurf-project-2..8, art-app, garden-companion, vegas-sphere-experience, NrS, ai-portal, MedievalToModern, hydro-tycoon, SettlementBuilder, skull-kid-modern, cnc_game, sh1mtbtw — parked experiments.",
+    "summary": "windsurf-project-2..8, art-app, garden-companion, vegas-sphere-experience, ai-portal, MedievalToModern, hydro-tycoon, SettlementBuilder, skull-kid-modern, cnc_game (CascadeProjects); windsurf-project + -1..6 (E:/D: CascadeProjects), SphereVegas, 007 First Light, GMA, Cascade, osint-worksation stale-clone (E:); worldview, mct, pcview, FileConverter, MyVTOL, Visentrix website (D:\\Home Projects) — parked/unadjudicated experiments.",
     "local_path": "C:\\Users\\htsou\\CascadeProjects",
     "repos": {"dev": null, "public": null, "sdk": null},
     "contracts_out": [],
@@ -36,7 +36,7 @@
     "releases": [],
     "priority": 3,
     "artifacts": [],
-    "next_gate": "none",
-    "doctrine_notes": []
+    "next_gate": "Adjudicate leftovers — worldview, mct, pcview, FileConverter, MyVTOL, SphereVegas, 007 First Light may still be alive; operator call on keep-vs-archive.",
+    "doctrine_notes": ["listed from directory survey without per-project adjudication — operator review needed"]
   }
 ]

@@ -29,9 +29,15 @@ convention is.**
 | Root | Contents | Rule |
 |---|---|---|
 | `C:\Users\htsou\CascadeProjects\` | **All project working trees.** One dir per project. No nested second homes. | The project root. |
-| `E:\` | Large/canonical trees: `osint-sentinel-workstation`, public repo checkouts (`RTX-Audio-Visualizer-OP`, `-SDK`) | Only for trees too big or too official for the projects root. |
+| `E:\CascadeProjects\` | Second project root — holds the `NameGuard`/`NameGuard-OP`/`NameGuard-SDK` trio, `NrS`, `sh1mtbtw`, windsurf spikes | Same rules as the C: root. |
+| `E:\` | Large/canonical trees: `osint-sentinel-workstation`, `OSINT-Sentinal-Workstation-OP`, `Sentinel-SDK`, public checkouts (`RTX-Audio-Visualizer-OP`, `-SDK`), `CodeSurfer-MobileIDE`, `SecureStream`, `osint-builds`, plus legacy loose dirs (`AudioVisualizer`, `Cascade`, `GMA`, `SphereVegas`, `007 First Light`, `osint-worksation` stale clone) | Only for trees too big or too official for the projects root. Loose dirs at root are legacy — new entries get a proper root. |
+| `E:\Cascade\` | `gMA2` (analysis), `homelab_ecosystem`, `storage-manager` | Legacy root — contents registered; no new dirs. |
+| `D:\Home Projects\` | **Third project root** — `Sentinal-Systems-website`, `TheClarityBox-main`, homelab dirs (`(HomeLab)*`, `HomeLabOrchstrator`), `diydropbox`, game/private dirs, assorted spikes | Same rules; `256-62-*` and duplicate ClarityBox trees pending dedupe. |
+| `D:\CascadeProjects\` | `windsurf-project` spike | Near-empty; do not grow — cascade work belongs in the C:/E: roots. |
 | `C:\Users\htsou\` | `homelab-tools`, `HomelabEcosystem`, `.osint-*` runtime dirs | Home-level infra only — never new projects. |
+| `Desktop\Sentinal-Doctrine\` + `Desktop\sentinal-systems-BIBLE\` | **The canon** — constitution, conventions, brand bridge. Upstream of `sentinal-ops\doctrine\`. | Holy documents. Edited rarely, never regenerated; queued for git-backed versioning. |
 | `Desktop\AV outbound\` | **Outbound staging** — files leaving the machine (releases for GitHub upload, docs for the VPS) | Ephemeral. Contents mirror a release; the source of truth stays in the repo. |
+| `E:\osint-builds\` | Build output drop for the workstation line | Generated output; existence registered, contents not tracked. |
 | `%LOCALAPPDATA%\<Product>\` | Runtime state: logs, `custom_modes/`, caches — per product | Generated data never enters the record; only its *existence* is registered. |
 
 If a fourth drive arrives, it gets a letter and a row here — not a
