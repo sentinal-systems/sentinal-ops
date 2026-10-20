@@ -4,3 +4,4 @@ console/out/
 console/dist/
 *.log
 status/status.json
+exports/

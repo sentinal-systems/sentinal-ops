@@ -77,4 +77,11 @@ document.getElementById('runCheck').onclick = async () => {
   refresh();
 };
 
+document.getElementById('exportBtn').onclick = async () => {
+  const metaEl = document.getElementById('meta');
+  metaEl.textContent = 'exporting…';
+  const r = await ops.exportReport();
+  metaEl.textContent = r.ok ? `exported → ${r.dir}` : `export failed: ${r.error}`;
+};
+
 refresh();

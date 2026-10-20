@@ -63,6 +63,47 @@ function runCheck(apply) {
   });
 }
 
+function exportReport() {
+  const st = collectState();
+  const ts = new Date().toISOString().replace(/[:.]/g, '-').slice(0, 19);
+  const dir = path.join(REPO, 'exports', ts);
+  fs.mkdirSync(dir, { recursive: true });
+
+  const s = st.status || {};
+  const lanes = {};
+  st.entities.forEach(e => { (lanes[e.lane] = lanes[e.lane] || []).push(e); });
+  const md = [
+    `# Sentinal Ops — export ${ts}`,
+    ``,
+    `entities: ${st.entities.length} | FAIL: ${(s.failures || []).length} | unverifiable: ${(s.unverifiable || []).length} | notes: ${(s.notes || []).length}`,
+    `checked: ${s.checked_utc || 'unknown'}`,
+    ``,
+    `## Lanes`,
+    ...Object.keys(lanes).sort().map(l => `- **${l}**: ${lanes[l].length}`),
+    ``,
+    `## Failures`,
+    ...((s.failures || []).length ? s.failures.map(f => `- [${f.rule}] ${f.entity}: ${f.detail || ''}`) : ['none']),
+    ``,
+    `## Unverifiable`,
+    ...((s.unverifiable || []).length ? s.unverifiable.map(u => `- ${u.entity || u}`) : ['none']),
+    ``,
+    `## Notes`,
+    ...((s.notes || []).length ? s.notes.map(n => `- ${n.entity || ''}: ${n.note || n}`) : ['none']),
+    ``,
+    `## Queue`,
+    ...((st.queue.queue || []).slice(0, 15).map((q, i) => `${i + 1}. ${q.item || q.id || q}`)),
+    ``,
+    `## Latest ledger`,
+    ...(st.ledgerBodies[0] ? [st.ledgerBodies[0].body] : ['none']),
+  ].join('\n');
+
+  fs.writeFileSync(path.join(dir, 'REPORT.md'), md, 'utf8');
+  fs.writeFileSync(path.join(dir, 'status.json'), JSON.stringify(s, null, 2), 'utf8');
+  fs.writeFileSync(path.join(dir, 'registry-snapshot.json'), JSON.stringify(st.entities, null, 2), 'utf8');
+  fs.writeFileSync(path.join(dir, 'queue.json'), JSON.stringify(st.queue, null, 2), 'utf8');
+  return { ok: true, dir };
+}
+
 app.whenReady().then(() => {
   const win = new BrowserWindow({
     width: 1500, height: 950,
@@ -76,3 +117,7 @@ app.whenReady().then(() => {
 
 ipcMain.handle('get-state', () => collectState());
 ipcMain.handle('run-check', () => runCheck(false));
+ipcMain.handle('export-report', () => {
+  try { return exportReport(); }
+  catch (e) { return { ok: false, error: String(e) }; }
+});
