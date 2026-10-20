@@ -1,6 +1,6 @@
 ﻿# SENTINAL SYSTEMS UK — Ops Dashboard
 
-_generated: 2026-10-20T12:51:06Z · 128 entities · 0 violations · 0 unverifiable_
+_generated: 2026-10-20T12:59:44Z · 128 entities · 0 violations · 0 unverifiable_
 
 ## PRODUCT
 
@@ -104,56 +104,56 @@ _generated: 2026-10-20T12:51:06Z · 128 entities · 0 violations · 0 unverifiab
 
 | Entity | State | Maturity | Ver | Next gate | Doctrine |
 |---|---|---|---|---|---|
-| windsurf-project-6 (E:) | archived | ★ | — | none | ok |
-| windsurf-project-5 (E:) | archived | ★ | — | none | ok |
-| windsurf-project-4 (E:) | archived | ★ | — | none | ok |
-| 007 First Light | archived | ★ | — | none | ok |
-| NrS (C: copy) | archived | ★ | — | none | ok |
-| windsurf-project (D:) | archived | ★ | — | none | ok |
-| cornish-coast | archived | ★ | — | none | ok |
-| age-estimation-prototype | archived | ★ | — | none | ok |
-| vegas-sphere-experience | archived | ★ | — | none | ok |
-| windsurf-project-3 (E:) | archived | ★ | — | none | ok |
-| windsurf-project-2 (E:) | archived | ★ | — | none | ok |
-| windsurf-project (E:) | archived | ★ | — | none | ok |
-| SphereVegas | archived | ★ | — | none | ok |
-| I'amTheOne | archived | ★ | — | none | ok |
-| Visentrix website | archived | ★ | — | none | ok |
-| MyVTOL | archived | ★ | — | none | ok |
-| readme | archived | ★ | — | none | ok |
-| build | archived | ★ | — | none | ok |
-| naudio1.10 | archived | ★ | — | none | ok |
 | worldview | archived | ★ | — | none | ok |
 | Cascade (E: root) | archived | ★ | — | none | ok |
 | GMA | archived | ★ | — | none | ok |
 | FileConverter | archived | ★ | — | none | ok |
 | pcview | archived | ★ | — | none | ok |
 | mct | archived | ★ | — | none | ok |
-|  | archived | ★ | — | none | ok |
-|  | archived | ★ | — | none | ok |
-|  | archived | ★ | — | none | ok |
-| windsurf-project-2 | archived | ★ | — | none | ok |
-| windsurf-project | archived | ★ | — | none | ok |
-|  | archived | ★ | — | none | ok |
-|  | archived | ★ | — | none | ok |
-| Assorted spikes | archived | ★ | — | Adjudicate leftovers — worldview, mct, pcview, FileConverter, MyVTOL, SphereV... | ok |
-| Audio visualizer predecessors | archived | ★ | — | none | ok |
-|  | archived | ★ | — | none | ok |
-|  | archived | ★ | — | none | ok |
-| AudioVisualizer (E:) | archived | ★ | — | none | ok |
-| windsurf-project-3 | archived | ★ | — | none | ok |
-| MedievalToModern | archived | ★ | — | none | ok |
-| hydro-tycoon | archived | ★ | — | none | ok |
-| garden-companion | archived | ★ | — | none | ok |
-| ai-portal | archived | ★ | — | none | ok |
-| skull-kid-modern | archived | ★ | — | none | ok |
-| SettlementBuilder | archived | ★ | — | none | ok |
+| windsurf-project (D:) | archived | ★ | — | none | ok |
+| windsurf-project-6 (E:) | archived | ★ | — | none | ok |
+| windsurf-project-5 (E:) | archived | ★ | — | none | ok |
+| SphereVegas | archived | ★ | — | none | ok |
+| 007 First Light | archived | ★ | — | none | ok |
+| NrS (C: copy) | archived | ★ | — | none | ok |
+| MyVTOL | archived | ★ | — | none | ok |
+| NEWAudioVisuliser (E:) | archived | ★ | — | none | ok |
+| NEWAudioVisuliser (C:) | archived | ★ | — | none | ok |
+| gpu_audio_visualizer | archived | ★ | — | none | ok |
+| StageSimWASAPI | archived | ★ | — | none | ok |
+| StageSimDecompiled | archived | ★ | — | none | ok |
+| audio visulizer (D:) | archived | ★ | — | none | ok |
+| naudio1.10 | archived | ★ | — | none | ok |
+| I'amTheOne | archived | ★ | — | none | ok |
+| Visentrix website | archived | ★ | — | none | ok |
+| AudioVisualizer (C:) | archived | ★ | — | none | ok |
+| readme | archived | ★ | — | none | ok |
+| build | archived | ★ | — | none | ok |
 | windsurf-project-6 | archived | ★ | — | none | ok |
 | windsurf-project-5 | archived | ★ | — | none | ok |
 | windsurf-project-4 | archived | ★ | — | none | ok |
 | art-app | archived | ★ | — | none | ok |
 | windsurf-project-8 | archived | ★ | — | none | ok |
 | windsurf-project-7 | archived | ★ | — | none | ok |
+| AudioVisualizer (E:) | archived | ★ | — | none | ok |
+| Assorted spikes | archived | ★ | — | Adjudicate leftovers — worldview, mct, pcview, FileConverter, MyVTOL, SphereV... | ok |
+| Audio visualizer predecessors | archived | ★ | — | none | ok |
+| windsurf-project-3 | archived | ★ | — | none | ok |
+| windsurf-project-2 | archived | ★ | — | none | ok |
+| windsurf-project | archived | ★ | — | none | ok |
+| garden-companion | archived | ★ | — | none | ok |
+| windsurf-project (E:) | archived | ★ | — | none | ok |
+| cornish-coast | archived | ★ | — | none | ok |
+| age-estimation-prototype | archived | ★ | — | none | ok |
+| windsurf-project-4 (E:) | archived | ★ | — | none | ok |
+| windsurf-project-3 (E:) | archived | ★ | — | none | ok |
+| windsurf-project-2 (E:) | archived | ★ | — | none | ok |
+| SettlementBuilder | archived | ★ | — | none | ok |
+| MedievalToModern | archived | ★ | — | none | ok |
+| hydro-tycoon | archived | ★ | — | none | ok |
+| vegas-sphere-experience | archived | ★ | — | none | ok |
+| ai-portal | archived | ★ | — | none | ok |
+| skull-kid-modern | archived | ★ | — | none | ok |
 
 ## QUEUE
 

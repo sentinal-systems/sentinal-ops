@@ -40,10 +40,13 @@ function Add-Finding([string]$entity, [string]$rule, [string]$level, [string]$ms
 
 # ---------- per-entity checks ----------
 foreach ($e in $entities) {
-  # fields-required
+  # fields-required — must exist AND be non-null/non-empty
   foreach ($p in $req) {
     if (-not $e.PSObject.Properties[$p]) { Add-Finding $e.id 'schema-required' 'fail' "missing field '$p'" }
+    elseif ($null -eq $e.$p -or $e.$p -eq '') { Add-Finding $e.id 'schema-required' 'fail' "field '$p' is null/empty" }
   }
+  # id must be a clean kebab slug
+  if ("$($e.id)" -match '\s') { Add-Finding $e.id 'schema-required' 'fail' "id contains whitespace" }
   # enum-valid
   foreach ($k in $enums.PSObject.Properties.Name) {
     $v = $e.$k
