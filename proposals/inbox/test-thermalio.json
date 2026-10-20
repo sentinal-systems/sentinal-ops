@@ -1,0 +1,1 @@
+{"proposer":"agent:devin","date":"2026-10-20","target":"thermalio","rationale":"Test of the proposal gate - verify well-formed next-gate changes validate and doctrine violations reject.","actions":[{"type":"set-next-gate","value":"Design review: standalone utility vs Workstation module - operator decision"},{"type":"set-priority","value":1}]}
