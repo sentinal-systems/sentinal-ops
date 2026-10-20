@@ -1,0 +1,79 @@
+{
+  "version": "0.1",
+  "rules": [
+    {
+      "id": "schema-required",
+      "scope": "entity",
+      "type": "fields-required",
+      "params": ["id", "name", "lane", "state", "maturity", "summary", "next_gate"],
+      "desc": "Every entity carries the required field set."
+    },
+    {
+      "id": "enum-valid",
+      "scope": "entity",
+      "type": "enum-valid",
+      "params": {
+        "lane": ["product", "pipeline", "r-d", "infra", "private-rd", "archived"],
+        "state": ["spike", "r-d", "pipeline", "product", "released", "archived"],
+        "cluster": ["show-control", "local-ai", "world-engine", "monitoring", "infra", "game-tooling"]
+      },
+      "desc": "Enum fields carry only declared values."
+    },
+    {
+      "id": "released-has-evidence",
+      "scope": "entity",
+      "type": "state-requires",
+      "params": { "state": "released", "requires": "releases" },
+      "desc": "state=released requires releases[] with a tag — claims need evidence."
+    },
+    {
+      "id": "product-has-home",
+      "scope": "entity",
+      "type": "state-requires-any",
+      "params": { "state": "product", "requiresAny": ["repos.dev", "local_path"] },
+      "desc": "state=product requires a declared dev repo or local path."
+    },
+    {
+      "id": "private-rd-never-public",
+      "scope": "entity",
+      "type": "field-equals",
+      "params": { "when": { "lane": "private-rd" }, "field": "public", "equals": false },
+      "desc": "private-rd entities must declare public:false — never projected publicly."
+    },
+    {
+      "id": "local-path-exists",
+      "scope": "entity",
+      "type": "path-exists",
+      "params": ["local_path"],
+      "desc": "Declared homes must exist — the scatter fix. Absent => unverifiable, not failed."
+    },
+    {
+      "id": "artifact-exists",
+      "scope": "entity",
+      "type": "path-exists",
+      "params": ["artifacts[].path"],
+      "desc": "Declared artifact paths must exist when verifiable locally."
+    },
+    {
+      "id": "unique-ids",
+      "scope": "registry",
+      "type": "unique",
+      "params": ["id"],
+      "desc": "Entity ids unique across all registry files."
+    },
+    {
+      "id": "endpoint-allowlist",
+      "scope": "entity",
+      "type": "claims-field-in",
+      "params": { "field": "claims.endpoints", "allowed_pattern": "^localhost|^127\\.0\\.0\\.1" },
+      "desc": "Declared endpoints may only be local — sovereignty check."
+    },
+    {
+      "id": "queue-refs-valid",
+      "scope": "registry",
+      "type": "refs-resolve",
+      "params": { "from": "queue.json", "to": "registry ids" },
+      "desc": "Every queue entry references a real entity id."
+    }
+  ]
+}

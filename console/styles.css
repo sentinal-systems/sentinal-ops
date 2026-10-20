@@ -1,0 +1,57 @@
+* { box-sizing: border-box; margin: 0; }
+body {
+  font: 13px/1.5 "Cascadia Code", Consolas, monospace;
+  background: #0a0d12; color: #c8d3e0; height: 100vh;
+  display: flex; flex-direction: column; overflow: hidden;
+}
+header {
+  display: flex; align-items: center; gap: 16px;
+  padding: 10px 16px; border-bottom: 1px solid #1d2733;
+}
+h1 { font-size: 15px; letter-spacing: 3px; color: #5fd4ff; }
+.meta { color: #6b7d93; font-size: 11px; flex: 1; }
+button {
+  background: #12202e; color: #5fd4ff; border: 1px solid #23405a;
+  padding: 6px 14px; font: inherit; cursor: pointer; letter-spacing: 1px;
+}
+button:hover { background: #1a3045; }
+.findings { max-height: 90px; overflow: auto; padding: 0 16px; }
+.findings .f { font-size: 11px; padding: 2px 0; }
+.findings .FAIL { color: #ff6b6b; }
+.findings .unverifiable { color: #f0b860; }
+.findings .note { color: #6b7d93; }
+main { flex: 1; display: flex; min-height: 0; }
+.board { flex: 1; display: flex; gap: 10px; padding: 12px; overflow-x: auto; }
+.lane { min-width: 300px; max-width: 320px; display: flex; flex-direction: column; }
+.lane h2 {
+  font-size: 11px; letter-spacing: 2px; color: #7ea4c4;
+  border-bottom: 1px solid #1d2733; padding-bottom: 6px; margin-bottom: 8px;
+}
+.lane .cards { overflow-y: auto; }
+.card {
+  background: #0e141d; border: 1px solid #1a2432; border-left: 3px solid #23405a;
+  padding: 8px 10px; margin-bottom: 8px;
+}
+.card.failing { border-left-color: #ff6b6b; }
+.card.unver { border-left-color: #f0b860; }
+.card .name { color: #e4eefb; font-weight: 600; }
+.card .sub { color: #6b7d93; font-size: 11px; }
+.card .gate { color: #8fa8c0; margin-top: 5px; font-size: 11px; }
+.card .gate b { color: #5fd4ff; font-weight: 400; }
+.card .tags { margin-top: 5px; display: flex; gap: 5px; flex-wrap: wrap; }
+.tag {
+  font-size: 10px; padding: 1px 6px; background: #12202e;
+  color: #7ea4c4; border: 1px solid #1a3045;
+}
+.tag.ver { color: #7de08a; }
+.tag.fail { color: #ff6b6b; border-color: #5a2323; }
+.rail {
+  width: 340px; border-left: 1px solid #1d2733; padding: 12px;
+  overflow-y: auto; display: flex; flex-direction: column; gap: 14px;
+}
+.rail h2 { font-size: 11px; letter-spacing: 2px; color: #7ea4c4; margin-bottom: 6px; }
+.rail ol { padding-left: 20px; }
+.rail li { margin-bottom: 6px; font-size: 12px; }
+.rail li b { color: #5fd4ff; font-weight: 400; }
+#ledgerList .le { margin-bottom: 6px; font-size: 11px; color: #8fa8c0; }
+#propList .p { font-size: 11px; color: #8fa8c0; }

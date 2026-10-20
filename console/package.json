@@ -1,0 +1,8 @@
+{
+  "name": "sentinal-ops-console",
+  "version": "0.1.0",
+  "description": "Sentinal Systems UK ops console — registry, doctrine checks, queue, ledger",
+  "main": "main.cjs",
+  "scripts": { "start": "electron ." },
+  "devDependencies": { "electron": "^33.0.0" }
+}

@@ -1,0 +1,183 @@
+﻿# Invoke-DoctrineCheck.ps1 — the engine.
+# Reads registry + RULES.json + queue, verifies what it can prove,
+# emits status\status.json + DASHBOARD.md. Honest degradation:
+# absent evidence = "unverifiable", never "failed" or "passed".
+# Usage:  pwsh/powershell -File checks\Invoke-DoctrineCheck.ps1 [-RepoRoot ..]
+[CmdletBinding()]
+param([string]$RepoRoot = (Split-Path -Parent $PSScriptRoot))
+
+$ErrorActionPreference = 'Stop'
+$statusDir = Join-Path $RepoRoot 'status'
+New-Item -ItemType Directory -Force $statusDir | Out-Null
+
+# ---------- load ----------
+$entities = @()
+$regFiles = Get-ChildItem (Join-Path $RepoRoot 'registry') -Filter '*.json' |
+            Where-Object Name -ne 'SCHEMA.md'
+foreach ($f in $regFiles) {
+  try { $entities += Get-Content $f.FullName -Raw -Encoding UTF8 | ConvertFrom-Json }
+  catch { Write-Warning "REGISTRY PARSE FAIL: $($f.Name): $_" }
+}
+$rules  = Get-Content (Join-Path $RepoRoot 'doctrine\RULES.json') -Raw -Encoding UTF8 | ConvertFrom-Json
+$queue  = Get-Content (Join-Path $RepoRoot 'queue.json') -Raw -Encoding UTF8 | ConvertFrom-Json
+
+$req    = ($rules.rules | Where-Object id -eq 'schema-required').params
+$enums  = ($rules.rules | Where-Object id -eq 'enum-valid').params
+$ids    = $entities | ForEach-Object id
+$findings = [System.Collections.Generic.List[object]]::new()
+
+function Add-Finding([string]$entity, [string]$rule, [string]$level, [string]$msg) {
+  $findings.Add([pscustomobject]@{entity=$entity; rule=$rule; level=$level; msg=$msg})
+}
+
+# ---------- per-entity checks ----------
+foreach ($e in $entities) {
+  # fields-required
+  foreach ($p in $req) {
+    if (-not $e.PSObject.Properties[$p]) { Add-Finding $e.id 'schema-required' 'fail' "missing field '$p'" }
+  }
+  # enum-valid
+  foreach ($k in $enums.PSObject.Properties.Name) {
+    $v = $e.$k
+    if ($null -ne $v -and $v -notin $enums.$k) { Add-Finding $e.id 'enum-valid' 'fail' "'$k'='$v' not in enum" }
+  }
+  if ($e.maturity -and ($e.maturity -lt 1 -or $e.maturity -gt 3)) {
+    Add-Finding $e.id 'enum-valid' 'fail' "maturity=$($e.maturity) outside 1-3"
+  }
+  # released => releases[] evidence
+  if ($e.state -eq 'released') {
+    if (-not $e.releases -or $e.releases.Count -eq 0 -or -not $e.releases[-1].tag) {
+      Add-Finding $e.id 'released-has-evidence' 'fail' "state=released but no release with tag"
+    }
+  }
+  # product => repos.dev or local_path
+  if ($e.state -eq 'product' -and -not $e.repos.dev -and -not $e.local_path) {
+    Add-Finding $e.id 'product-has-home' 'fail' "product with no repo or path declared"
+  }
+  # private-rd => public:false
+  if ($e.lane -eq 'private-rd' -and $e.public -ne $false) {
+    Add-Finding $e.id 'private-rd-never-public' 'fail' "private-rd without public:false"
+  }
+  # declared paths exist
+  if ($e.local_path) {
+    if (Test-Path $e.local_path) {
+      # git cleanliness if it is a repo
+      if (Test-Path (Join-Path $e.local_path '.git')) {
+        Push-Location $e.local_path
+        try {
+          $dirty = git status --porcelain 2>$null
+          if ($LASTEXITCODE -eq 0 -and $dirty) {
+            Add-Finding $e.id 'local-path-exists' 'note' "working tree dirty ($($dirty.Count) change(s))"
+          }
+        } finally { Pop-Location }
+      }
+    } else {
+      Add-Finding $e.id 'local-path-exists' 'unverifiable' "local_path not found: $($e.local_path)"
+    }
+  }
+  foreach ($a in @($e.artifacts)) {
+    if ($a.path -and -not (Test-Path $a.path)) {
+      Add-Finding $e.id 'artifact-exists' 'unverifiable' "artifact missing: $($a.path)"
+    }
+  }
+  # endpoints must be localhost
+  foreach ($ep in @($e.claims.endpoints)) {
+    if ($ep -and $ep -notmatch '^localhost|^127\.0\.0\.1') {
+      Add-Finding $e.id 'endpoint-allowlist' 'fail' "non-local endpoint claimed: $ep"
+    }
+  }
+  # public repo reachability + release tag (best-effort; offline = unverifiable)
+  if ($e.repos.public -and $e.releases -and $e.releases[-1].tag) {
+    $url = "https://github.com/harrythebear18-lab/$($e.repos.public).git"
+    $refs = git ls-remote --tags $url $e.releases[-1].tag 2>$null
+    if ($LASTEXITCODE -ne 0) {
+      Add-Finding $e.id 'release-tag-exists' 'unverifiable' "public repo unreachable: $url"
+    } elseif (-not $refs) {
+      Add-Finding $e.id 'release-tag-exists' 'fail' "tag $($e.releases[-1].tag) not found on $url"
+    }
+  }
+}
+
+# ---------- registry-level ----------
+$dupes = $ids | Group-Object | Where-Object Count -gt 1
+foreach ($d in $dupes) { Add-Finding $d.Name 'unique-ids' 'fail' "duplicate entity id" }
+
+foreach ($q in $queue.queue) {
+  if ($q.entity -notin $ids) {
+    Add-Finding $q.entity 'queue-refs-valid' 'fail' "queue entry references unknown entity"
+  }
+}
+
+# ---------- status ----------
+$now = (Get-Date).ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ssZ')
+$fails = @($findings | Where-Object level -eq 'fail')
+$notes = @($findings | Where-Object level -eq 'note')
+$unver = @($findings | Where-Object level -eq 'unverifiable')
+
+$status = [ordered]@{
+  generated_utc = $now
+  entities      = $entities.Count
+  queue_open    = @($queue.queue | Where-Object state -eq 'open').Count
+  violations    = $fails.Count
+  notes         = $notes.Count
+  unverifiable  = $unver.Count
+  findings      = $findings
+}
+$status | ConvertTo-Json -Depth 6 | Set-Content (Join-Path $statusDir 'status.json') -Encoding UTF8
+
+# ---------- dashboard ----------
+$lanes = @('product','pipeline','infra','private-rd','archived')
+$sb = [System.Text.StringBuilder]::new()
+[void]$sb.AppendLine("# SENTINAL SYSTEMS UK — Ops Dashboard")
+[void]$sb.AppendLine("")
+[void]$sb.AppendLine("_generated: $now · $($entities.Count) entities · $($fails.Count) violations · $($unver.Count) unverifiable_")
+[void]$sb.AppendLine("")
+
+foreach ($lane in $lanes) {
+  $rows = $entities | Where-Object lane -eq $lane | Sort-Object priority, state
+  if (-not $rows) { continue }
+  [void]$sb.AppendLine("## $($lane.ToUpper())")
+  [void]$sb.AppendLine("")
+  [void]$sb.AppendLine("| Entity | State | Maturity | Ver | Next gate | Doctrine |")
+  [void]$sb.AppendLine("|---|---|---|---|---|---|")
+  foreach ($e in $rows) {
+    $ef = @($fails | Where-Object entity -eq $e.id)
+    $eu = @($unver | Where-Object entity -eq $e.id)
+    $flag = if ($ef) { "FAIL ($($ef.Count))" } elseif ($eu) { "unverifiable" } else { "ok" }
+    $ver  = if ($e.version) { $e.version } else { "—" }
+    $gate = $e.next_gate
+    if ($gate.Length -gt 80) { $gate = $gate.Substring(0,77) + "..." }
+    [void]$sb.AppendLine("| $($e.name) | $($e.state) | $('★' * $e.maturity) | $ver | $gate | $flag |")
+  }
+  [void]$sb.AppendLine("")
+}
+
+[void]$sb.AppendLine("## QUEUE")
+[void]$sb.AppendLine("")
+foreach ($q in ($queue.queue | Sort-Object rank)) {
+  [void]$sb.AppendLine("$($q.rank). **$($q.entity)** — $($q.item) _[$($q.state)]_")
+}
+[void]$sb.AppendLine("")
+
+if ($findings.Count) {
+  [void]$sb.AppendLine("## FINDINGS")
+  [void]$sb.AppendLine("")
+  foreach ($f in $findings) {
+    [void]$sb.AppendLine("- **$($f.level.ToUpper())** ``$($f.entity)`` [$($f.rule)]: $($f.msg)")
+  }
+  [void]$sb.AppendLine("")
+}
+
+$ledgerTail = Get-ChildItem (Join-Path $RepoRoot 'ledger') -Filter '*.md' |
+  Where-Object Name -ne 'README.md' | Sort-Object Name -Descending | Select-Object -First 3
+if ($ledgerTail) {
+  [void]$sb.AppendLine("## LEDGER (latest)")
+  [void]$sb.AppendLine("")
+  foreach ($l in $ledgerTail) { [void]$sb.AppendLine("- [$($l.BaseName)](ledger/$($l.Name))") }
+}
+
+$sb.ToString() | Set-Content (Join-Path $RepoRoot 'DASHBOARD.md') -Encoding UTF8
+
+Write-Host "doctrine-check: $($entities.Count) entities | $($fails.Count) FAIL | $($unver.Count) unverifiable | $($notes.Count) notes"
+Write-Host "  -> status\status.json + DASHBOARD.md"
+if ($fails.Count -gt 0) { exit 1 }

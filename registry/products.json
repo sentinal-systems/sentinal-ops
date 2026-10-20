@@ -1,0 +1,90 @@
+[
+  {
+    "id": "rtx-audio-visualizer",
+    "name": "RTX Audio Visualizer",
+    "lane": "product",
+    "cluster": null,
+    "state": "released",
+    "maturity": 3,
+    "summary": "DX12U GPU audio visualizer — 84 modes, perceptual layer (Bark/masking/roughness), Patch Bay authoring, honest DX11 fallback.",
+    "local_path": "C:\\Users\\htsou\\CascadeProjects\\RTXAudioVisualizer",
+    "repos": {
+      "dev": "AudioVisuliserDX12U",
+      "public": "RTX-Audio-Visualizer-OP",
+      "sdk": "RTX-Audio-Visualizer-SDK"
+    },
+    "contracts_out": ["PATCH-GRAMMAR", "MODE-SHADER-CONTRACT", "RDMA-TRANSPORT", "MODE-REGISTRY"],
+    "contracts_in": ["RESONATEX-SEAM", "AUDIO-BRAIN"],
+    "claims": {"modes": 84, "telemetry": "none", "endpoints": ["localhost:11434 (opt-in Ollama)"]},
+    "version": "1.1.0",
+    "releases": [
+      {"tag": "v1.1.0", "date": "2026-10-19", "zip_sha256": "94d6778b844cf190d393f360ae5cc93b20b2df8fe1b7b2ee11fbdc05895457c3", "commit": "9473f5c"}
+    ],
+    "priority": 0,
+    "artifacts": [
+      {"kind": "zip", "path": "C:\\Users\\htsou\\CascadeProjects\\RTXAudioVisualizer\\v2\\release\\RTX-Audio-Visualizer-v1.1.0-sentinal.zip", "sha256": "94d6778b844cf190d393f360ae5cc93b20b2df8fe1b7b2ee11fbdc05895457c3"}
+    ],
+    "next_gate": "Flagship adjudication (modes 72-79 + OK batch); generative showcase pass; headless Patch Bay inbox for the AI lane.",
+    "doctrine_notes": []
+  },
+  {
+    "id": "resonatex",
+    "name": "ResonateX",
+    "lane": "product",
+    "cluster": null,
+    "state": "pipeline",
+    "maturity": 3,
+    "summary": "The DSP engine — FFT, bands, LUFS, THD, phase coherence, routing, feed producer. Owns analysis correctness.",
+    "local_path": "C:\\Users\\htsou\\CascadeProjects\\ResonateX",
+    "repos": {"dev": null, "public": null, "sdk": null},
+    "contracts_out": ["RESONATEX-SEAM"],
+    "contracts_in": [],
+    "claims": {"feed_layers_emitted": ["L0", "L2"]},
+    "version": null,
+    "releases": [],
+    "priority": 1,
+    "artifacts": [],
+    "next_gate": "Grow feed layers L3-L6 (percept/tonal/temporal/scene); formalize feed contract to v1.0 at next release gate.",
+    "doctrine_notes": []
+  },
+  {
+    "id": "osint-sentinel-workstation",
+    "name": "OSINT Sentinal Workstation",
+    "lane": "product",
+    "cluster": null,
+    "state": "product",
+    "maturity": 3,
+    "summary": "Canonical HAL — multilayer compute infra, contract source of truth, real-planet data services. Reference implementation of ladder + contract.",
+    "local_path": "E:\\osint-sentinel-workstation",
+    "repos": {"dev": null, "public": null, "sdk": null},
+    "contracts_out": ["compute-contract", "backend-ladder"],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 1,
+    "artifacts": [],
+    "next_gate": "Keep canonical contract healthy; port budget/residency lessons back from products.",
+    "doctrine_notes": []
+  },
+  {
+    "id": "hyperforge",
+    "name": "HyperForge",
+    "lane": "product",
+    "cluster": "world-engine",
+    "state": "pipeline",
+    "maturity": 3,
+    "summary": "C++ DX12U world engine fused with Sentinel real-planet data (DEM, imagery, landcover, roads, entities, weather). The programmable-Earth chassis; Electron workbench.",
+    "local_path": "C:\\Users\\htsou\\CascadeProjects\\HyperForge",
+    "repos": {"dev": null, "public": null, "sdk": null},
+    "contracts_out": [],
+    "contracts_in": ["Sentinel world data (consumed, never modified)"],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 1,
+    "artifacts": [],
+    "next_gate": "ROADMAP_V2 fusion phases; ECS/physics on real Earth.",
+    "doctrine_notes": []
+  }
+]

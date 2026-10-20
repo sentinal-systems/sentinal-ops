@@ -1,0 +1,12 @@
+{
+  "version": "0.1",
+  "note": "Operator-owned pull-list. Rank = pull order (lower first). Reorder = operator edit or validated proposal.",
+  "queue": [
+    {"rank": 1, "entity": "rtx-audio-visualizer", "item": "Flagship adjudication — modes 72-79 batch + 12 OK modes need eyes", "state": "open"},
+    {"rank": 2, "entity": "patch-bay", "item": "Headless entry — file inbox/CLI into ValidateDef→SaveDefFile→RegisterRuntimeMode", "state": "open"},
+    {"rank": 3, "entity": "showcontrol-engine", "item": "Write matrix/analyzer contract doc (the show-control SEAM)", "state": "open"},
+    {"rank": 4, "entity": "rtx-audio-visualizer", "item": "generative — DX12U work-graph showcase pass (deferred infra job)", "state": "open"},
+    {"rank": 5, "entity": "monitoring-siblings", "item": "Consolidation plan — fold dashboard swarm behind weather-radar hub", "state": "open"},
+    {"rank": 6, "entity": "resonatex", "item": "Grow feed to L3-L6; promote seam contract to v1.0 at next gate", "state": "open"}
+  ]
+}

@@ -1,0 +1,21 @@
+name: validate record
+on: [push, pull_request]
+jobs:
+  schema:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate registry + proposals (schema-level only)
+        shell: pwsh
+        run: |
+          # Schema-level validation is CI-safe; device/path probes are
+          # local-only by nature (they verify real machine state).
+          Get-ChildItem registry -Filter *.json | ForEach-Object {
+            $null = Get-Content $_.FullName -Raw | ConvertFrom-Json
+          }
+          Get-ChildItem proposals\inbox -Filter *.json -ErrorAction SilentlyContinue | ForEach-Object {
+            $null = Get-Content $_.FullName -Raw | ConvertFrom-Json
+          }
+          $null = Get-Content queue.json -Raw | ConvertFrom-Json
+          $null = Get-Content doctrine\RULES.json -Raw | ConvertFrom-Json
+          Write-Host "all JSON parses clean"
