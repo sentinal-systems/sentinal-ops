@@ -42,7 +42,17 @@ function collectState() {
       merged: listDir(path.join(REPO, 'proposals', 'merged')),
       rejected: listDir(path.join(REPO, 'proposals', 'rejected')),
     },
+    atlas: loadJson(path.join(REPO, 'atlas', 'latest.json'), null),
+    atlasSnapshots: listDir(path.join(REPO, 'atlas', 'snapshots')),
+    atlasPrev: prevSnapshot(),
   };
+}
+
+function prevSnapshot() {
+  const dir = path.join(REPO, 'atlas', 'snapshots');
+  const files = listDir(dir).sort();
+  if (files.length < 2) return null;
+  return loadJson(path.join(dir, files[files.length - 2]), null);
 }
 function listDir(d) { try { return fs.readdirSync(d).filter(n => n.endsWith('.json')); } catch { return []; } }
 
@@ -74,5 +84,17 @@ app.whenReady().then(() => {
   win.removeMenu();
 });
 
+function runAtlas() {
+  const script = path.join(REPO, 'checks', 'Invoke-AtlasScan.ps1');
+  const args = ['-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', script, '-RepoRoot', REPO];
+  return new Promise(resolve => {
+    execFile('powershell', args, { cwd: REPO, timeout: 600000 }, (err, stdout, stderr) => {
+      resolve({ code: err ? err.code : 0, ok: !err || typeof err.code === 'number',
+        stdout, stderr: stderr || (err && typeof err.code !== 'number' ? String(err) : '') });
+    });
+  });
+}
+
 ipcMain.handle('get-state', () => collectState());
 ipcMain.handle('run-check', () => runCheck(false));
+ipcMain.handle('run-atlas', () => runAtlas());

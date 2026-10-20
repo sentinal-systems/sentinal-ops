@@ -55,3 +55,23 @@ main { flex: 1; display: flex; min-height: 0; }
 .rail li b { color: #5fd4ff; font-weight: 400; }
 #ledgerList .le { margin-bottom: 6px; font-size: 11px; color: #8fa8c0; }
 #propList .p { font-size: 11px; color: #8fa8c0; }
+
+/* atlas */
+.hidden { display: none !important; }
+.tabs { display: inline-flex; gap: 4px; margin: 0 14px; }
+.tab { background: #0e141c; color: #6b7d93; border: 1px solid #1d2733; padding: 4px 14px; cursor: pointer; font-size: 11px; letter-spacing: 1px; }
+.tab.active { color: #5fd4ff; border-color: #2b4a63; background: #101c28; }
+#viewAtlas { display: flex; flex: 1; overflow: hidden; }
+.atlas-main { flex: 1; display: flex; flex-direction: column; padding: 12px; overflow: hidden; }
+.atlas-main .meta { margin-bottom: 8px; }
+.treemap { position: relative; flex: 1; overflow: hidden; background: #0a0e14; border: 1px solid #1d2733; }
+.tm-cell { position: absolute; border: 1px solid #2a3a4d; overflow: hidden; background: #0d1219; box-sizing: border-box; }
+.tm-head { display: flex; justify-content: space-between; gap: 6px; padding: 2px 6px; font-size: 10px; color: #cfe2f2; white-space: nowrap; overflow: hidden; }
+.tm-head b { font-weight: 400; overflow: hidden; text-overflow: ellipsis; }
+.tm-head span { color: #6b7d93; flex-shrink: 0; }
+.tm-kids { padding: 2px 6px; font-size: 9px; color: #5b7d93; line-height: 1.35; }
+.tm-kids i { color: #456; font-style: normal; float: right; }
+#edgeList .edge { font-size: 11px; color: #8fa8c0; margin-bottom: 6px; }
+#edgeList .edge .sub, #deltaList .edge .sub { display: block; color: #4a5d70; font-size: 10px; }
+#deltaList .edge { font-size: 11px; color: #8fa8c0; margin-bottom: 6px; }
+#snapList .p { font-size: 10px; color: #5b7d93; }

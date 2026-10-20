@@ -1,6 +1,6 @@
 ﻿# SENTINAL SYSTEMS UK — Ops Dashboard
 
-_generated: 2026-10-20T12:59:44Z · 128 entities · 0 violations · 0 unverifiable_
+_generated: 2026-10-20T13:32:24Z · 128 entities · 0 violations · 0 unverifiable_
 
 ## PRODUCT
 

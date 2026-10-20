@@ -8,16 +8,32 @@
 <body>
   <header>
     <h1>SENTINAL OPS</h1>
+    <nav class="tabs">
+      <button id="tabBoard" class="tab active">BOARD</button>
+      <button id="tabAtlas" class="tab">ATLAS</button>
+    </nav>
     <div class="meta" id="meta">loading…</div>
     <button id="runCheck">RUN DOCTRINE CHECK</button>
+    <button id="runAtlas">RUN ATLAS SCAN</button>
   </header>
   <div id="findings" class="findings"></div>
-  <main>
+  <main id="viewBoard">
     <section id="board" class="board"></section>
     <aside class="rail">
       <section id="queue"><h2>QUEUE</h2><ol id="queueList"></ol></section>
       <section id="ledger"><h2>LEDGER</h2><div id="ledgerList"></div></section>
       <section id="proposals"><h2>PROPOSALS</h2><div id="propList"></div></section>
+    </aside>
+  </main>
+  <main id="viewAtlas" class="hidden">
+    <section class="atlas-main">
+      <div id="atlasMeta" class="meta"></div>
+      <div id="treemap" class="treemap"></div>
+    </section>
+    <aside class="rail">
+      <section><h2>CONTRACT EDGES</h2><div id="edgeList"></div></section>
+      <section><h2>DELTA vs PREV</h2><div id="deltaList"></div></section>
+      <section><h2>SNAPSHOTS</h2><div id="snapList"></div></section>
     </aside>
   </main>
   <script src="renderer.js"></script>
