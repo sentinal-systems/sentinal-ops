@@ -1,6 +1,6 @@
 ﻿# SENTINAL SYSTEMS UK — Ops Dashboard
 
-_generated: 2026-10-20T13:51:26Z · 128 entities · 0 violations · 0 unverifiable_
+_generated: 2026-10-20T15:15:15Z · 128 entities · 0 violations · 0 unverifiable_
 
 ## PRODUCT
 
@@ -188,5 +188,6 @@ _generated: 2026-10-20T13:51:26Z · 128 entities · 0 violations · 0 unverifiab
 
 ## LEDGER (latest)
 
+- [2026-10-20-sentinal-atlas-v0-and-ops-split](ledger/2026-10-20-sentinal-atlas-v0-and-ops-split.md)
 - [2026-10-19-rtx-av-v1.1.0-release-cycle](ledger/2026-10-19-rtx-av-v1.1.0-release-cycle.md)
 
