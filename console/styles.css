@@ -75,3 +75,7 @@ main { flex: 1; display: flex; min-height: 0; }
 #edgeList .edge .sub, #deltaList .edge .sub { display: block; color: #4a5d70; font-size: 10px; }
 #deltaList .edge { font-size: 11px; color: #8fa8c0; margin-bottom: 6px; }
 #snapList .p { font-size: 10px; color: #5b7d93; }
+.scan-progress { margin-bottom: 8px; }
+.scan-progress .bar { height: 10px; background: #0d1420; border: 1px solid #1d2733; }
+.scan-progress .fill { height: 100%; width: 0%; background: #2b7fff; transition: width .15s linear; }
+.scan-progress .scan-label { font-size: 10px; color: #7ea4c4; margin-top: 3px; }

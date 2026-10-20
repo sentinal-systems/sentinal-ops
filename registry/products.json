@@ -1,394 +1,320 @@
 [
-    {
-        "id":  "rtx-audio-visualizer",
-        "name":  "RTX Audio Visualizer",
-        "lane":  "product",
-        "cluster":  null,
-        "state":  "released",
-        "maturity":  3,
-        "summary":  "Flagship surface of the Sentinal-Sound line (Product Line #4): DX12U GPU audio visualizer — 84 modes, perceptual layer (Bark/masking/roughness), Patch Bay authoring, honest DX11 fallback. ResonateX is its engine.",
-        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\RTXAudioVisualizer",
-        "repos":  {
-                      "dev":  "AudioVisuliserDX12U",
-                      "public":  "RTX-Audio-Visualizer-OP",
-                      "sdk":  "RTX-Audio-Visualizer-SDK"
-                  },
-        "contracts_out":  [
-                              "PATCH-GRAMMAR",
-                              "MODE-SHADER-CONTRACT",
-                              "RDMA-TRANSPORT",
-                              "MODE-REGISTRY"
-                          ],
-        "contracts_in":  [
-                             "RESONATEX-SEAM",
-                             "AUDIO-BRAIN"
-                         ],
-        "claims":  {
-                       "modes":  84,
-                       "telemetry":  "none",
-                       "endpoints":  [
-                                         "localhost:11434 (opt-in Ollama)"
-                                     ]
-                   },
-        "version":  "1.1.0",
-        "releases":  [
-                         {
-                             "tag":  "v1.1.0",
-                             "date":  "2026-10-19",
-                             "zip_sha256":  "94d6778b844cf190d393f360ae5cc93b20b2df8fe1b7b2ee11fbdc05895457c3",
-                             "commit":  "9473f5c"
-                         }
-                     ],
-        "priority":  0,
-        "artifacts":  [
-                          {
-                              "kind":  "zip",
-                              "path":  "C:\\Users\\htsou\\CascadeProjects\\RTXAudioVisualizer\\v2\\release\\RTX-Audio-Visualizer-v1.1.0-sentinal.zip",
-                              "sha256":  "94d6778b844cf190d393f360ae5cc93b20b2df8fe1b7b2ee11fbdc05895457c3"
-                          }
-                      ],
-        "next_gate":  "Flagship adjudication (modes 72-79 + OK batch); generative showcase pass; headless Patch Bay inbox for the AI lane.",
-        "doctrine_notes":  [
-
-                           ],
-        "parent":  "sentinal-sound"
+  {
+    "id": "rtx-audio-visualizer",
+    "name": "RTX Audio Visualizer",
+    "lane": "product",
+    "cluster": null,
+    "state": "released",
+    "maturity": 3,
+    "summary": "Flagship surface of the Sentinal-Sound line (Product Line #4): DX12U GPU audio visualizer — 84 modes, perceptual layer (Bark/masking/roughness), Patch Bay authoring, honest DX11 fallback. ResonateX is its engine.",
+    "local_path": "C:\\Users\\htsou\\CascadeProjects\\RTXAudioVisualizer",
+    "repos": {
+      "dev": "AudioVisuliserDX12U",
+      "public": "RTX-Audio-Visualizer-OP",
+      "sdk": "RTX-Audio-Visualizer-SDK"
     },
-    {
-        "id":  "resonatex",
-        "name":  "ResonateX",
-        "lane":  "pipeline",
-        "cluster":  null,
-        "state":  "r-d",
-        "maturity":  3,
-        "summary":  "The DSP engine — FFT, bands, LUFS, THD, phase coherence, routing, feed producer. Owns analysis correctness. Currently ships embedded inside RTX Audio Visualizer; standalone release pending.",
-        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\ResonateX",
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-                              "RESONATEX-SEAM"
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-                       "feed_layers_emitted":  [
-                                                   "L0",
-                                                   "L2"
-                                               ]
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  1,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "Grow feed layers L3-L6 (percept/tonal/temporal/scene); formalize feed contract to v1.0; standalone release decision — separate product or permanent AV component.",
-        "doctrine_notes":  [
-
-                           ],
-        "parent":  "sentinal-sound"
+    "contracts_out": [
+      "PATCH-GRAMMAR",
+      "MODE-SHADER-CONTRACT",
+      "RDMA-TRANSPORT",
+      "MODE-REGISTRY"
+    ],
+    "contracts_in": [
+      "RESONATEX-SEAM",
+      "AUDIO-BRAIN"
+    ],
+    "claims": {
+      "modes": 84,
+      "telemetry": "none",
+      "endpoints": [
+        "localhost:11434 (opt-in Ollama)"
+      ]
     },
-    {
-        "id":  "osint-sentinel-workstation",
-        "name":  "OSINT Sentinal Workstation",
-        "lane":  "product",
-        "cluster":  null,
-        "state":  "product",
-        "maturity":  3,
-        "summary":  "Canonical HAL — multilayer compute infra, contract source of truth, real-planet data services. Reference implementation of ladder + contract.",
-        "local_path":  "E:\\osint-sentinel-workstation",
-        "repos":  {
-                      "dev":  "OSint-Sentinal-Workstation-DEV",
-                      "public":  "Osint-Sentinal-Workstation-OP",
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-                              "compute-contract",
-                              "backend-ladder"
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  1,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "Keep canonical contract healthy; port budget/residency lessons back from products.",
-        "doctrine_notes":  [
-                               "stale clone at E:\\osint-worksation (typo dir, Sep 6) — cleanup candidate; build outputs live in E:\\osint-builds"
-                           ],
-        "parent":  null
+    "version": "1.1.0",
+    "releases": [
+      {
+        "tag": "v1.1.0",
+        "date": "2026-10-19",
+        "zip_sha256": "94d6778b844cf190d393f360ae5cc93b20b2df8fe1b7b2ee11fbdc05895457c3",
+        "commit": "9473f5c"
+      }
+    ],
+    "priority": 0,
+    "artifacts": [
+      {
+        "kind": "zip",
+        "path": "C:\\Users\\htsou\\CascadeProjects\\RTXAudioVisualizer\\v2\\release\\RTX-Audio-Visualizer-v1.1.0-sentinal.zip",
+        "sha256": "94d6778b844cf190d393f360ae5cc93b20b2df8fe1b7b2ee11fbdc05895457c3"
+      }
+    ],
+    "next_gate": "Flagship adjudication (modes 72-79 + OK batch); generative showcase pass; headless Patch Bay inbox for the AI lane.",
+    "doctrine_notes": [],
+    "parent": "sentinal-sound"
+  },
+  {
+    "id": "resonatex",
+    "name": "ResonateX",
+    "lane": "pipeline",
+    "cluster": null,
+    "state": "r-d",
+    "maturity": 3,
+    "summary": "The DSP engine — FFT, bands, LUFS, THD, phase coherence, routing, feed producer. Owns analysis correctness. Currently ships embedded inside RTX Audio Visualizer; standalone release pending.",
+    "local_path": "C:\\Users\\htsou\\CascadeProjects\\ResonateX",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "hyperforge",
-        "name":  "HyperForge",
-        "lane":  "pipeline",
-        "cluster":  "world-engine",
-        "state":  "r-d",
-        "maturity":  3,
-        "summary":  "C++ DX12U world engine fused with Sentinel real-planet data (DEM, imagery, landcover, roads, entities, weather). The programmable-Earth chassis; Electron workbench.",
-        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\HyperForge",
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-                             "Sentinel world data (consumed, never modified)"
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  1,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "ROADMAP_V2 fusion phases; ECS/physics on real Earth. No release yet — promote to product lane at first public ship.",
-        "doctrine_notes":  [
-
-                           ],
-        "parent":  null
+    "contracts_out": [
+      "RESONATEX-SEAM"
+    ],
+    "contracts_in": [],
+    "claims": {
+      "feed_layers_emitted": [
+        "L0",
+        "L2"
+      ]
     },
-    {
-        "id":  "nameguard",
-        "name":  "NameGuard",
-        "lane":  "product",
-        "cluster":  null,
-        "state":  "product",
-        "maturity":  3,
-        "summary":  "Identity intelligence engine (canon class: Engine) — deterministic scoring pipeline for naming/brand-guard; standalone product AND workstation module. Same dev/OP/SDK three-repo pattern as RTX AV.",
-        "local_path":  "E:\\CascadeProjects\\NameGuard",
-        "repos":  {
-                      "dev":  "NameGuard",
-                      "public":  "NameGuard-OP",
-                      "sdk":  "NameGuard-SDK"
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-                       "public_release":  "live on sentinal site"
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  1,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "Record shipped version + release evidence (tag/asset) so the release claim is verifiable.",
-        "doctrine_notes":  [
-                               "brand-guard machinery also lives in Desktop\\Sentinal-Doctrine\\bridge — declare which tree is canonical"
-                           ],
-        "parent":  null
+    "version": null,
+    "releases": [],
+    "priority": 1,
+    "artifacts": [],
+    "next_gate": "Grow feed layers L3-L6 (percept/tonal/temporal/scene); formalize feed contract to v1.0; standalone release decision — separate product or permanent AV component.",
+    "doctrine_notes": [],
+    "parent": "sentinal-sound"
+  },
+  {
+    "id": "osint-sentinel-workstation",
+    "name": "OSINT Sentinal Workstation",
+    "lane": "product",
+    "cluster": null,
+    "state": "product",
+    "maturity": 3,
+    "summary": "Canonical HAL — multilayer compute infra, contract source of truth, real-planet data services. Reference implementation of ladder + contract.",
+    "local_path": "E:\\osint-sentinel-workstation",
+    "repos": {
+      "dev": "OSint-Sentinal-Workstation-DEV",
+      "public": "Osint-Sentinal-Workstation-OP",
+      "sdk": null
     },
-    {
-        "id":  "sentinal-systems-website",
-        "name":  "Sentinal Systems website",
-        "lane":  "product",
-        "cluster":  null,
-        "state":  "product",
-        "maturity":  3,
-        "summary":  "The public marketing/product site — product pages (Sentinal/NameGuard/RTX AV), pipeline page, downloads grid; auto-propagates from OP releases. Distinct from Sentinal Web (the hosted globe).",
-        "local_path":  "D:\\Home Projects\\Sentinal-Systems-website",
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-                             "OP releases feed (auto-propagation)"
-                         ],
-        "claims":  {
-                       "public_release":  "deployed to VPS"
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  1,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "Record deploy target (VPS path/service) as evidence; note auto-propagation contract from OP releases.",
-        "doctrine_notes":  [
-
-                           ],
-        "parent":  null
+    "contracts_out": [
+      "compute-contract",
+      "backend-ladder"
+    ],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 1,
+    "artifacts": [],
+    "next_gate": "Keep canonical contract healthy; port budget/residency lessons back from products.",
+    "doctrine_notes": [
+      "stale clone at E:\\osint-worksation (typo dir, Sep 6) — cleanup candidate; build outputs live in E:\\osint-builds"
+    ],
+    "parent": null
+  },
+  {
+    "id": "hyperforge",
+    "name": "HyperForge",
+    "lane": "pipeline",
+    "cluster": "world-engine",
+    "state": "r-d",
+    "maturity": 3,
+    "summary": "C++ DX12U world engine fused with Sentinel real-planet data (DEM, imagery, landcover, roads, entities, weather). The programmable-Earth chassis; Electron workbench.",
+    "local_path": "C:\\Users\\htsou\\CascadeProjects\\HyperForge",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "sentinal-web",
-        "name":  "Sentinal Web (hosted globe)",
-        "lane":  "product",
-        "cluster":  null,
-        "state":  "product",
-        "maturity":  3,
-        "summary":  "The public playground (canon class: Surface) — headless workstation server (out/server) on Debian VPS serving the world publicly: ephemeral browser sessions, access codes, /events WebSocket; server never renders.",
-        "local_path":  "E:\\osint-sentinel-workstation",
-        "repos":  {
-                      "dev":  "OSint-Sentinal-Workstation-DEV",
-                      "public":  "Osint-Sentinal-Workstation-OP",
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-                              "sentinal-web-api"
-                          ],
-        "contracts_in":  [
-                             "compute-contract"
-                         ],
-        "claims":  {
-                       "public_release":  "live public globe"
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  1,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "Record deploy details (VPS service/paths) as evidence; declare version.",
-        "doctrine_notes":  [
-                               "same codebase as the workstation, headless — entity tracks the deployed product, not a second tree"
-                           ],
-        "parent":  null
+    "contracts_out": [],
+    "contracts_in": [
+      "Sentinel world data (consumed, never modified)"
+    ],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 1,
+    "artifacts": [],
+    "next_gate": "ROADMAP_V2 fusion phases; ECS/physics on real Earth. No release yet — promote to product lane at first public ship.",
+    "doctrine_notes": [],
+    "parent": null
+  },
+  {
+    "id": "nameguard",
+    "name": "NameGuard",
+    "lane": "product",
+    "cluster": null,
+    "state": "product",
+    "maturity": 3,
+    "summary": "Identity intelligence engine (canon class: Engine) — deterministic scoring pipeline for naming/brand-guard; standalone product AND workstation module. Same dev/OP/SDK three-repo pattern as RTX AV.",
+    "local_path": "E:\\CascadeProjects\\NameGuard",
+    "repos": {
+      "dev": "NameGuard",
+      "public": "NameGuard-OP",
+      "sdk": "NameGuard-SDK"
     },
-    {
-        "id":  "sentinel-sdk",
-        "name":  "Sentinel SDK",
-        "lane":  "product",
-        "cluster":  null,
-        "state":  "product",
-        "maturity":  3,
-        "summary":  "The connective tissue (canon class: Contract) — RPC method table + JSON-RPC /rpc + /events WS, session/scope auth; the seam HyperForge and future products consume.",
-        "local_path":  "E:\\Sentinel-SDK",
-        "repos":  {
-                      "dev":  null,
-                      "public":  "Sentinel-SDK",
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-                              "sentinel-data-sdk"
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-                       "public_release":  "repo live: harrythebear18-lab/Sentinel-SDK"
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  2,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "Record version + confirm consumption contract with HyperForge.",
-        "doctrine_notes":  [
-
-                           ],
-        "parent":  null
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {
+      "public_release": "live on sentinal site"
     },
-    {
-        "id":  "sentinal-atlas",
-        "name":  "Sentinal Atlas",
-        "lane":  "pipeline",
-        "cluster":  null,
-        "state":  "spike",
-        "maturity":  1,
-        "summary":  "In-house ecosystem cartographer — WinDirStat-style treemap over declared roots, contract-graph overlay (how entities interweave), snapshot diffs for change over time.",
-        "local_path":  null,
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-                              "atlas-snapshot-schema"
-                          ],
-        "contracts_in":  [
-                             "registry-schema",
-                             "storage-standard"
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  2,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "Prototype scanner: walk declared roots from STORAGE-STANDARD/registry, emit per-entity footprint snapshot (size, filetype mix, git state, mtime heat); treemap + contract-edge view.",
-        "doctrine_notes":  [
-                               "reads registry/STORAGE-STANDARD only — meta-layer, never a runtime dependency of products"
-                           ],
-        "parent":  null
+    "version": null,
+    "releases": [],
+    "priority": 1,
+    "artifacts": [],
+    "next_gate": "Record shipped version + release evidence (tag/asset) so the release claim is verifiable.",
+    "doctrine_notes": [
+      "brand-guard machinery also lives in Desktop\\Sentinal-Doctrine\\bridge — declare which tree is canonical"
+    ],
+    "parent": null
+  },
+  {
+    "id": "sentinal-systems-website",
+    "name": "Sentinal Systems website",
+    "lane": "product",
+    "cluster": null,
+    "state": "product",
+    "maturity": 3,
+    "summary": "The public marketing/product site — product pages (Sentinal/NameGuard/RTX AV), pipeline page, downloads grid; auto-propagates from OP releases. Distinct from Sentinal Web (the hosted globe).",
+    "local_path": "D:\\Home Projects\\Sentinal-Systems-website",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "sentinal-sound",
-        "name":  "Sentinal-Sound (Product Line #4)",
-        "lane":  "product",
-        "cluster":  null,
-        "parent":  null,
-        "state":  "product",
-        "maturity":  1,
-        "summary":  "the DSP+GPU audiovisual product line per canon PRODUCTS.md - RTX AV flagship, ResonateX engine, Patch Bay surface",
-        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\RTXAudioVisualizer",
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  3,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "none",
-        "doctrine_notes":  [
-
-                           ]
-    }
+    "contracts_out": [],
+    "contracts_in": [
+      "OP releases feed (auto-propagation)"
+    ],
+    "claims": {
+      "public_release": "deployed to VPS"
+    },
+    "version": null,
+    "releases": [],
+    "priority": 1,
+    "artifacts": [],
+    "next_gate": "Record deploy target (VPS path/service) as evidence; note auto-propagation contract from OP releases.",
+    "doctrine_notes": [],
+    "parent": null
+  },
+  {
+    "id": "sentinal-web",
+    "name": "Sentinal Web (hosted globe)",
+    "lane": "product",
+    "cluster": null,
+    "state": "product",
+    "maturity": 3,
+    "summary": "The public playground (canon class: Surface) — headless workstation server (out/server) on Debian VPS serving the world publicly: ephemeral browser sessions, access codes, /events WebSocket; server never renders.",
+    "local_path": "E:\\osint-sentinel-workstation",
+    "repos": {
+      "dev": "OSint-Sentinal-Workstation-DEV",
+      "public": "Osint-Sentinal-Workstation-OP",
+      "sdk": null
+    },
+    "contracts_out": [
+      "sentinal-web-api"
+    ],
+    "contracts_in": [
+      "compute-contract"
+    ],
+    "claims": {
+      "public_release": "live public globe"
+    },
+    "version": null,
+    "releases": [],
+    "priority": 1,
+    "artifacts": [],
+    "next_gate": "Record deploy details (VPS service/paths) as evidence; declare version.",
+    "doctrine_notes": [
+      "same codebase as the workstation, headless — entity tracks the deployed product, not a second tree"
+    ],
+    "parent": null
+  },
+  {
+    "id": "sentinel-sdk",
+    "name": "Sentinel SDK",
+    "lane": "product",
+    "cluster": null,
+    "state": "product",
+    "maturity": 3,
+    "summary": "The connective tissue (canon class: Contract) — RPC method table + JSON-RPC /rpc + /events WS, session/scope auth; the seam HyperForge and future products consume.",
+    "local_path": "E:\\Sentinel-SDK",
+    "repos": {
+      "dev": null,
+      "public": "Sentinel-SDK",
+      "sdk": null
+    },
+    "contracts_out": [
+      "sentinel-data-sdk"
+    ],
+    "contracts_in": [],
+    "claims": {
+      "public_release": "repo live: harrythebear18-lab/Sentinel-SDK"
+    },
+    "version": null,
+    "releases": [],
+    "priority": 2,
+    "artifacts": [],
+    "next_gate": "Record version + confirm consumption contract with HyperForge.",
+    "doctrine_notes": [],
+    "parent": null
+  },
+  {
+    "id": "sentinal-atlas",
+    "name": "Sentinal Atlas",
+    "lane": "pipeline",
+    "cluster": null,
+    "state": "r-d",
+    "maturity": 2,
+    "summary": "In-house ecosystem cartographer - WinDirStat-style treemap over declared roots, contract-graph overlay (how entities interweave), snapshot diffs for change over time. Sovereign repo: sentinal-ops-ATLAS.",
+    "local_path": "C:\\Users\\htsou\\CascadeProjects\\sentinal-ops-atlas",
+    "repos": {
+      "dev": "sentinal-ops-ATLAS",
+      "public": null,
+      "sdk": null
+    },
+    "contracts_out": [
+      "atlas-snapshot-schema"
+    ],
+    "contracts_in": [
+      "registry-schema",
+      "storage-standard"
+    ],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 2,
+    "artifacts": [],
+    "next_gate": "Prototype scanner: walk declared roots from STORAGE-STANDARD/registry, emit per-entity footprint snapshot (size, filetype mix, git state, mtime heat); treemap + contract-edge view.",
+    "doctrine_notes": [
+      "reads registry/STORAGE-STANDARD only — meta-layer, never a runtime dependency of products"
+    ],
+    "parent": null
+  },
+  {
+    "id": "sentinal-sound",
+    "name": "Sentinal-Sound (Product Line #4)",
+    "lane": "product",
+    "cluster": null,
+    "parent": null,
+    "state": "product",
+    "maturity": 1,
+    "summary": "the DSP+GPU audiovisual product line per canon PRODUCTS.md - RTX AV flagship, ResonateX engine, Patch Bay surface",
+    "local_path": "C:\\Users\\htsou\\CascadeProjects\\RTXAudioVisualizer",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
+    },
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "none",
+    "doctrine_notes": []
+  }
 ]
