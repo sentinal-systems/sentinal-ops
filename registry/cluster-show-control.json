@@ -1,122 +1,299 @@
 [
-  {
-    "id": "showcontrol-engine",
-    "name": "ShowControl Engine",
-    "lane": "pipeline",
-    "cluster": "show-control",
-    "state": "pipeline",
-    "maturity": 3,
-    "summary": "Rack-appliance automatic show control for cruise ships & theme parks — brain→matrix→analyzer, <10ms decisions, act presets, operator arm-and-walk-away.",
-    "local_path": "C:\\Users\\htsou\\CascadeProjects\\ShowControlEngine",
-    "repos": {"dev": null, "public": null, "sdk": null},
-    "contracts_out": ["SHOWCONTROL-SEAM (planned)"],
-    "contracts_in": ["RESONATEX-SEAM (planned)", "RDMA transport patterns"],
-    "claims": {},
-    "version": null,
-    "releases": [],
-    "priority": 1,
-    "artifacts": [],
-    "next_gate": "Write the matrix/analyzer contract doc — the 'ResonateX-SEAM for show control'.",
-    "doctrine_notes": []
-  },
-  {
-    "id": "wing-control-bridge",
-    "name": "Wing Control Bridge",
-    "lane": "pipeline",
-    "cluster": "show-control",
-    "state": "r-d",
-    "maturity": 3,
-    "summary": "OSC control-plane bridge for Behringer Wing consoles — lock-free RDMA transport, subscription mux, failover, heartbeat watchdog.",
-    "local_path": "C:\\Users\\htsou\\CascadeProjects\\WingControlBridge",
-    "repos": {"dev": null, "public": null, "sdk": null},
-    "contracts_out": [],
-    "contracts_in": [],
-    "claims": {},
-    "version": null,
-    "releases": [],
-    "priority": 2,
-    "artifacts": [],
-    "next_gate": "Feeds transport/failover methods into ShowControl Engine.",
-    "doctrine_notes": []
-  },
-  {
-    "id": "wing-rta",
-    "name": "Wing RTA",
-    "lane": "pipeline",
-    "cluster": "show-control",
-    "state": "r-d",
-    "maturity": 2,
-    "summary": "Real-time analyzer reading Wing native protocol metering (ch3 UDP) — web UI + CLI, auto-discovery.",
-    "local_path": "C:\\Users\\htsou\\CascadeProjects\\WingRTA",
-    "repos": {"dev": null, "public": null, "sdk": null},
-    "contracts_out": [],
-    "contracts_in": [],
-    "claims": {},
-    "version": null,
-    "releases": [],
-    "priority": 2,
-    "artifacts": [],
-    "next_gate": "Metering decode informs ShowControl analyzer lane.",
-    "doctrine_notes": []
-  },
-  {
-    "id": "lighting-control-suite",
-    "name": "Lighting Control Suite",
-    "lane": "pipeline",
-    "cluster": "show-control",
-    "state": "r-d",
-    "maturity": 2,
-    "summary": "DMX/Art-Net/S-Scan lighting control + 2D stage viz + fixture library — Electron.",
-    "local_path": "C:\\Users\\htsou\\CascadeProjects\\lighting-control-suite",
-    "repos": {"dev": null, "public": null, "sdk": null},
-    "contracts_out": [],
-    "contracts_in": [],
-    "claims": {},
-    "version": null,
-    "releases": [],
-    "priority": 3,
-    "artifacts": [],
-    "next_gate": "Evaluate as show-control lighting lane vs standalone utility.",
-    "doctrine_notes": []
-  },
-  {
-    "id": "audionodelab",
-    "name": "AudioNodeLab",
-    "lane": "pipeline",
-    "cluster": "show-control",
-    "state": "spike",
-    "maturity": 1,
-    "summary": "WPF node-graph audio editor — routing UI R&D for matrix surfaces.",
-    "local_path": "C:\\Users\\htsou\\CascadeProjects\\AudioNodeLab",
-    "repos": {"dev": null, "public": null, "sdk": null},
-    "contracts_out": [],
-    "contracts_in": [],
-    "claims": {},
-    "version": null,
-    "releases": [],
-    "priority": 3,
-    "artifacts": [],
-    "next_gate": "Decide if node-graph UX belongs in ShowControl matrix UI.",
-    "doctrine_notes": []
-  },
-  {
-    "id": "claritybox",
-    "name": "TheBox / ClarityBox",
-    "lane": "pipeline",
-    "cluster": "show-control",
-    "state": "r-d",
-    "maturity": 2,
-    "summary": "Audio-routing box project — AUDIO_ROUTING + BUILD_COMPATIBILITY docs; three sibling trees (TheClarityBox-main, 256-62-thebox-clarity box, 256-62-TheBox-main).",
-    "local_path": "D:\\Home Projects\\TheClarityBox-main",
-    "repos": {"dev": null, "public": null, "sdk": null},
-    "contracts_out": [],
-    "contracts_in": [],
-    "claims": {},
-    "version": null,
-    "releases": [],
-    "priority": 3,
-    "artifacts": [],
-    "next_gate": "Dedupe three sibling trees; adjudicate vs ShowControl matrix overlap.",
-    "doctrine_notes": ["three sibling copies in D:\\Home Projects — canonical tree needs declaring"]
-  }
+    {
+        "id":  "showcontrol-engine",
+        "name":  "ShowControl Engine",
+        "lane":  "pipeline",
+        "cluster":  "show-control",
+        "state":  "pipeline",
+        "maturity":  3,
+        "summary":  "Rack-appliance automatic show control for cruise ships \u0026 theme parks — brain→matrix→analyzer, \u003c10ms decisions, act presets, operator arm-and-walk-away.",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\ShowControlEngine",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+                              "SHOWCONTROL-SEAM (planned)"
+                          ],
+        "contracts_in":  [
+                             "RESONATEX-SEAM (planned)",
+                             "RDMA transport patterns"
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  1,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "Write the matrix/analyzer contract doc — the \u0027ResonateX-SEAM for show control\u0027.",
+        "doctrine_notes":  [
+
+                           ],
+        "parent":  null
+    },
+    {
+        "id":  "wing-control-bridge",
+        "name":  "Wing Control Bridge",
+        "lane":  "pipeline",
+        "cluster":  "show-control",
+        "state":  "r-d",
+        "maturity":  3,
+        "summary":  "OSC control-plane bridge for Behringer Wing consoles — lock-free RDMA transport, subscription mux, failover, heartbeat watchdog.",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\WingControlBridge",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  2,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "Feeds transport/failover methods into ShowControl Engine.",
+        "doctrine_notes":  [
+
+                           ],
+        "parent":  null
+    },
+    {
+        "id":  "wing-rta",
+        "name":  "Wing RTA",
+        "lane":  "pipeline",
+        "cluster":  "show-control",
+        "state":  "r-d",
+        "maturity":  2,
+        "summary":  "Real-time analyzer reading Wing native protocol metering (ch3 UDP) — web UI + CLI, auto-discovery.",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\WingRTA",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  2,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "Metering decode informs ShowControl analyzer lane.",
+        "doctrine_notes":  [
+
+                           ],
+        "parent":  null
+    },
+    {
+        "id":  "lighting-control-suite",
+        "name":  "Lighting Control Suite",
+        "lane":  "pipeline",
+        "cluster":  "show-control",
+        "state":  "r-d",
+        "maturity":  2,
+        "summary":  "DMX/Art-Net/S-Scan lighting control + 2D stage viz + fixture library — Electron.",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\lighting-control-suite",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "Evaluate as show-control lighting lane vs standalone utility.",
+        "doctrine_notes":  [
+
+                           ],
+        "parent":  null
+    },
+    {
+        "id":  "audionodelab",
+        "name":  "AudioNodeLab",
+        "lane":  "pipeline",
+        "cluster":  "show-control",
+        "state":  "spike",
+        "maturity":  1,
+        "summary":  "WPF node-graph audio editor — routing UI R\u0026D for matrix surfaces.",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\AudioNodeLab",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "Decide if node-graph UX belongs in ShowControl matrix UI.",
+        "doctrine_notes":  [
+
+                           ],
+        "parent":  null
+    },
+    {
+        "id":  "claritybox",
+        "name":  "TheBox / ClarityBox",
+        "lane":  "pipeline",
+        "cluster":  "show-control",
+        "state":  "r-d",
+        "maturity":  2,
+        "summary":  "Audio-routing box project — AUDIO_ROUTING + BUILD_COMPATIBILITY docs; three sibling trees (TheClarityBox-main, 256-62-thebox-clarity box, 256-62-TheBox-main).",
+        "local_path":  "D:\\Home Projects\\TheClarityBox-main",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "Dedupe three sibling trees; adjudicate vs ShowControl matrix overlap.",
+        "doctrine_notes":  [
+                               "three sibling copies in D:\\Home Projects — canonical tree needs declaring"
+                           ],
+        "parent":  null
+    },
+    {
+        "id":  "claritybox-256-62-clarity",
+        "name":  "256-62-thebox-clarity box",
+        "lane":  "pipeline",
+        "cluster":  null,
+        "parent":  "claritybox",
+        "state":  "r-d",
+        "maturity":  1,
+        "summary":  "ClarityBox sibling tree - dedupe pending",
+        "local_path":  "D:\\Home Projects\\256-62-thebox-clarity box",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "claritybox-256-62-thebox",
+        "name":  "256-62-TheBox-main",
+        "lane":  "pipeline",
+        "cluster":  null,
+        "parent":  "claritybox",
+        "state":  "r-d",
+        "maturity":  1,
+        "summary":  "ClarityBox sibling tree - dedupe pending",
+        "local_path":  "D:\\Home Projects\\256-62-TheBox-main",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    }
 ]

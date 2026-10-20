@@ -1,123 +1,261 @@
 [
-  {
-    "id": "patch-bay",
-    "name": "Patch Bay",
-    "lane": "pipeline",
-    "cluster": "local-ai",
-    "state": "product",
-    "maturity": 3,
-    "summary": "Declarative custom-mode authoring inside RTX AV — JSON→validated grammar→HLSL→live registration. The AI contract surface.",
-    "local_path": "C:\\Users\\htsou\\CascadeProjects\\RTXAudioVisualizer\\v2\\DXRenderer",
-    "repos": {"dev": "AudioVisuliserDX12U", "public": null, "sdk": "RTX-Audio-Visualizer-SDK"},
-    "contracts_out": ["PATCH-GRAMMAR"],
-    "contracts_in": ["AUDIO-BRAIN"],
-    "claims": {},
-    "version": "1.1.0",
-    "releases": [],
-    "priority": 0,
-    "artifacts": [],
-    "parent": "rtx-audio-visualizer",
-    "next_gate": "Headless entry — file inbox or CLI into ValidateDef→SaveDefFile→RegisterRuntimeMode so a local model authors without WinForms.",
-    "doctrine_notes": []
-  },
-  {
-    "id": "ai-rtx-forge",
-    "name": "AI RTX Forge",
-    "lane": "pipeline",
-    "cluster": "local-ai",
-    "state": "r-d",
-    "maturity": 2,
-    "summary": "Standalone Ollama HLSL/GLSL/mesh generator — Patch Bay's spiritual predecessor.",
-    "local_path": "C:\\Users\\htsou\\CascadeProjects\\ai-rtx-forge",
-    "repos": {"dev": null, "public": null, "sdk": null},
-    "contracts_out": [],
-    "contracts_in": [],
-    "claims": {},
-    "version": null,
-    "releases": [],
-    "priority": 2,
-    "artifacts": [],
-    "next_gate": "Merge or retire — Patch Bay now owns the governed authoring lane.",
-    "doctrine_notes": []
-  },
-  {
-    "id": "ai-3d-creator",
-    "name": "AI 3D Creator",
-    "lane": "pipeline",
-    "cluster": "local-ai",
-    "state": "r-d",
-    "maturity": 2,
-    "summary": "Three.js scene generation via local LLM, sandboxed viewport iteration.",
-    "local_path": "C:\\Users\\htsou\\CascadeProjects\\ai-3d-creator",
-    "repos": {"dev": null, "public": null, "sdk": null},
-    "contracts_out": [],
-    "contracts_in": [],
-    "claims": {},
-    "version": null,
-    "releases": [],
-    "priority": 2,
-    "artifacts": [],
-    "next_gate": "Assess as authoring-surface R&D feeding the local-AI lane.",
-    "doctrine_notes": []
-  },
-  {
-    "id": "smc-autosort",
-    "name": "GameBot (smc-autosort)",
-    "lane": "pipeline",
-    "cluster": "local-ai",
-    "state": "r-d",
-    "maturity": 2,
-    "summary": "Ollama-vision screen→model→input game automation (offline/singleplayer only). Vision-loop discipline R&D.",
-    "local_path": "C:\\Users\\htsou\\CascadeProjects\\smc-autosort",
-    "repos": {"dev": null, "public": null, "sdk": null},
-    "contracts_out": [],
-    "contracts_in": [],
-    "claims": {},
-    "version": null,
-    "releases": [],
-    "priority": 2,
-    "artifacts": [],
-    "next_gate": "Vision-loop patterns feed OllamaVisionFeedback + Patch Bay AI review.",
-    "doctrine_notes": []
-  },
-  {
-    "id": "easyconvert",
-    "name": "EasyConvert",
-    "lane": "pipeline",
-    "cluster": "local-ai",
-    "state": "r-d",
-    "maturity": 2,
-    "summary": "Senior-friendly file converter w/ portable local Ollama assistant — USB-portable, cross-platform.",
-    "local_path": "C:\\Users\\htsou\\CascadeProjects\\easyconvert",
-    "repos": {"dev": null, "public": null, "sdk": null},
-    "contracts_out": [],
-    "contracts_in": [],
-    "claims": {},
-    "version": null,
-    "releases": [],
-    "priority": 3,
-    "artifacts": [],
-    "next_gate": "Near-product: accessibility niche; decide ship vs fold into AI lane learnings.",
-    "doctrine_notes": []
-  },
-  {
-    "id": "codesurfer-mobileide",
-    "name": "CodeSurfer MobileIDE",
-    "lane": "pipeline",
-    "cluster": "local-ai",
-    "state": "r-d",
-    "maturity": 2,
-    "summary": "Mobile IDE with local Qwen Coder integration — AI-assisted coding on-device. Two trees: E:\\CodeSurfer-MobileIDE (remote) and E:\\codesurfer_mobile (dup?).",
-    "local_path": "E:\\CodeSurfer-MobileIDE",
-    "repos": {"dev": "CodeSurfer-MobileIDE", "public": null, "sdk": null},
-    "contracts_out": [],
-    "contracts_in": ["ollama-local"],
-    "claims": {},
-    "version": null,
-    "releases": [],
-    "priority": 3,
-    "artifacts": [],
-    "next_gate": "Dedupe the two trees (codesurfer_mobile has no remote); adjudicate product vs tooling.",
-    "doctrine_notes": ["duplicate tree E:\\codesurfer_mobile — needs merge-or-delete adjudication"]
-  }
+    {
+        "id":  "patch-bay",
+        "name":  "Patch Bay",
+        "lane":  "pipeline",
+        "cluster":  "local-ai",
+        "state":  "product",
+        "maturity":  3,
+        "summary":  "Declarative custom-mode authoring inside RTX AV — JSON→validated grammar→HLSL→live registration. The AI contract surface.",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\RTXAudioVisualizer\\v2\\DXRenderer",
+        "repos":  {
+                      "dev":  "AudioVisuliserDX12U",
+                      "public":  null,
+                      "sdk":  "RTX-Audio-Visualizer-SDK"
+                  },
+        "contracts_out":  [
+                              "PATCH-GRAMMAR"
+                          ],
+        "contracts_in":  [
+                             "AUDIO-BRAIN"
+                         ],
+        "claims":  {
+
+                   },
+        "version":  "1.1.0",
+        "releases":  [
+
+                     ],
+        "priority":  0,
+        "artifacts":  [
+
+                      ],
+        "parent":  "rtx-audio-visualizer",
+        "next_gate":  "Headless entry — file inbox or CLI into ValidateDef→SaveDefFile→RegisterRuntimeMode so a local model authors without WinForms.",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "ai-rtx-forge",
+        "name":  "AI RTX Forge",
+        "lane":  "pipeline",
+        "cluster":  "local-ai",
+        "state":  "r-d",
+        "maturity":  2,
+        "summary":  "Standalone Ollama HLSL/GLSL/mesh generator — Patch Bay\u0027s spiritual predecessor.",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\ai-rtx-forge",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  2,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "Merge or retire — Patch Bay now owns the governed authoring lane.",
+        "doctrine_notes":  [
+
+                           ],
+        "parent":  null
+    },
+    {
+        "id":  "ai-3d-creator",
+        "name":  "AI 3D Creator",
+        "lane":  "pipeline",
+        "cluster":  "local-ai",
+        "state":  "r-d",
+        "maturity":  2,
+        "summary":  "Three.js scene generation via local LLM, sandboxed viewport iteration.",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\ai-3d-creator",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  2,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "Assess as authoring-surface R\u0026D feeding the local-AI lane.",
+        "doctrine_notes":  [
+
+                           ],
+        "parent":  null
+    },
+    {
+        "id":  "smc-autosort",
+        "name":  "GameBot (smc-autosort)",
+        "lane":  "pipeline",
+        "cluster":  "local-ai",
+        "state":  "r-d",
+        "maturity":  2,
+        "summary":  "Ollama-vision screen→model→input game automation (offline/singleplayer only). Vision-loop discipline R\u0026D.",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\smc-autosort",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  2,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "Vision-loop patterns feed OllamaVisionFeedback + Patch Bay AI review.",
+        "doctrine_notes":  [
+
+                           ],
+        "parent":  null
+    },
+    {
+        "id":  "easyconvert",
+        "name":  "EasyConvert",
+        "lane":  "pipeline",
+        "cluster":  "local-ai",
+        "state":  "r-d",
+        "maturity":  2,
+        "summary":  "Senior-friendly file converter w/ portable local Ollama assistant — USB-portable, cross-platform.",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\easyconvert",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "Near-product: accessibility niche; decide ship vs fold into AI lane learnings.",
+        "doctrine_notes":  [
+
+                           ],
+        "parent":  null
+    },
+    {
+        "id":  "codesurfer-mobileide",
+        "name":  "CodeSurfer MobileIDE",
+        "lane":  "pipeline",
+        "cluster":  "local-ai",
+        "state":  "r-d",
+        "maturity":  2,
+        "summary":  "Mobile IDE with local Qwen Coder integration — AI-assisted coding on-device. Two trees: E:\\CodeSurfer-MobileIDE (remote) and E:\\codesurfer_mobile (dup?).",
+        "local_path":  "E:\\CodeSurfer-MobileIDE",
+        "repos":  {
+                      "dev":  "CodeSurfer-MobileIDE",
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+                             "ollama-local"
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "Dedupe the two trees (codesurfer_mobile has no remote); adjudicate product vs tooling.",
+        "doctrine_notes":  [
+                               "duplicate tree E:\\codesurfer_mobile — needs merge-or-delete adjudication"
+                           ],
+        "parent":  null
+    },
+    {
+        "id":  "codesurfer-mobile",
+        "name":  "codesurfer_mobile",
+        "lane":  "pipeline",
+        "cluster":  null,
+        "parent":  "codesurfer-mobileide",
+        "state":  "r-d",
+        "maturity":  1,
+        "summary":  "second CodeSurfer tree, no remote - dedupe vs CodeSurfer-MobileIDE pending",
+        "local_path":  "E:\\codesurfer_mobile",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    }
 ]

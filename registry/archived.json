@@ -1,42 +1,1852 @@
 [
-  {
-    "id": "av-predecessors",
-    "name": "Audio visualizer predecessors",
-    "lane": "archived",
-    "cluster": null,
-    "state": "archived",
-    "maturity": 1,
-    "summary": "AudioVisualizer, gpu_audio_visualizer, NEWAudioVisuliser, windsurf-project (JUCE/C++), StageSim* (CascadeProjects); E:\\AudioVisualizer, E:\\CascadeProjects\\NEWAudioVisuliser, D:\\Home Projects\\audio visulizer — superseded by RTX AV v2. Mine for algorithms; never resurrect.",
-    "local_path": "C:\\Users\\htsou\\CascadeProjects",
-    "repos": {"dev": null, "public": null, "sdk": null},
-    "contracts_out": [],
-    "contracts_in": [],
-    "claims": {},
-    "version": null,
-    "releases": [],
-    "priority": 3,
-    "artifacts": [],
-    "next_gate": "none",
-    "doctrine_notes": []
-  },
-  {
-    "id": "windsurf-spikes",
-    "name": "Assorted spikes",
-    "lane": "archived",
-    "cluster": null,
-    "state": "archived",
-    "maturity": 1,
-    "summary": "windsurf-project-2..8, art-app, garden-companion, vegas-sphere-experience, ai-portal, MedievalToModern, hydro-tycoon, SettlementBuilder, skull-kid-modern, cnc_game (CascadeProjects); windsurf-project + -1..6 (E:/D: CascadeProjects), SphereVegas, 007 First Light, GMA, Cascade, osint-worksation stale-clone (E:); worldview, mct, pcview, FileConverter, MyVTOL, Visentrix website (D:\\Home Projects) — parked/unadjudicated experiments.",
-    "local_path": "C:\\Users\\htsou\\CascadeProjects",
-    "repos": {"dev": null, "public": null, "sdk": null},
-    "contracts_out": [],
-    "contracts_in": [],
-    "claims": {},
-    "version": null,
-    "releases": [],
-    "priority": 3,
-    "artifacts": [],
-    "next_gate": "Adjudicate leftovers — worldview, mct, pcview, FileConverter, MyVTOL, SphereVegas, 007 First Light may still be alive; operator call on keep-vs-archive.",
-    "doctrine_notes": ["listed from directory survey without per-project adjudication — operator review needed"]
-  }
+    {
+        "id":  "av-predecessors",
+        "name":  "Audio visualizer predecessors",
+        "lane":  "archived",
+        "cluster":  null,
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "AudioVisualizer, gpu_audio_visualizer, NEWAudioVisuliser, windsurf-project (JUCE/C++), StageSim* (CascadeProjects); E:\\AudioVisualizer, E:\\CascadeProjects\\NEWAudioVisuliser, D:\\Home Projects\\audio visulizer — superseded by RTX AV v2. Mine for algorithms; never resurrect.",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ],
+        "parent":  null
+    },
+    {
+        "id":  "windsurf-spikes",
+        "name":  "Assorted spikes",
+        "lane":  "archived",
+        "cluster":  null,
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "windsurf-project-2..8, art-app, garden-companion, vegas-sphere-experience, ai-portal, MedievalToModern, hydro-tycoon, SettlementBuilder, skull-kid-modern, cnc_game (CascadeProjects); windsurf-project + -1..6 (E:/D: CascadeProjects), SphereVegas, 007 First Light, GMA, Cascade, osint-worksation stale-clone (E:); worldview, mct, pcview, FileConverter, MyVTOL, Visentrix website (D:\\Home Projects) — parked/unadjudicated experiments.",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "Adjudicate leftovers — worldview, mct, pcview, FileConverter, MyVTOL, SphereVegas, 007 First Light may still be alive; operator call on keep-vs-archive.",
+        "doctrine_notes":  [
+                               "listed from directory survey without per-project adjudication — operator review needed"
+                           ],
+        "parent":  null
+    },
+    {
+        "id":  "audiovisualizer-c AudioVisualizer (C:) C:\\Users\\htsou\\CascadeProjects\\AudioVisualizer",
+        "name":  null,
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "av-predecessors",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  null,
+        "local_path":  null,
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "audiovisualizer-e",
+        "name":  "AudioVisualizer (E:)",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "av-predecessors",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "JUCE-era predecessor, E: tree",
+        "local_path":  "E:\\AudioVisualizer",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "gpu-audio-visualizer gpu_audio_visualizer C:\\Users\\htsou\\CascadeProjects\\gpu_audio_visualizer",
+        "name":  null,
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "av-predecessors",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  null,
+        "local_path":  null,
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "newaudiovisuliser-c NEWAudioVisuliser (C:) C:\\Users\\htsou\\CascadeProjects\\NEWAudioVisuliser",
+        "name":  null,
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "av-predecessors",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  null,
+        "local_path":  null,
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "newaudiovisuliser-e NEWAudioVisuliser (E:) E:\\CascadeProjects\\NEWAudioVisuliser",
+        "name":  null,
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "av-predecessors",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  null,
+        "local_path":  null,
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "audiovisualizer-d audio visulizer (D:) D:\\Home Projects\\audio visulizer",
+        "name":  null,
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "av-predecessors",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  null,
+        "local_path":  null,
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "stagesim-decompiled StageSimDecompiled C:\\Users\\htsou\\CascadeProjects\\StageSimDecompiled",
+        "name":  null,
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "av-predecessors",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  null,
+        "local_path":  null,
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "stagesim-wasapi StageSimWASAPI C:\\Users\\htsou\\CascadeProjects\\StageSimWASAPI",
+        "name":  null,
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "av-predecessors",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  null,
+        "local_path":  null,
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "windsurf-project",
+        "name":  "windsurf-project",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "parked spike in C:\\Users\\htsou\\CascadeProjects",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\windsurf-project",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "windsurf-project-2",
+        "name":  "windsurf-project-2",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "parked spike in C:\\Users\\htsou\\CascadeProjects",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\windsurf-project-2",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "windsurf-project-3",
+        "name":  "windsurf-project-3",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "parked spike in C:\\Users\\htsou\\CascadeProjects",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\windsurf-project-3",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "windsurf-project-4",
+        "name":  "windsurf-project-4",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "parked spike in C:\\Users\\htsou\\CascadeProjects",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\windsurf-project-4",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "windsurf-project-5",
+        "name":  "windsurf-project-5",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "parked spike in C:\\Users\\htsou\\CascadeProjects",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\windsurf-project-5",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "windsurf-project-6",
+        "name":  "windsurf-project-6",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "parked spike in C:\\Users\\htsou\\CascadeProjects",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\windsurf-project-6",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "windsurf-project-7",
+        "name":  "windsurf-project-7",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "parked spike in C:\\Users\\htsou\\CascadeProjects",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\windsurf-project-7",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "windsurf-project-8",
+        "name":  "windsurf-project-8",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "parked spike in C:\\Users\\htsou\\CascadeProjects",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\windsurf-project-8",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "art-app",
+        "name":  "art-app",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "parked spike in C:\\Users\\htsou\\CascadeProjects",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\art-app",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "garden-companion",
+        "name":  "garden-companion",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "parked spike in C:\\Users\\htsou\\CascadeProjects",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\garden-companion",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "hydro-tycoon",
+        "name":  "hydro-tycoon",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "parked spike in C:\\Users\\htsou\\CascadeProjects",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\hydro-tycoon",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "medievaltomodern",
+        "name":  "MedievalToModern",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "parked spike in C:\\Users\\htsou\\CascadeProjects",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\MedievalToModern",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "settlementbuilder",
+        "name":  "SettlementBuilder",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "parked spike in C:\\Users\\htsou\\CascadeProjects",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\SettlementBuilder",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "skull-kid-modern",
+        "name":  "skull-kid-modern",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "parked spike in C:\\Users\\htsou\\CascadeProjects",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\skull-kid-modern",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "ai-portal",
+        "name":  "ai-portal",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "parked spike in C:\\Users\\htsou\\CascadeProjects",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\ai-portal",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "vegas-sphere-experience",
+        "name":  "vegas-sphere-experience",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "parked spike in C:\\Users\\htsou\\CascadeProjects",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\vegas-sphere-experience",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "age-estimation-prototype",
+        "name":  "age-estimation-prototype",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "parked spike in C:\\Users\\htsou\\CascadeProjects",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\age-estimation-prototype",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "cornish-coast",
+        "name":  "cornish-coast",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "parked spike in C:\\Users\\htsou\\CascadeProjects",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\cornish-coast",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "windsurf-project-e",
+        "name":  "windsurf-project (E:)",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "parked spike in E:\\CascadeProjects",
+        "local_path":  "E:\\CascadeProjects\\windsurf-project",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "windsurf-project-2-e",
+        "name":  "windsurf-project-2 (E:)",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "parked spike in E:\\CascadeProjects",
+        "local_path":  "E:\\CascadeProjects\\windsurf-project-2",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "windsurf-project-3-e",
+        "name":  "windsurf-project-3 (E:)",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "parked spike in E:\\CascadeProjects",
+        "local_path":  "E:\\CascadeProjects\\windsurf-project-3",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "windsurf-project-4-e",
+        "name":  "windsurf-project-4 (E:)",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "parked spike in E:\\CascadeProjects",
+        "local_path":  "E:\\CascadeProjects\\windsurf-project-4",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "windsurf-project-5-e",
+        "name":  "windsurf-project-5 (E:)",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "parked spike in E:\\CascadeProjects",
+        "local_path":  "E:\\CascadeProjects\\windsurf-project-5",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "windsurf-project-6-e",
+        "name":  "windsurf-project-6 (E:)",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "parked spike in E:\\CascadeProjects",
+        "local_path":  "E:\\CascadeProjects\\windsurf-project-6",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "windsurf-project-d",
+        "name":  "windsurf-project (D:)",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "parked spike in D:\\CascadeProjects",
+        "local_path":  "D:\\CascadeProjects\\windsurf-project",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "nrs-c",
+        "name":  "NrS (C: copy)",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "stale copy - live tree is E:\\CascadeProjects\\NrS with remote",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\NrS",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "007-first-light",
+        "name":  "007 First Light",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "E: loose dir - unadjudicated",
+        "local_path":  "E:\\007 First Light",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "spherevegas",
+        "name":  "SphereVegas",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "E: loose dir - vegas sphere experience",
+        "local_path":  "E:\\SphereVegas",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "gma",
+        "name":  "GMA",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "E: loose dir - unadjudicated",
+        "local_path":  "E:\\GMA",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "e-cascade-dir",
+        "name":  "Cascade (E: root)",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "E: loose root dir holding gMA2 + homelab_ecosystem + storage-manager (children tracked separately)",
+        "local_path":  "E:\\Cascade",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "worldview",
+        "name":  "worldview",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "D: unadjudicated",
+        "local_path":  "D:\\Home Projects\\worldview",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "mct",
+        "name":  "mct",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "D: unadjudicated",
+        "local_path":  "D:\\Home Projects\\mct",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "pcview",
+        "name":  "pcview",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "D: unadjudicated",
+        "local_path":  "D:\\Home Projects\\pcview",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "fileconverter",
+        "name":  "FileConverter",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "D: unadjudicated - has README",
+        "local_path":  "D:\\Home Projects\\FileConverter",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "myvtol",
+        "name":  "MyVTOL",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "D: unadjudicated - VTOL sim project",
+        "local_path":  "D:\\Home Projects\\MyVTOL",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "visentrix-website",
+        "name":  "Visentrix website",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "old-brand site - superseded by sentinal-systems-website",
+        "local_path":  "D:\\Home Projects\\Visentrix website",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "iamtheone",
+        "name":  "I\u0027amTheOne",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "collective app spike - remote Visentrix/Collectiive",
+        "local_path":  "D:\\Home Projects\\I\u0027amTheOne",
+        "repos":  {
+                      "dev":  "Collectiive",
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "naudio-dep",
+        "name":  "naudio1.10",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "third-party NAudio checkout - dep, not a project",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\naudio1.10",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "cascade-build-dir",
+        "name":  "build",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "build-output dir in projects root - housekeeping candidate",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\build",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    },
+    {
+        "id":  "cascade-readme-dir",
+        "name":  "readme",
+        "lane":  "archived",
+        "cluster":  null,
+        "parent":  "windsurf-spikes",
+        "state":  "archived",
+        "maturity":  1,
+        "summary":  "docs dump dir in projects root",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\readme",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "none",
+        "doctrine_notes":  [
+
+                           ]
+    }
 ]

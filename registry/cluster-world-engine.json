@@ -1,142 +1,261 @@
 [
-  {
-    "id": "osint-global-os",
-    "name": "OSINT Global OS",
-    "lane": "pipeline",
-    "cluster": "world-engine",
-    "state": "product",
-    "maturity": 3,
-    "summary": "SAR/geospatial intelligence console — Fall→Flow→Find pipeline, 7-model prediction, climate integrity, local AI analyst. v1.2.0 stable.",
-    "local_path": "C:\\Users\\htsou\\CascadeProjects\\osint-global-os",
-    "repos": {"dev": null, "public": null, "sdk": null},
-    "contracts_out": [],
-    "contracts_in": ["Sentinel world data"],
-    "claims": {"version": "1.2.0"},
-    "version": "1.2.0",
-    "releases": [],
-    "priority": 1,
-    "artifacts": [],
-    "next_gate": "Relationship to Workstation/HyperForge — consolidate vs federate the Earth lanes.",
-    "doctrine_notes": []
-  },
-  {
-    "id": "terrain-scout",
-    "name": "Terrain Scout",
-    "lane": "pipeline",
-    "cluster": "world-engine",
-    "state": "pipeline",
-    "maturity": 2,
-    "summary": "SAR desktop console alpha — the Fall→Flow→Find pipeline osint-global-os grew from.",
-    "local_path": "C:\\Users\\htsou\\CascadeProjects\\terrain-scout",
-    "repos": {"dev": null, "public": null, "sdk": null},
-    "contracts_out": [],
-    "contracts_in": [],
-    "claims": {},
-    "version": null,
-    "releases": [],
-    "priority": 3,
-    "artifacts": [],
-    "next_gate": "Likely superseded by osint-global-os — confirm and archive.",
-    "doctrine_notes": ["candidate for archival — verify supersession first"]
-  },
-  {
-    "id": "vrestateviewer",
-    "name": "VR Estate Viewer",
-    "lane": "pipeline",
-    "cluster": "world-engine",
-    "state": "r-d",
-    "maturity": 2,
-    "summary": "DX12U+OpenXR property viewer cloned from AV architecture — proof the renderer stack ports to verticals.",
-    "local_path": "C:\\Users\\htsou\\CascadeProjects\\VREstateViewer",
-    "repos": {"dev": null, "public": null, "sdk": null},
-    "contracts_out": [],
-    "contracts_in": ["cloned AV transport/renderer patterns"],
-    "claims": {},
-    "version": null,
-    "releases": [],
-    "priority": 2,
-    "artifacts": [],
-    "next_gate": "Dormant vertical — reactivate if property-viewer demand appears.",
-    "doctrine_notes": []
-  },
-  {
-    "id": "fractal-canvas",
-    "name": "FractalCanvas",
-    "lane": "pipeline",
-    "cluster": "world-engine",
-    "state": "r-d",
-    "maturity": 2,
-    "summary": "Native wgpu 3D spatial painting — strokes in 3D space, symmetry, layers, OpenXR.",
-    "local_path": "C:\\Users\\htsou\\CascadeProjects\\fractal-canvas",
-    "repos": {"dev": null, "public": null, "sdk": null},
-    "contracts_out": [],
-    "contracts_in": [],
-    "claims": {},
-    "version": null,
-    "releases": [],
-    "priority": 2,
-    "artifacts": [],
-    "next_gate": "Strong native-app R&D; VR paint vertical when engine lane matures.",
-    "doctrine_notes": []
-  },
-  {
-    "id": "quest-low-light",
-    "name": "Quest Low-Light Vision",
-    "lane": "pipeline",
-    "cluster": "world-engine",
-    "state": "spike",
-    "maturity": 1,
-    "summary": "Quest 3s passthrough low-light enhancement — Unity, IR+RGB fusion.",
-    "local_path": "C:\\Users\\htsou\\CascadeProjects\\QuestLowLightVision",
-    "repos": {"dev": null, "public": null, "sdk": null},
-    "contracts_out": [],
-    "contracts_in": [],
-    "claims": {},
-    "version": null,
-    "releases": [],
-    "priority": 3,
-    "artifacts": [],
-    "next_gate": "Hardware spike — revisit when VisionPro/Quest lane opens.",
-    "doctrine_notes": []
-  },
-  {
-    "id": "sandbox3d",
-    "name": "Sandbox3D",
-    "lane": "pipeline",
-    "cluster": "world-engine",
-    "state": "r-d",
-    "maturity": 1,
-    "summary": "C++/OpenGL voxel colony builder — logistics sim R&D feeding engine gameplay thinking.",
-    "local_path": "C:\\Users\\htsou\\CascadeProjects\\Sandbox3D",
-    "repos": {"dev": null, "public": null, "sdk": null},
-    "contracts_out": [],
-    "contracts_in": [],
-    "claims": {},
-    "version": null,
-    "releases": [],
-    "priority": 3,
-    "artifacts": [],
-    "next_gate": "Gameplay/sim R&D — colony systems may inform HyperForge civ layer.",
-    "doctrine_notes": []
-  },
-  {
-    "id": "canal-sim",
-    "name": "Canal Sim",
-    "lane": "pipeline",
-    "cluster": "world-engine",
-    "state": "spike",
-    "maturity": 1,
-    "summary": "Godot canal boat-life sim — OSM waterway data milestone pending.",
-    "local_path": "C:\\Users\\htsou\\CascadeProjects\\canal-sim",
-    "repos": {"dev": null, "public": null, "sdk": null},
-    "contracts_out": [],
-    "contracts_in": [],
-    "claims": {},
-    "version": null,
-    "releases": [],
-    "priority": 3,
-    "artifacts": [],
-    "next_gate": "OSM import prototype or park.",
-    "doctrine_notes": []
-  }
+    {
+        "id":  "osint-global-os",
+        "name":  "OSINT Global OS",
+        "lane":  "pipeline",
+        "cluster":  "world-engine",
+        "state":  "product",
+        "maturity":  3,
+        "summary":  "SAR/geospatial intelligence console — Fall→Flow→Find pipeline, 7-model prediction, climate integrity, local AI analyst. v1.2.0 stable.",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\osint-global-os",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+                             "Sentinel world data"
+                         ],
+        "claims":  {
+                       "version":  "1.2.0"
+                   },
+        "version":  "1.2.0",
+        "releases":  [
+
+                     ],
+        "priority":  1,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "Relationship to Workstation/HyperForge — consolidate vs federate the Earth lanes.",
+        "doctrine_notes":  [
+
+                           ],
+        "parent":  null
+    },
+    {
+        "id":  "terrain-scout",
+        "name":  "Terrain Scout",
+        "lane":  "pipeline",
+        "cluster":  "world-engine",
+        "state":  "pipeline",
+        "maturity":  2,
+        "summary":  "SAR desktop console alpha — the Fall→Flow→Find pipeline osint-global-os grew from.",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\terrain-scout",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "Likely superseded by osint-global-os — confirm and archive.",
+        "doctrine_notes":  [
+                               "candidate for archival — verify supersession first"
+                           ],
+        "parent":  null
+    },
+    {
+        "id":  "vrestateviewer",
+        "name":  "VR Estate Viewer",
+        "lane":  "pipeline",
+        "cluster":  "world-engine",
+        "state":  "r-d",
+        "maturity":  2,
+        "summary":  "DX12U+OpenXR property viewer cloned from AV architecture — proof the renderer stack ports to verticals.",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\VREstateViewer",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+                             "cloned AV transport/renderer patterns"
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  2,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "Dormant vertical — reactivate if property-viewer demand appears.",
+        "doctrine_notes":  [
+
+                           ],
+        "parent":  null
+    },
+    {
+        "id":  "fractal-canvas",
+        "name":  "FractalCanvas",
+        "lane":  "pipeline",
+        "cluster":  "world-engine",
+        "state":  "r-d",
+        "maturity":  2,
+        "summary":  "Native wgpu 3D spatial painting — strokes in 3D space, symmetry, layers, OpenXR.",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\fractal-canvas",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  2,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "Strong native-app R\u0026D; VR paint vertical when engine lane matures.",
+        "doctrine_notes":  [
+
+                           ],
+        "parent":  null
+    },
+    {
+        "id":  "quest-low-light",
+        "name":  "Quest Low-Light Vision",
+        "lane":  "pipeline",
+        "cluster":  "world-engine",
+        "state":  "spike",
+        "maturity":  1,
+        "summary":  "Quest 3s passthrough low-light enhancement — Unity, IR+RGB fusion.",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\QuestLowLightVision",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "Hardware spike — revisit when VisionPro/Quest lane opens.",
+        "doctrine_notes":  [
+
+                           ],
+        "parent":  null
+    },
+    {
+        "id":  "sandbox3d",
+        "name":  "Sandbox3D",
+        "lane":  "pipeline",
+        "cluster":  "world-engine",
+        "state":  "r-d",
+        "maturity":  1,
+        "summary":  "C++/OpenGL voxel colony builder — logistics sim R\u0026D feeding engine gameplay thinking.",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\Sandbox3D",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "Gameplay/sim R\u0026D — colony systems may inform HyperForge civ layer.",
+        "doctrine_notes":  [
+
+                           ],
+        "parent":  null
+    },
+    {
+        "id":  "canal-sim",
+        "name":  "Canal Sim",
+        "lane":  "pipeline",
+        "cluster":  "world-engine",
+        "state":  "spike",
+        "maturity":  1,
+        "summary":  "Godot canal boat-life sim — OSM waterway data milestone pending.",
+        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\canal-sim",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  3,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "OSM import prototype or park.",
+        "doctrine_notes":  [
+
+                           ],
+        "parent":  null
+    }
 ]

@@ -1,6 +1,6 @@
 ﻿# SENTINAL SYSTEMS UK — Ops Dashboard
 
-_generated: 2026-10-20T12:34:19Z · 42 entities · 0 violations · 0 unverifiable_
+_generated: 2026-10-20T12:51:06Z · 128 entities · 0 violations · 0 unverifiable_
 
 ## PRODUCT
 
@@ -12,6 +12,7 @@ _generated: 2026-10-20T12:34:19Z · 42 entities · 0 violations · 0 unverifiabl
 | OSINT Sentinal Workstation | product | ★★★ | — | Keep canonical contract healthy; port budget/residency lessons back from prod... | ok |
 | NameGuard | product | ★★★ | — | Record shipped version + release evidence (tag/asset) so the release claim is... | ok |
 | Sentinel SDK | product | ★★★ | — | Record version + confirm consumption contract with HyperForge. | ok |
+| Sentinal-Sound (Product Line #4) | product | ★ | — | none | ok |
 
 ## PIPELINE
 
@@ -23,51 +24,136 @@ _generated: 2026-10-20T12:34:19Z · 42 entities · 0 violations · 0 unverifiabl
 | OSINT Global OS | product | ★★★ | 1.2.0 | Relationship to Workstation/HyperForge — consolidate vs federate the Earth la... | ok |
 | HyperForge | r-d | ★★★ | — | ROADMAP_V2 fusion phases; ECS/physics on real Earth. No release yet — promote... | ok |
 | ResonateX | r-d | ★★★ | — | Grow feed layers L3-L6 (percept/tonal/temporal/scene); formalize feed contrac... | ok |
-| ThermalIO | r-d | ★★ | — | Genuinely novel utility — viable standalone product or Workstation module. | ok |
-| Monitoring dashboard siblings | r-d | ★ | — | Harvest domain feeds into the consolidated hub; archive the shells. | ok |
 | Wing Control Bridge | r-d | ★★★ | — | Feeds transport/failover methods into ShowControl Engine. | ok |
-| FractalCanvas | r-d | ★★ | — | Strong native-app R&D; VR paint vertical when engine lane matures. | ok |
-| VR Estate Viewer | r-d | ★★ | — | Dormant vertical — reactivate if property-viewer demand appears. | ok |
 | Wing RTA | r-d | ★★ | — | Metering decode informs ShowControl analyzer lane. | ok |
+| Monitoring dashboard siblings | r-d | ★ | — | Harvest domain feeds into the consolidated hub; archive the shells. | ok |
+| ClimateOcean Tracker | r-d | ★★ | — | Consolidation candidate — ocean domain folds into weather-radar hub. | ok |
+| AI RTX Forge | r-d | ★★ | — | Merge or retire — Patch Bay now owns the governed authoring lane. | ok |
+| FractalCanvas | r-d | ★★ | — | Strong native-app R&D; VR paint vertical when engine lane matures. | ok |
+| ThermalIO | r-d | ★★ | — | Genuinely novel utility — viable standalone product or Workstation module. | ok |
+| VR Estate Viewer | r-d | ★★ | — | Dormant vertical — reactivate if property-viewer demand appears. | ok |
 | GameBot (smc-autosort) | r-d | ★★ | — | Vision-loop patterns feed OllamaVisionFeedback + Patch Bay AI review. | ok |
 | AI 3D Creator | r-d | ★★ | — | Assess as authoring-surface R&D feeding the local-AI lane. | ok |
-| AI RTX Forge | r-d | ★★ | — | Merge or retire — Patch Bay now owns the governed authoring lane. | ok |
-| ClimateOcean Tracker | r-d | ★★ | — | Consolidation candidate — ocean domain folds into weather-radar hub. | ok |
 | Sentinal Atlas | spike | ★ | — | Prototype scanner: walk declared roots from STORAGE-STANDARD/registry, emit p... | ok |
 | Terrain Scout | pipeline | ★★ | — | Likely superseded by osint-global-os — confirm and archive. | ok |
-| Sandbox3D | r-d | ★ | — | Gameplay/sim R&D — colony systems may inform HyperForge civ layer. | ok |
-| DIY Dropbox | r-d | ★★ | — | Adjudicate: utility product or homelab infra. | ok |
 | EasyConvert | r-d | ★★ | — | Near-product: accessibility niche; decide ship vs fold into AI lane learnings. | ok |
-| SecureStream | r-d | ★★ | — | Adjudicate: pipeline product or homelab tooling. | ok |
-| NrS | r-d | ★★ | — | Adjudicate purpose and lane. | ok |
-| Lighting Control Suite | r-d | ★★ | — | Evaluate as show-control lighting lane vs standalone utility. | ok |
-| TheBox / ClarityBox | r-d | ★★ | — | Dedupe three sibling trees; adjudicate vs ShowControl matrix overlap. | ok |
-| OSINT dashboards | r-d | ★ | — | Fold into workstation OSINT lane or consolidated monitor. | ok |
 | CodeSurfer MobileIDE | r-d | ★★ | — | Dedupe the two trees (codesurfer_mobile has no remote); adjudicate product vs... | ok |
-| Canal Sim | spike | ★ | — | OSM import prototype or park. | ok |
+| 256-62-thebox-clarity box | r-d | ★ | — | none | ok |
+| 256-62-TheBox-main | r-d | ★ | — | none | ok |
+| SecureStream | r-d | ★★ | — | Adjudicate: pipeline product or homelab tooling. | ok |
+| scam-radar | r-d | ★ | — | none | ok |
+| NrS | r-d | ★★ | — | Adjudicate purpose and lane. | ok |
+| DIY Dropbox | r-d | ★★ | — | Adjudicate: utility product or homelab infra. | ok |
+| Sandbox3D | r-d | ★ | — | Gameplay/sim R&D — colony systems may inform HyperForge civ layer. | ok |
+| TheBox / ClarityBox | r-d | ★★ | — | Dedupe three sibling trees; adjudicate vs ShowControl matrix overlap. | ok |
+| vessel-tracker | r-d | ★ | — | none | ok |
+| unified-dashboard | r-d | ★ | — | none | ok |
+| osint-dashboard | r-d | ★ | — | none | ok |
+| network-monitor | r-d | ★ | — | none | ok |
+| grid-monitor | r-d | ★ | — | none | ok |
+| skywatch | r-d | ★ | — | none | ok |
+| Lighting Control Suite | r-d | ★★ | — | Evaluate as show-control lighting lane vs standalone utility. | ok |
+| codesurfer_mobile | r-d | ★ | — | none | ok |
+| OSINT dashboards | r-d | ★ | — | Fold into workstation OSINT lane or consolidated monitor. | ok |
 | AudioNodeLab | spike | ★ | — | Decide if node-graph UX belongs in ShowControl matrix UI. | ok |
 | Quest Low-Light Vision | spike | ★ | — | Hardware spike — revisit when VisionPro/Quest lane opens. | ok |
+| Canal Sim | spike | ★ | — | OSM import prototype or park. | ok |
 
 ## INFRA
 
 | Entity | State | Maturity | Ver | Next gate | Doctrine |
 |---|---|---|---|---|---|
 | Sentinal Doctrine + BIBLE (the canon) | product | ★★★ | — | Reconcile sentinal-ops doctrine/RULES.json + registry against DOCTRINE.md, PR... | ok |
+| dx11(homelab) | r-d | ★ | — | none | ok |
+| HomeLabOrchstrator | r-d | ★ | — | none | ok |
+| (HomeLab)LLM | r-d | ★ | — | none | ok |
+| homelab flightsim vr | r-d | ★ | — | none | ok |
+| module-launcher | r-d | ★ | — | none | ok |
+| launch_control | r-d | ★ | — | none | ok |
+| DIY | r-d | ★ | — | none | ok |
+| (HomeLab) VrLauncer mk2 | r-d | ★ | — | none | ok |
+| HomelabEcosystem (E:) | r-d | ★ | — | none | ok |
+| HomelabEcosystem (C:) | r-d | ★ | — | none | ok |
 | Homelab stack | r-d | ★ | — | Internal infra — no product intent; index for completeness. | ok |
+| homelab_ecosystem (E:\Cascade) | r-d | ★ | — | none | ok |
+| (HomeLab) VR Launcher | r-d | ★ | — | none | ok |
+| (HomeLab) AnyMaker | r-d | ★ | — | none | ok |
+| storage-manager | r-d | ★ | — | none | ok |
 
 ## PRIVATE-RD
 
 | Entity | State | Maturity | Ver | Next gate | Doctrine |
 |---|---|---|---|---|---|
+| sh1mtbtw (C:) | r-d | ★ | — | none | ok |
+| cnc_game | r-d | ★ | — | none | ok |
+| UniversalTrainer | r-d | ★ | — | none | ok |
+| sh1mtbtw (E:) | r-d | ★ | — | none | ok |
+| World War Legion V1 | r-d | ★ | — | none | ok |
+| DayzTry1 | r-d | ★ | — | none | ok |
+| NuclearsTrainerV1 | r-d | ★ | — | none | ok |
+| godot-mod-loader-extracted | r-d | ★ | — | none | ok |
+| 7dtd-autobot | r-d | ★ | — | none | ok |
 | grandMA2 analysis | r-d | ★★ | — | Keep private — extract control-model lessons into show-control designs only. | ok |
 | Game tooling (private R&D) | r-d | ★ | — | Keep private — memory/overlay techniques may feed HyperForge internals later. | ok |
+| anticheat-test-framework | r-d | ★ | — | none | ok |
+| GameTrainerPro | r-d | ★ | — | none | ok |
+| Defcon-0us-AntiCheat | r-d | ★ | — | none | ok |
+| DeepBasementMod | r-d | ★ | — | none | ok |
 
 ## ARCHIVED
 
 | Entity | State | Maturity | Ver | Next gate | Doctrine |
 |---|---|---|---|---|---|
+| windsurf-project-6 (E:) | archived | ★ | — | none | ok |
+| windsurf-project-5 (E:) | archived | ★ | — | none | ok |
+| windsurf-project-4 (E:) | archived | ★ | — | none | ok |
+| 007 First Light | archived | ★ | — | none | ok |
+| NrS (C: copy) | archived | ★ | — | none | ok |
+| windsurf-project (D:) | archived | ★ | — | none | ok |
+| cornish-coast | archived | ★ | — | none | ok |
+| age-estimation-prototype | archived | ★ | — | none | ok |
+| vegas-sphere-experience | archived | ★ | — | none | ok |
+| windsurf-project-3 (E:) | archived | ★ | — | none | ok |
+| windsurf-project-2 (E:) | archived | ★ | — | none | ok |
+| windsurf-project (E:) | archived | ★ | — | none | ok |
+| SphereVegas | archived | ★ | — | none | ok |
+| I'amTheOne | archived | ★ | — | none | ok |
+| Visentrix website | archived | ★ | — | none | ok |
+| MyVTOL | archived | ★ | — | none | ok |
+| readme | archived | ★ | — | none | ok |
+| build | archived | ★ | — | none | ok |
+| naudio1.10 | archived | ★ | — | none | ok |
+| worldview | archived | ★ | — | none | ok |
+| Cascade (E: root) | archived | ★ | — | none | ok |
+| GMA | archived | ★ | — | none | ok |
+| FileConverter | archived | ★ | — | none | ok |
+| pcview | archived | ★ | — | none | ok |
+| mct | archived | ★ | — | none | ok |
+|  | archived | ★ | — | none | ok |
+|  | archived | ★ | — | none | ok |
+|  | archived | ★ | — | none | ok |
+| windsurf-project-2 | archived | ★ | — | none | ok |
+| windsurf-project | archived | ★ | — | none | ok |
+|  | archived | ★ | — | none | ok |
+|  | archived | ★ | — | none | ok |
 | Assorted spikes | archived | ★ | — | Adjudicate leftovers — worldview, mct, pcview, FileConverter, MyVTOL, SphereV... | ok |
 | Audio visualizer predecessors | archived | ★ | — | none | ok |
+|  | archived | ★ | — | none | ok |
+|  | archived | ★ | — | none | ok |
+| AudioVisualizer (E:) | archived | ★ | — | none | ok |
+| windsurf-project-3 | archived | ★ | — | none | ok |
+| MedievalToModern | archived | ★ | — | none | ok |
+| hydro-tycoon | archived | ★ | — | none | ok |
+| garden-companion | archived | ★ | — | none | ok |
+| ai-portal | archived | ★ | — | none | ok |
+| skull-kid-modern | archived | ★ | — | none | ok |
+| SettlementBuilder | archived | ★ | — | none | ok |
+| windsurf-project-6 | archived | ★ | — | none | ok |
+| windsurf-project-5 | archived | ★ | — | none | ok |
+| windsurf-project-4 | archived | ★ | — | none | ok |
+| art-app | archived | ★ | — | none | ok |
+| windsurf-project-8 | archived | ★ | — | none | ok |
+| windsurf-project-7 | archived | ★ | — | none | ok |
 
 ## QUEUE
 
@@ -84,14 +170,21 @@ _generated: 2026-10-20T12:34:19Z · 42 entities · 0 violations · 0 unverifiabl
 
 ## FINDINGS
 
+- **NOTE** `ai-portal` [local-path-exists]: working tree dirty (4 change(s))
+- **NOTE** `iamtheone` [local-path-exists]: working tree dirty (2 change(s))
 - **NOTE** `securestream` [local-path-exists]: working tree dirty (1 change(s))
 - **NOTE** `diydropbox` [local-path-exists]: working tree dirty (7 change(s))
+- **NOTE** `hl-vr-launcher-mk2` [local-path-exists]: working tree dirty (10 change(s))
+- **NOTE** `hl-dx11` [local-path-exists]: working tree dirty (135 change(s))
+- **NOTE** `hl-diy` [local-path-exists]: working tree dirty (44 change(s))
 - **NOTE** `codesurfer-mobileide` [local-path-exists]: working tree dirty (42 change(s))
+- **NOTE** `codesurfer-mobile` [local-path-exists]: working tree dirty (230 change(s))
 - **NOTE** `weather-radar` [local-path-exists]: working tree dirty (3 change(s))
 - **NOTE** `climate-tracker` [local-path-exists]: working tree dirty (14 change(s))
 - **NOTE** `fractal-canvas` [local-path-exists]: working tree dirty (5 change(s))
 - **NOTE** `rtx-audio-visualizer` [local-path-exists]: working tree dirty (2 change(s))
 - **NOTE** `hyperforge` [local-path-exists]: working tree dirty (7 change(s))
+- **NOTE** `sentinal-sound` [local-path-exists]: working tree dirty (2 change(s))
 
 ## LEDGER (latest)
 
