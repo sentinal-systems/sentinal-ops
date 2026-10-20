@@ -5,9 +5,17 @@
 # Usage:  pwsh -File checks\Invoke-ProposalCheck.ps1          # validate only
 #         pwsh -File checks\Invoke-ProposalCheck.ps1 -Apply   # merge valid
 [CmdletBinding()]
-param([string]$RepoRoot = (Split-Path -Parent $PSScriptRoot), [switch]$Apply)
+param([string]$RepoRoot, [switch]$Apply)
 
 $ErrorActionPreference = 'Stop'
+# param() defaults evaluate in caller scope where $PSScriptRoot is empty —
+# resolve the repo root in the body instead (MyInvocation is reliable here).
+if (-not $RepoRoot) {
+  $scriptDir = $PSScriptRoot
+  if (-not $scriptDir) { $scriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path }
+  if ($scriptDir) { $RepoRoot = Split-Path -Parent $scriptDir }
+}
+if (-not $RepoRoot) { $RepoRoot = (Get-Location).Path }
 $inbox    = Join-Path $RepoRoot 'proposals\inbox'
 $merged   = Join-Path $RepoRoot 'proposals\merged'
 $rejected = Join-Path $RepoRoot 'proposals\rejected'

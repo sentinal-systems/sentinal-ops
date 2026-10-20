@@ -4,9 +4,17 @@
 # absent evidence = "unverifiable", never "failed" or "passed".
 # Usage:  pwsh/powershell -File checks\Invoke-DoctrineCheck.ps1 [-RepoRoot ..]
 [CmdletBinding()]
-param([string]$RepoRoot = (Split-Path -Parent $PSScriptRoot))
+param([string]$RepoRoot)
 
 $ErrorActionPreference = 'Stop'
+# param() defaults evaluate in caller scope where $PSScriptRoot is empty —
+# resolve the repo root in the body instead (MyInvocation is reliable here).
+if (-not $RepoRoot) {
+  $scriptDir = $PSScriptRoot
+  if (-not $scriptDir) { $scriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path }
+  if ($scriptDir) { $RepoRoot = Split-Path -Parent $scriptDir }
+}
+if (-not $RepoRoot) { $RepoRoot = (Get-Location).Path }
 $statusDir = Join-Path $RepoRoot 'status'
 New-Item -ItemType Directory -Force $statusDir | Out-Null
 
