@@ -1,6 +1,6 @@
 ﻿# SENTINAL SYSTEMS UK — Ops Dashboard
 
-_generated: 2026-10-20T15:15:15Z · 128 entities · 0 violations · 0 unverifiable_
+_generated: 2026-10-21T15:36:37Z · 129 entities · 0 violations · 0 unverifiable_
 
 ## PRODUCT
 
@@ -19,45 +19,46 @@ _generated: 2026-10-20T15:15:15Z · 128 entities · 0 violations · 0 unverifiab
 | Entity | State | Maturity | Ver | Next gate | Doctrine |
 |---|---|---|---|---|---|
 | Patch Bay | product | ★★★ | 1.1.0 | Headless entry — file inbox or CLI into ValidateDef→SaveDefFile→RegisterRunti... | ok |
-| WeatherRadar V3 | pipeline | ★★★ | — | Anchor of the consolidation plan — fold the sibling dashboards behind this hu... | ok |
 | ShowControl Engine | pipeline | ★★★ | — | Write the matrix/analyzer contract doc — the 'ResonateX-SEAM for show control'. | ok |
+| WeatherRadar V3 | pipeline | ★★★ | — | Anchor of the consolidation plan — fold the sibling dashboards behind this hu... | ok |
 | OSINT Global OS | product | ★★★ | 1.2.0 | Relationship to Workstation/HyperForge — consolidate vs federate the Earth la... | ok |
-| ResonateX | r-d | ★★★ | — | Grow feed layers L3-L6 (percept/tonal/temporal/scene); formalize feed contrac... | ok |
 | HyperForge | r-d | ★★★ | — | ROADMAP_V2 fusion phases; ECS/physics on real Earth. No release yet — promote... | ok |
+| ResonateX | r-d | ★★★ | — | Grow feed layers L3-L6 (percept/tonal/temporal/scene); formalize feed contrac... | ok |
 | Monitoring dashboard siblings | r-d | ★ | — | Harvest domain feeds into the consolidated hub; archive the shells. | ok |
-| Sentinal Atlas | r-d | ★★ | — | Prototype scanner: walk declared roots from STORAGE-STANDARD/registry, emit p... | ok |
+| SonosBridge (working title) | r-d | ★ | — | POC: WASAPI loopback -> PCM HTTP stream -> AVTransport trigger to one speaker... | ok |
+| Wing Control Bridge | r-d | ★★★ | — | Feeds transport/failover methods into ShowControl Engine. | ok |
 | VR Estate Viewer | r-d | ★★ | — | Dormant vertical — reactivate if property-viewer demand appears. | ok |
 | FractalCanvas | r-d | ★★ | — | Strong native-app R&D; VR paint vertical when engine lane matures. | ok |
 | Wing RTA | r-d | ★★ | — | Metering decode informs ShowControl analyzer lane. | ok |
-| Wing Control Bridge | r-d | ★★★ | — | Feeds transport/failover methods into ShowControl Engine. | ok |
-| ClimateOcean Tracker | r-d | ★★ | — | Consolidation candidate — ocean domain folds into weather-radar hub. | ok |
+| Sentinal Atlas | r-d | ★★ | — | Prototype scanner: walk declared roots from STORAGE-STANDARD/registry, emit p... | ok |
 | AI RTX Forge | r-d | ★★ | — | Merge or retire — Patch Bay now owns the governed authoring lane. | ok |
-| GameBot (smc-autosort) | r-d | ★★ | — | Vision-loop patterns feed OllamaVisionFeedback + Patch Bay AI review. | ok |
 | AI 3D Creator | r-d | ★★ | — | Assess as authoring-surface R&D feeding the local-AI lane. | ok |
+| GameBot (smc-autosort) | r-d | ★★ | — | Vision-loop patterns feed OllamaVisionFeedback + Patch Bay AI review. | ok |
 | ThermalIO | r-d | ★★ | — | Genuinely novel utility — viable standalone product or Workstation module. | ok |
+| ClimateOcean Tracker | r-d | ★★ | — | Consolidation candidate — ocean domain folds into weather-radar hub. | ok |
 | Terrain Scout | pipeline | ★★ | — | Likely superseded by osint-global-os — confirm and archive. | ok |
 | TheBox / ClarityBox | r-d | ★★ | — | Dedupe three sibling trees; adjudicate vs ShowControl matrix overlap. | ok |
-| SecureStream | r-d | ★★ | — | Adjudicate: pipeline product or homelab tooling. | ok |
-| scam-radar | r-d | ★ | — | none | ok |
+| 256-62-TheBox-main | r-d | ★ | — | none | ok |
 | 256-62-thebox-clarity box | r-d | ★ | — | none | ok |
 | DIY Dropbox | r-d | ★★ | — | Adjudicate: utility product or homelab infra. | ok |
-| NrS | r-d | ★★ | — | Adjudicate purpose and lane. | ok |
-| 256-62-TheBox-main | r-d | ★ | — | none | ok |
 | Sandbox3D | r-d | ★ | — | Gameplay/sim R&D — colony systems may inform HyperForge civ layer. | ok |
-| network-monitor | r-d | ★ | — | none | ok |
+| NrS | r-d | ★★ | — | Adjudicate purpose and lane. | ok |
+| SecureStream | r-d | ★★ | — | Adjudicate: pipeline product or homelab tooling. | ok |
+| vessel-tracker | r-d | ★ | — | none | ok |
 | unified-dashboard | r-d | ★ | — | none | ok |
-| grid-monitor | r-d | ★ | — | none | ok |
-| codesurfer_mobile | r-d | ★ | — | none | ok |
-| OSINT dashboards | r-d | ★ | — | Fold into workstation OSINT lane or consolidated monitor. | ok |
 | osint-dashboard | r-d | ★ | — | none | ok |
-| skywatch | r-d | ★ | — | none | ok |
-| EasyConvert | r-d | ★★ | — | Near-product: accessibility niche; decide ship vs fold into AI lane learnings. | ok |
+| network-monitor | r-d | ★ | — | none | ok |
+| OSINT dashboards | r-d | ★ | — | Fold into workstation OSINT lane or consolidated monitor. | ok |
+| grid-monitor | r-d | ★ | — | none | ok |
+| scam-radar | r-d | ★ | — | none | ok |
 | Lighting Control Suite | r-d | ★★ | — | Evaluate as show-control lighting lane vs standalone utility. | ok |
 | CodeSurfer MobileIDE | r-d | ★★ | — | Dedupe the two trees (codesurfer_mobile has no remote); adjudicate product vs... | ok |
-| vessel-tracker | r-d | ★ | — | none | ok |
+| EasyConvert | r-d | ★★ | — | Near-product: accessibility niche; decide ship vs fold into AI lane learnings. | ok |
+| codesurfer_mobile | r-d | ★ | — | none | ok |
+| skywatch | r-d | ★ | — | none | ok |
 | AudioNodeLab | spike | ★ | — | Decide if node-graph UX belongs in ShowControl matrix UI. | ok |
-| Canal Sim | spike | ★ | — | OSM import prototype or park. | ok |
 | Quest Low-Light Vision | spike | ★ | — | Hardware spike — revisit when VisionPro/Quest lane opens. | ok |
+| Canal Sim | spike | ★ | — | OSM import prototype or park. | ok |
 
 ## INFRA
 
