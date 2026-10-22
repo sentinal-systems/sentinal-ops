@@ -1,6 +1,6 @@
 ﻿# SENTINAL SYSTEMS UK — Ops Dashboard
 
-_generated: 2026-10-22T14:33:51Z · 129 entities · 0 violations · 0 unverifiable_
+_generated: 2026-10-22T15:02:45Z · 129 entities · 0 violations · 0 unverifiable_
 
 ## PRODUCT
 
@@ -193,5 +193,5 @@ _generated: 2026-10-22T14:33:51Z · 129 entities · 0 violations · 0 unverifiab
 
 - [2026-10-21-sonosbridge-group-model-and-session-fixes](ledger/2026-10-21-sonosbridge-group-model-and-session-fixes.md)
 - [2026-10-21-sentinal-hall-scoped](ledger/2026-10-21-sentinal-hall-scoped.md)
-- [2026-10-20-sonosbridge-poc-live-audio](ledger/2026-10-20-sonosbridge-poc-live-audio.md)
+- [2026-10-21-sentinal-hall-poc](ledger/2026-10-21-sentinal-hall-poc.md)
 
