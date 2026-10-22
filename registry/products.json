@@ -358,7 +358,7 @@
     "summary": "Unified audio-visual surface: ResonateX DSP via N-API/WASM into a shared WebGPU renderer — Operational Deck (Electron + web) and immersive WebXR Hall. Experience end of signal->physics->perception->experience.",
     "local_path": "C:\\Users\\htsou\\CascadeProjects\\SentinalHall",
     "repos": {
-      "dev": null,
+      "dev": "https://github.com/sentinal-systems/SentinalHall-DEV.git",
       "public": null,
       "sdk": null
     },
