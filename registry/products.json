@@ -327,7 +327,7 @@
     "summary": "Desktop-to-Sonos audio bridge: WASAPI loopback + ResonateX DSP resample + Electron UI/HTTP/SSDP-UPnP control. R&D sub-system of ResonateX feeding Sentinal-Sound.",
     "local_path": "C:\\Users\\htsou\\CascadeProjects\\SonosBridge",
     "repos": {
-      "dev": null,
+      "dev": "https://github.com/sentinal-systems/sonos-bridge-DEV.git",
       "public": null,
       "sdk": null
     },
