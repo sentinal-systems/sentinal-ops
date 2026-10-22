@@ -50,7 +50,7 @@ foreach ($d in @('windsurf-project','windsurf-project-2','windsurf-project-3','w
 }
 $spikes += New-Child 'windsurf-project-d' 'windsurf-project (D:)' 'D:\CascadeProjects\windsurf-project' 'windsurf-spikes' 'archived' 'archived' 'parked spike in D:\CascadeProjects' $null
 $spikes += New-Child 'nrs-c' 'NrS (C: copy)' ("{0}\NrS" -f $CP) 'windsurf-spikes' 'archived' 'archived' 'stale copy - live tree is E:\CascadeProjects\NrS with remote' $null
-$spikes += New-Child '007-first-light' '007 First Light' 'E:\007 First Light' 'windsurf-spikes' 'archived' 'archived' 'E: loose dir - unadjudicated' $null
+# 007 First Light excluded — third-party AAA game install, not a Sentinal artifact.
 $spikes += New-Child 'spherevegas' 'SphereVegas' 'E:\SphereVegas' 'windsurf-spikes' 'archived' 'archived' 'E: loose dir - vegas sphere experience' $null
 $spikes += New-Child 'gma' 'GMA' 'E:\GMA' 'windsurf-spikes' 'archived' 'archived' 'E: loose dir - unadjudicated' $null
 $spikes += New-Child 'e-cascade-dir' 'Cascade (E: root)' 'E:\Cascade' 'windsurf-spikes' 'archived' 'archived' 'E: loose root dir holding gMA2 + homelab_ecosystem + storage-manager (children tracked separately)' $null

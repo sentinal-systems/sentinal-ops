@@ -347,5 +347,37 @@
       "Honest limit: Sonos HTTP-stream buffer ~1-2s latency - music/video only, not sim sync. Standalone-vs-module decision at gate 4."
     ],
     "parent": "resonatex"
+  },
+  {
+    "id": "sentinal-hall",
+    "name": "Sentinal Hall (working title)",
+    "lane": "pipeline",
+    "cluster": null,
+    "state": "r-d",
+    "maturity": 1,
+    "summary": "Unified audio-visual surface: ResonateX DSP via N-API/WASM into a shared WebGPU renderer — Operational Deck (Electron + web) and immersive WebXR Hall. Experience end of signal->physics->perception->experience.",
+    "local_path": "C:\\Users\\htsou\\CascadeProjects\\SentinalHall",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
+    },
+    "contracts_out": [
+      "RX-FEED (candidate)"
+    ],
+    "contracts_in": [
+      "RESONATEX-SEAM",
+      "SONOS-TRANSPORT (candidate consumer)"
+    ],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 2,
+    "artifacts": [],
+    "next_gate": "POC: Electron + WebGPU spectrum off /live.wav or ResonateX bridge feed — one mode, one source.",
+    "doctrine_notes": [
+      "Honest limits: browser has no WASAPI loopback (different source, document don't fake); WebXR needs HTTPS; SharedArrayBuffer needs COOP/COEP; per-mode latency claims, web is monitoring-grade not sync-critical."
+    ],
+    "parent": "resonatex"
   }
 ]

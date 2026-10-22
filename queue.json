@@ -53,7 +53,7 @@
     {
       "rank": 10,
       "entity": "windsurf-spikes",
-      "item": "Adjudicate leftover dirs (worldview, mct, pcview, FileConverter, MyVTOL, SphereVegas, 007 First Light, GMA) — keep vs archive",
+      "item": "Adjudicate leftover dirs (worldview, mct, pcview, FileConverter, MyVTOL, SphereVegas, GMA) — keep vs archive",
       "state": "open"
     },
     {
@@ -66,6 +66,12 @@
       "rank": 11,
       "entity": "sonos-bridge",
       "item": "POC: WASAPI loopback -> PCM HTTP stream -> AVTransport trigger to one Sonos zone (SCOPE.md written)",
+      "state": "done"
+    },
+    {
+      "rank": 12,
+      "entity": "sentinal-hall",
+      "item": "POC: Electron + WebGPU spectrum rendered off /live.wav or ResonateX bridge feed — Deck mode first (SCOPE.md written)",
       "state": "open"
     }
   ]

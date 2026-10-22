@@ -31,7 +31,7 @@
     "cluster": null,
     "state": "archived",
     "maturity": 1,
-    "summary": "windsurf-project-2..8, art-app, garden-companion, vegas-sphere-experience, ai-portal, MedievalToModern, hydro-tycoon, SettlementBuilder, skull-kid-modern, cnc_game (CascadeProjects); windsurf-project + -1..6 (E:/D: CascadeProjects), SphereVegas, 007 First Light, GMA, Cascade, osint-worksation stale-clone (E:); worldview, mct, pcview, FileConverter, MyVTOL, Visentrix website (D:\\Home Projects) — parked/unadjudicated experiments.",
+    "summary": "windsurf-project-2..8, art-app, garden-companion, vegas-sphere-experience, ai-portal, MedievalToModern, hydro-tycoon, SettlementBuilder, skull-kid-modern, cnc_game (CascadeProjects); windsurf-project + -1..6 (E:/D: CascadeProjects), SphereVegas, GMA, Cascade, osint-worksation stale-clone (E:); worldview, mct, pcview, FileConverter, MyVTOL, Visentrix website (D:\\Home Projects) — parked/unadjudicated experiments.",
     "local_path": "C:\\Users\\htsou\\CascadeProjects",
     "repos": {
       "dev": null,
@@ -45,7 +45,7 @@
     "releases": [],
     "priority": 3,
     "artifacts": [],
-    "next_gate": "Adjudicate leftovers — worldview, mct, pcview, FileConverter, MyVTOL, SphereVegas, 007 First Light may still be alive; operator call on keep-vs-archive.",
+    "next_gate": "Adjudicate leftovers — worldview, mct, pcview, FileConverter, MyVTOL, SphereVegas may still be alive; operator call on keep-vs-archive. (007 First Light removed — third-party AAA game install, not a Sentinal artifact.)",
     "doctrine_notes": [
       "listed from directory survey without per-project adjudication — operator review needed"
     ],
@@ -711,31 +711,6 @@
     "maturity": 1,
     "summary": "stale copy - live tree is E:\\CascadeProjects\\NrS with remote",
     "local_path": "C:\\Users\\htsou\\CascadeProjects\\NrS",
-    "repos": {
-      "dev": null,
-      "public": null,
-      "sdk": null
-    },
-    "contracts_out": [],
-    "contracts_in": [],
-    "claims": {},
-    "version": null,
-    "releases": [],
-    "priority": 3,
-    "artifacts": [],
-    "next_gate": "none",
-    "doctrine_notes": []
-  },
-  {
-    "id": "007-first-light",
-    "name": "007 First Light",
-    "lane": "archived",
-    "cluster": null,
-    "parent": "windsurf-spikes",
-    "state": "archived",
-    "maturity": 1,
-    "summary": "E: loose dir - unadjudicated",
-    "local_path": "E:\\007 First Light",
     "repos": {
       "dev": null,
       "public": null,
