@@ -57,7 +57,7 @@
 
                          ],
         "claims":  {
-
+                       "lan_only":  "verified 2026-10-25 — every operational call LAN/mesh-scoped; WAN touches are user-initiated only (installer downloads, connectivity checks). Evidence: HOMELAB.md + PRODUCTS.md entry"
                    },
         "version":  null,
         "releases":  [
@@ -67,9 +67,12 @@
         "artifacts":  [
 
                       ],
-        "next_gate":  "Productization candidate — real repo onboarded, private for now. Needs: runtime-junk untrack (8GB rdma_memory_pool*.bin + logs in LFS history), honest README, structure pass, release packaging.",
+        "next_gate":  "Admission candidate (PRODUCTS.md) — supervised validation of the network-mutating tool class, then: single working entry point (homelab_portal + rest_api fixes), untrack 8.1GB LFS runtime junk, README reconcile to HOMELAB.md truth.",
         "doctrine_notes":  [
-
+                             "candidate in PRODUCTS.md — admission pending, four planes documented",
+                             "honest-state doc: HOMELAB.md in-repo (verified-vs-claimed audit)",
+                             "onboarded via BIBLE ONBOARDING.md — first product through the procedure",
+                             "LAN-only verified: no telemetry/phone-home; aligns with local-power doctrine"
                            ],
         "parent":  null
     },
@@ -829,7 +832,7 @@
         "artifacts":  [
 
                       ],
-        "next_gate":  "none",
+        "next_gate":  "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
         "doctrine_notes":  [
 
                            ]
@@ -866,7 +869,7 @@
         "artifacts":  [
 
                       ],
-        "next_gate":  "none",
+        "next_gate":  "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
         "doctrine_notes":  [
 
                            ]
@@ -903,7 +906,7 @@
         "artifacts":  [
 
                       ],
-        "next_gate":  "none",
+        "next_gate":  "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
         "doctrine_notes":  [
 
                            ]
@@ -940,7 +943,7 @@
         "artifacts":  [
 
                       ],
-        "next_gate":  "none",
+        "next_gate":  "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
         "doctrine_notes":  [
 
                            ]
@@ -977,7 +980,7 @@
         "artifacts":  [
 
                       ],
-        "next_gate":  "none",
+        "next_gate":  "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
         "doctrine_notes":  [
 
                            ]
@@ -1014,7 +1017,7 @@
         "artifacts":  [
 
                       ],
-        "next_gate":  "none",
+        "next_gate":  "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
         "doctrine_notes":  [
 
                            ]
@@ -1051,7 +1054,7 @@
         "artifacts":  [
 
                       ],
-        "next_gate":  "none",
+        "next_gate":  "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
         "doctrine_notes":  [
 
                            ]
@@ -1088,7 +1091,7 @@
         "artifacts":  [
 
                       ],
-        "next_gate":  "none",
+        "next_gate":  "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
         "doctrine_notes":  [
 
                            ]
@@ -1125,7 +1128,7 @@
         "artifacts":  [
 
                       ],
-        "next_gate":  "none",
+        "next_gate":  "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
         "doctrine_notes":  [
 
                            ]
@@ -1162,7 +1165,7 @@
         "artifacts":  [
 
                       ],
-        "next_gate":  "none",
+        "next_gate":  "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
         "doctrine_notes":  [
 
                            ]
@@ -1199,7 +1202,7 @@
         "artifacts":  [
 
                       ],
-        "next_gate":  "none",
+        "next_gate":  "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
         "doctrine_notes":  [
 
                            ]
@@ -1236,7 +1239,7 @@
         "artifacts":  [
 
                       ],
-        "next_gate":  "none",
+        "next_gate":  "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
         "doctrine_notes":  [
 
                            ]
@@ -1273,7 +1276,7 @@
         "artifacts":  [
 
                       ],
-        "next_gate":  "none",
+        "next_gate":  "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
         "doctrine_notes":  [
 
                            ]
@@ -1310,7 +1313,7 @@
         "artifacts":  [
 
                       ],
-        "next_gate":  "none",
+        "next_gate":  "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
         "doctrine_notes":  [
 
                            ]

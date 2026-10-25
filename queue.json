@@ -73,6 +73,12 @@
       "entity": "sentinal-hall",
       "item": "POC: Electron + WebGPU spectrum rendered off /live.wav or ResonateX bridge feed — Deck mode first (SCOPE.md written)",
       "state": "open"
+    },
+    {
+      "rank": 13,
+      "entity": "homelab-stack",
+      "item": "Admission gate — supervised validation of network-mutating class, single working entry point (portal + rest_api fixes), untrack 8.1GB LFS junk, README reconcile; then adjudicate 14 member dirs vs canonical repo",
+      "state": "open"
     }
   ]
 }

@@ -1,6 +1,6 @@
 ﻿# SENTINAL SYSTEMS UK — Ops Dashboard
 
-_generated: 2026-10-22T15:02:45Z · 129 entities · 0 violations · 0 unverifiable_
+_generated: 2026-10-25T23:56:03Z · 129 entities · 0 violations · 0 unverifiable_
 
 ## PRODUCT
 
@@ -66,21 +66,21 @@ _generated: 2026-10-22T15:02:45Z · 129 entities · 0 violations · 0 unverifiab
 | Entity | State | Maturity | Ver | Next gate | Doctrine |
 |---|---|---|---|---|---|
 | Sentinal Doctrine + BIBLE (the canon) | product | ★★★ | — | Reconcile sentinal-ops doctrine/RULES.json + registry against DOCTRINE.md, PR... | ok |
-| dx11(homelab) | r-d | ★ | — | none | ok |
-| HomeLabOrchstrator | r-d | ★ | — | none | ok |
-| (HomeLab)LLM | r-d | ★ | — | none | ok |
-| homelab flightsim vr | r-d | ★ | — | none | ok |
-| module-launcher | r-d | ★ | — | none | ok |
-| launch_control | r-d | ★ | — | none | ok |
-| DIY | r-d | ★ | — | none | ok |
-| (HomeLab) VrLauncer mk2 | r-d | ★ | — | none | ok |
-| HomelabEcosystem (E:) | r-d | ★ | — | none | ok |
-| HomelabEcosystem (C:) | r-d | ★ | — | none | ok |
-| Homelab stack | r-d | ★ | — | Internal infra — no product intent; index for completeness. | ok |
-| homelab_ecosystem (E:\Cascade) | r-d | ★ | — | none | ok |
-| (HomeLab) VR Launcher | r-d | ★ | — | none | ok |
-| (HomeLab) AnyMaker | r-d | ★ | — | none | ok |
-| storage-manager | r-d | ★ | — | none | ok |
+| dx11(homelab) | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
+| HomeLabOrchstrator | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
+| (HomeLab)LLM | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
+| homelab flightsim vr | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
+| module-launcher | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
+| launch_control | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
+| DIY | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
+| (HomeLab) VrLauncer mk2 | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
+| HomelabEcosystem (E:) | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
+| HomelabEcosystem (C:) | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
+| Homelab stack | r-d | ★ | — | Admission candidate (PRODUCTS.md) — supervised validation of the network-muta... | ok |
+| homelab_ecosystem (E:\Cascade) | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
+| (HomeLab) VR Launcher | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
+| (HomeLab) AnyMaker | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
+| storage-manager | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
 
 ## PRIVATE-RD
 
@@ -170,11 +170,13 @@ _generated: 2026-10-22T15:02:45Z · 129 entities · 0 violations · 0 unverifiab
 10. **windsurf-spikes** — Adjudicate leftover dirs (worldview, mct, pcview, FileConverter, MyVTOL, SphereVegas, GMA) — keep vs archive _[open]_
 11. **sonos-bridge** — POC: WASAPI loopback -> PCM HTTP stream -> AVTransport trigger to one Sonos zone (SCOPE.md written) _[done]_
 12. **sentinal-hall** — POC: Electron + WebGPU spectrum rendered off /live.wav or ResonateX bridge feed — Deck mode first (SCOPE.md written) _[open]_
+13. **homelab-stack** — Admission gate — supervised validation of network-mutating class, single working entry point (portal + rest_api fixes), untrack 8.1GB LFS junk, README reconcile; then adjudicate 14 member dirs vs canonical repo _[open]_
 
 ## FINDINGS
 
 - **NOTE** `ai-portal` [local-path-exists]: working tree dirty (4 change(s))
 - **NOTE** `iamtheone` [local-path-exists]: working tree dirty (2 change(s))
+- **NOTE** `homelab-stack` [local-path-exists]: working tree dirty (24 change(s))
 - **NOTE** `securestream` [local-path-exists]: working tree dirty (1 change(s))
 - **NOTE** `diydropbox` [local-path-exists]: working tree dirty (7 change(s))
 - **NOTE** `hl-vr-launcher-mk2` [local-path-exists]: working tree dirty (10 change(s))
@@ -186,6 +188,7 @@ _generated: 2026-10-22T15:02:45Z · 129 entities · 0 violations · 0 unverifiab
 - **NOTE** `climate-tracker` [local-path-exists]: working tree dirty (14 change(s))
 - **NOTE** `fractal-canvas` [local-path-exists]: working tree dirty (5 change(s))
 - **NOTE** `rtx-audio-visualizer` [local-path-exists]: working tree dirty (2 change(s))
+- **NOTE** `resonatex` [local-path-exists]: working tree dirty (1 change(s))
 - **NOTE** `hyperforge` [local-path-exists]: working tree dirty (7 change(s))
 - **NOTE** `sentinal-sound` [local-path-exists]: working tree dirty (2 change(s))
 
