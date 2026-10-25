@@ -43,10 +43,10 @@
         "cluster":  "infra",
         "state":  "r-d",
         "maturity":  1,
-        "summary":  "Homelab group across roots: homelab-tools + HomelabEcosystem (C:/E:), D:\\Home Projects\\(HomeLab)* — VR Launcher mk2 (remote: VR-Launcher-MK2), LLM, AnyMaker, flightsim-vr, dx11-HomeLab (remote: dx11-HomeLab-), HomeLabOrchstrator — plus E:\\Cascade\\homelab_ecosystem + storage-manager.",
-        "local_path":  "C:\\Users\\htsou\\homelab-tools",
+        "summary":  "Homelab Tools — real repo is Desktop\\Homelab Tools (176 tools: portal, CPU/GPU/net/RAM/storage monitors, RAM/RDMA sharing, VPN gateway, dashboards; pushed to harrythebear18-lab/Homelab-Tools, private). Family across roots: homelab-tools stub + HomelabEcosystem (C:/E:), D:\\Home Projects\\(HomeLab)* — VR Launcher mk2 (remote: VR-Launcher-MK2), LLM, AnyMaker, flightsim-vr, dx11-HomeLab (remote: dx11-HomeLab-), HomeLabOrchstrator — plus E:\\Cascade\\homelab_ecosystem + storage-manager.",
+        "local_path":  "C:\\Users\\htsou\\Desktop\\Homelab Tools",
         "repos":  {
-                      "dev":  null,
+                      "dev":  "Homelab-Tools",
                       "public":  null,
                       "sdk":  null
                   },
@@ -67,7 +67,7 @@
         "artifacts":  [
 
                       ],
-        "next_gate":  "Internal infra — no product intent; index for completeness.",
+        "next_gate":  "Productization candidate — real repo onboarded, private for now. Needs: runtime-junk untrack (8GB rdma_memory_pool*.bin + logs in LFS history), honest README, structure pass, release packaging.",
         "doctrine_notes":  [
 
                            ],
