@@ -6,7 +6,7 @@
       "rank": 1,
       "entity": "sentinal-hall",
       "item": "Finish web audio-visualizer: verify browser lane end-to-end, wss/TLS feed for remote tabs, VPS publish bundle (static + feed relay)",
-      "state": "open"
+      "state": "done"
     },
     {
       "rank": 2,
