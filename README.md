@@ -49,3 +49,17 @@ pwsh -File checks\Invoke-ProposalCheck.ps1 -Apply # operator merge
 | `console/` | Electron surface — renders truth |
 | `DASHBOARD.md` | Generated — the console's committed mirror |
 | `status/status.json` | Machine-readable check output |
+
+## Publication chain
+
+`web/dist-ops-web` is committed — the deployed truth is a versioned artifact.
+
+**Standing rule:** after ANY change here or in sentinal-ops-atlas, run:
+
+```powershell
+pwsh -File tools\ops-sync.ps1         # full: atlas rescan -> publish -> commit -> push
+pwsh -File tools\ops-sync.ps1 -NoScan # ops-only edits (registry, queue, ledger)
+```
+
+The VPS pulls and serves — `web/deploy.sh` on cron (see `web/DEPLOY-CHAIN.md`).
+Nothing reaches back; the panel follows the last push.
