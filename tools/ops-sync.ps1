@@ -19,6 +19,7 @@ if (-not $NoScan) {
   git diff --cached --quiet; if ($LASTEXITCODE -ne 0) {
     git commit -m 'Atlas rescan' | Out-Null; Write-Host 'atlas committed'
   } else { Write-Host 'atlas unchanged' }
+  if (-not $NoPush) { git push | Out-Null }
   Pop-Location
 }
 
