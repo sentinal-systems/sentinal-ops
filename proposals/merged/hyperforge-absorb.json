@@ -1,0 +1,17 @@
+{
+  "proposer": "agent:devin",
+  "date": "2026-10-27",
+  "target": "hyperforge",
+  "rationale": "HyperForge's world-engine scope is absorbed by living-earth: the Electron/Cesium platform built since now exceeds the original DX12-chassis ambition in shipped capability. Archival is honest, not deletion — the DX12 path stays parked R&D, revisited only if the sim outgrows the WebGL/WASM ceiling.",
+  "actions": [
+    { "type": "set-state", "value": "archived" },
+    {
+      "type": "set-next-gate",
+      "value": "Archived — scope absorbed by living-earth. DX12 chassis stays parked; revisit only if the sim outgrows the WebGL/WASM ceiling."
+    },
+    {
+      "type": "add-note",
+      "value": "2026-10-27: superseded by living-earth. The Electron base now embodies — and exceeds — the programmable-Earth intent this entity carried. Dream kept, vehicle changed."
+    }
+  ]
+}

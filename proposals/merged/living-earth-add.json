@@ -1,0 +1,32 @@
+{
+  "proposer": "agent:devin",
+  "date": "2026-10-27",
+  "target": "living-earth",
+  "rationale": "New flagship: real-Earth educational ecosystem sim on the proven OSINT-workstation skeleton — absorbs HyperForge's world-engine scope onto the stack that already surpassed it.",
+  "actions": [
+    {
+      "type": "add-entity",
+      "entity": {
+        "id": "living-earth",
+        "name": "Living Earth (working title)",
+        "lane": "r-d",
+        "cluster": "world-engine",
+        "state": "spike",
+        "maturity": 1,
+        "summary": "Hyper-real educational real-Earth ecosystem sim — ages ~5-99. OSINT workstation skeleton: one repo, Electron desktop + static web renderer + headless paired sessions. Absorbs HyperForge scope.",
+        "local_path": "C:\\Users\\htsou\\CascadeProjects\\living-earth",
+        "repos": { "dev": null, "public": null, "sdk": null },
+        "contracts_out": [],
+        "contracts_in": [],
+        "claims": {},
+        "version": null,
+        "releases": [],
+        "priority": 1,
+        "artifacts": [],
+        "next_gate": "Concept doc + first-playable scope: one real place, small cast of species, one season cycle. Then scaffold repo on the workstation skeleton.",
+        "doctrine_notes": [],
+        "parent": null
+      }
+    }
+  ]
+}
