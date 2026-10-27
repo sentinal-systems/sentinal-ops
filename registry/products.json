@@ -351,11 +351,11 @@
   {
     "id": "sentinal-hall",
     "name": "Sentinal Hall (working title)",
-    "lane": "pipeline",
+    "lane": "product",
     "cluster": null,
-    "state": "r-d",
-    "maturity": 1,
-    "summary": "Unified audio-visual surface: ResonateX DSP via N-API/WASM into a shared WebGPU renderer — Operational Deck (Electron + web) and immersive WebXR Hall. Experience end of signal->physics->perception->experience.",
+    "state": "released",
+    "maturity": 2,
+    "summary": "Unified audio-visual surface, web-first: static-deployed visualizer (deck + hall + 82-mode gallery) with honest lane ladder — visitor-local ResonateX feed -> js-local capture -> labelled demo. Independent sessions; no audio reaches the host. Live at sentinal-systems.uk/hall.",
     "local_path": "C:\\Users\\htsou\\CascadeProjects\\SentinalHall",
     "repos": {
       "dev": "https://github.com/sentinal-systems/SentinalHall-DEV.git",
@@ -369,12 +369,24 @@
       "RESONATEX-SEAM",
       "SONOS-TRANSPORT (candidate consumer)"
     ],
-    "claims": {},
-    "version": null,
-    "releases": [],
+    "claims": {
+      "endpoints": [
+        "localhost:8819 (ws feed, visitor-local only)"
+      ],
+      "telemetry": "none"
+    },
+    "version": "0.1.0",
+    "releases": [
+      {
+        "tag": "web-0.1.0",
+        "date": "2026-10-27",
+        "commit": "544594d",
+        "note": "first public web deploy — verified across desktop/browser/mobile surfaces"
+      }
+    ],
     "priority": 2,
     "artifacts": [],
-    "next_gate": "POC: Electron + WebGPU spectrum off /live.wav or ResonateX bridge feed — one mode, one source.",
+    "next_gate": "Post-launch: resolve gallery-black on WebGL2-denied hosts (lane reports canvas2d) + wstest.html ws probe on remote workstation; WebXR stereo render path remains unbuilt.",
     "doctrine_notes": [
       "Honest limits: browser has no WASAPI loopback (different source, document don't fake); WebXR needs HTTPS; SharedArrayBuffer needs COOP/COEP; per-mode latency claims, web is monitoring-grade not sync-critical."
     ],
