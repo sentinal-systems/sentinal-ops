@@ -51,6 +51,7 @@ parallel convention.
 | **Repo working tree** | The project dir IS the clone (or `E:\` for canonical/public mirrors) | `CascadeProjects\RTXAudioVisualizer` = DEV clone |
 | **Release artifacts** | `<project>\<versioned output dir>\release\` inside the producing repo | `v2\release\RTX-Audio-Visualizer-v1.1.0-sentinal.zip` |
 | **Public release point** | `<public-repo>\releases\v<X.Y.Z>\` — notes + manifest + verify script | `RTX-Audio-Visualizer-OP\releases\v1.1.0\` |
+| **Site-published binaries** | `visentrix-app\public\downloads\` in the website repo — inside the deployed bundle, gitignored but carried by every build. Anything the site links must exist here; the VPS copy is a build output, never the only copy. | `public\downloads\NameGuard-Setup-0.1.0.exe` |
 | **SDK/contract docs** | `docs\` in the SDK repo; `seeds\` for examples | `docs\PATCH-GRAMMAR.md`, `seeds\_echo_garden.json` |
 | **Doctrine/ops records** | `sentinal-ops\` subdirs by kind: `registry/ doctrine/ ledger/ proposals/ status/` | this repo |
 | **Backups** | *Rule: not invented yet — when one exists it gets a canonical root and a row here.* | — |
@@ -96,6 +97,14 @@ version — the checker can see drift.
    is regenerated; the registry notes it exists, doesn't track it.
 5. **New kind of thing → new row in §1/§2 first.** The convention grows
    by amendment (ledger entry + doc edit), not by someone making a dir.
+6. **Site-linked files live inside the deploy artifact.** A binary the
+   site links to must exist in `public\downloads\` so every deploy
+   re-ships it. Files scp'd to the VPS outside the bundle get wiped by
+   the next dist deploy — this is how the 2026-10-29 gap happened:
+   links kept returning 200 (the SPA fallback serving index.html as
+   `text/html`), so the failure was invisible to humans and crawlers.
+   Every site download is declared under `artifacts[]` so
+   `artifact-exists` catches a missing payload on the next scan.
 
 ## 5. Registry <-> storage wiring
 

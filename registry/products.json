@@ -45,6 +45,16 @@
                               "kind":  "zip",
                               "path":  "C:\\Users\\htsou\\CascadeProjects\\RTXAudioVisualizer\\v2\\release\\RTX-Audio-Visualizer-v1.1.0-sentinal.zip",
                               "sha256":  "94d6778b844cf190d393f360ae5cc93b20b2df8fe1b7b2ee11fbdc05895457c3"
+                          },
+                          {
+                              "kind":  "zip",
+                              "path":  "D:\\Home Projects\\Sentinal-Systems-website\\visentrix-app\\public\\downloads\\RTX-Audio-Visualizer-v1.1.0-sentinal.zip",
+                              "sha256":  "94d6778b844cf190d393f360ae5cc93b20b2df8fe1b7b2ee11fbdc05895457c3"
+                          },
+                          {
+                              "kind":  "manifest",
+                              "path":  "D:\\Home Projects\\Sentinal-Systems-website\\visentrix-app\\public\\downloads\\RTX-Audio-Visualizer-MANIFEST.sha256",
+                              "sha256":  null
                           }
                       ],
         "next_gate":  "Flagship adjudication (modes 72-79 + OK batch); generative showcase pass; headless Patch Bay inbox for the AI lane.",
@@ -123,7 +133,16 @@
                      ],
         "priority":  1,
         "artifacts":  [
-
+                          {
+                              "kind":  "exe",
+                              "path":  "D:\\Home Projects\\Sentinal-Systems-website\\visentrix-app\\public\\downloads\\OSINT-Sentinal-Workstation-Setup-0.2.0.exe",
+                              "sha256":  "659e70a72560e4c7da35ae433356c92a31f93104c96818209dd0e3725a082588"
+                          },
+                          {
+                              "kind":  "exe",
+                              "path":  "D:\\Home Projects\\Sentinal-Systems-website\\visentrix-app\\public\\downloads\\OSINT-Sentinal-Workstation-0.2.0.exe",
+                              "sha256":  "c1d961515ef7b616e45169f863b417641a1aa7c4b9003dddb6af594fc0a3cfe7"
+                          }
                       ],
         "next_gate":  "Keep canonical contract healthy; port budget/residency lessons back from products.",
         "doctrine_notes":  [
@@ -197,7 +216,16 @@
                      ],
         "priority":  1,
         "artifacts":  [
-
+                          {
+                              "kind":  "exe",
+                              "path":  "D:\\Home Projects\\Sentinal-Systems-website\\visentrix-app\\public\\downloads\\NameGuard-Setup-0.1.0.exe",
+                              "sha256":  "240969fa38bb3269110aa9e3656d2e8acef02f19981870a8e87827af8bb5660b"
+                          },
+                          {
+                              "kind":  "exe",
+                              "path":  "D:\\Home Projects\\Sentinal-Systems-website\\visentrix-app\\public\\downloads\\NameGuard-0.1.0.exe",
+                              "sha256":  "5bbbe9b860b69866830527d589d3aadcc35005b1afbf5b0692a8984682b88eea"
+                          }
                       ],
         "next_gate":  "Record shipped version + release evidence (tag/asset) so the release claim is verifiable.",
         "doctrine_notes":  [
