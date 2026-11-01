@@ -189,9 +189,9 @@
         "name":  "CodeSurfer MobileIDE",
         "lane":  "pipeline",
         "cluster":  "local-ai",
-        "state":  "r-d",
+        "state":  "internal-alpha",
         "maturity":  2,
-        "summary":  "Mobile IDE with local Qwen Coder integration — AI-assisted coding on-device. Two trees: E:\\CodeSurfer-MobileIDE (remote) and E:\\codesurfer_mobile (dup?).",
+        "summary":  "Mobile IDE with local Qwen Coder 2.5-7B integration — AI-assisted coding on-device. Fully offline-first (local auth, native editor, no CDN). Multi-backend AI abstraction (Samsung Galaxy AI, Gemini Nano, Qwen, Ollama). USB OTG portable deployment (models/workspace on USB, APK install from USB). Internal admin/staff-only path for Sentinal testing.",
         "local_path":  "E:\\CodeSurfer-MobileIDE",
         "repos":  {
                       "dev":  "CodeSurfer-MobileIDE",
@@ -215,21 +215,21 @@
         "artifacts":  [
 
                       ],
-        "next_gate":  "Dedupe the two trees (codesurfer_mobile has no remote); adjudicate product vs tooling.",
+        "next_gate":  "Deploy to staff devices for internal testing; validate USB OTG workflow on real hardware.",
         "doctrine_notes":  [
-                               "duplicate tree E:\\codesurfer_mobile — needs merge-or-delete adjudication"
+                               "Flutter version archived — was a blank template. React Native is the only real implementation."
                            ],
         "parent":  null
     },
     {
         "id":  "codesurfer-mobile",
-        "name":  "codesurfer_mobile",
+        "name":  "codesurfer_mobile (Flutter)",
         "lane":  "pipeline",
         "cluster":  null,
         "parent":  "codesurfer-mobileide",
-        "state":  "r-d",
+        "state":  "archived",
         "maturity":  1,
-        "summary":  "second CodeSurfer tree, no remote - dedupe vs CodeSurfer-MobileIDE pending",
+        "summary":  "Flutter implementation was a blank template; React Native version is the complete product. Archived 2026-11-01 — no work done here.",
         "local_path":  "E:\\codesurfer_mobile",
         "repos":  {
                       "dev":  null,
