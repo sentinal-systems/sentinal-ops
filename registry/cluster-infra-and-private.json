@@ -1,1321 +1,915 @@
 [
-    {
-        "id":  "thermalio",
-        "name":  "ThermalIO",
-        "lane":  "pipeline",
-        "cluster":  "infra",
-        "state":  "r-d",
-        "maturity":  2,
-        "summary":  "Thermal-aware USB I/O governor — NVMe-style queues, hysteresis zones, prevents firmware emergency-throttle.",
-        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\ThermalIO",
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  2,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "Genuinely novel utility — viable standalone product or Workstation module.",
-        "doctrine_notes":  [
-
-                           ],
-        "parent":  null
+  {
+    "id": "thermalio",
+    "name": "ThermalIO",
+    "lane": "pipeline",
+    "cluster": "infra",
+    "state": "r-d",
+    "maturity": 2,
+    "summary": "Thermal-aware USB I/O governor — NVMe-style queues, hysteresis zones, prevents firmware emergency-throttle.",
+    "local_path": "C:\\Users\\htsou\\CascadeProjects\\ThermalIO",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "homelab-stack",
-        "name":  "Homelab stack",
-        "lane":  "infra",
-        "cluster":  "infra",
-        "state":  "r-d",
-        "maturity":  1,
-        "summary":  "Homelab Tools — real repo is Desktop\\Homelab Tools (176 tools: portal, CPU/GPU/net/RAM/storage monitors, RAM/RDMA sharing, VPN gateway, dashboards; pushed to harrythebear18-lab/Homelab-Tools, private). Family across roots: homelab-tools stub + HomelabEcosystem (C:/E:), D:\\Home Projects\\(HomeLab)* — VR Launcher mk2 (remote: VR-Launcher-MK2), LLM, AnyMaker, flightsim-vr, dx11-HomeLab (remote: dx11-HomeLab-), HomeLabOrchstrator — plus E:\\Cascade\\homelab_ecosystem + storage-manager.",
-        "local_path":  "C:\\Users\\htsou\\Desktop\\Homelab Tools",
-        "repos":  {
-                      "dev":  "Homelab-Tools",
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-                       "lan_only":  "verified 2026-10-25 — every operational call LAN/mesh-scoped; WAN touches are user-initiated only (installer downloads, connectivity checks). Evidence: HOMELAB.md + PRODUCTS.md entry"
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  3,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "Admission candidate (PRODUCTS.md) — supervised validation of the network-mutating tool class, then: single working entry point (homelab_portal + rest_api fixes), untrack 8.1GB LFS runtime junk, README reconcile to HOMELAB.md truth.",
-        "doctrine_notes":  [
-                             "candidate in PRODUCTS.md — admission pending, four planes documented",
-                             "honest-state doc: HOMELAB.md in-repo (verified-vs-claimed audit)",
-                             "onboarded via BIBLE ONBOARDING.md — first product through the procedure",
-                             "LAN-only verified: no telemetry/phone-home; aligns with local-power doctrine"
-                           ],
-        "parent":  null
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 1,
+    "artifacts": [],
+    "next_gate": "Design review: standalone utility vs Workstation module - operator decision",
+    "doctrine_notes": [],
+    "parent": null
+  },
+  {
+    "id": "homelab-stack",
+    "name": "Homelab stack",
+    "lane": "infra",
+    "cluster": "infra",
+    "state": "r-d",
+    "maturity": 1,
+    "summary": "Homelab Tools — real repo is Desktop\\Homelab Tools (176 tools: portal, CPU/GPU/net/RAM/storage monitors, RAM/RDMA sharing, VPN gateway, dashboards; pushed to harrythebear18-lab/Homelab-Tools, private). Family across roots: homelab-tools stub + HomelabEcosystem (C:/E:), D:\\Home Projects\\(HomeLab)* — VR Launcher mk2 (remote: VR-Launcher-MK2), LLM, AnyMaker, flightsim-vr, dx11-HomeLab (remote: dx11-HomeLab-), HomeLabOrchstrator — plus E:\\Cascade\\homelab_ecosystem + storage-manager.",
+    "local_path": "C:\\Users\\htsou\\Desktop\\Homelab Tools",
+    "repos": {
+      "dev": "Homelab-Tools",
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "game-tooling",
-        "name":  "Game tooling (private R\u0026D)",
-        "lane":  "private-rd",
-        "cluster":  "game-tooling",
-        "state":  "r-d",
-        "maturity":  1,
-        "summary":  "GameTrainerPro, UniversalTrainer, 7dtd-autobot, anticheat frameworks, DeepBasementMod (CascadeProjects); sh1mtbtw (E:\\CascadeProjects); NuclearsTrainerV1, DayzTry1, World War Legion V1, I\u0027amTheOne (D:\\Home Projects) — single-player/offline tooling. Never a product lane.",
-        "local_path":  "C:\\Users\\htsou\\CascadeProjects",
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  3,
-        "artifacts":  [
-
-                      ],
-        "public":  false,
-        "next_gate":  "Keep private — memory/overlay techniques may feed HyperForge internals later.",
-        "doctrine_notes":  [
-                               "anti-cheat/ToS exposure — excluded from public projection"
-                           ],
-        "parent":  null
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {
+      "lan_only": "verified 2026-10-25 — every operational call LAN/mesh-scoped; WAN touches are user-initiated only (installer downloads, connectivity checks). Evidence: HOMELAB.md + PRODUCTS.md entry"
     },
-    {
-        "id":  "gma2-analysis",
-        "name":  "grandMA2 analysis",
-        "lane":  "private-rd",
-        "cluster":  "show-control",
-        "state":  "r-d",
-        "maturity":  2,
-        "summary":  "grandMA2 console reverse-engineering — analysis report + RE plan; informs ShowControl/Wing control-surface doctrine.",
-        "local_path":  "E:\\Cascade\\gMA2",
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  3,
-        "artifacts":  [
-
-                      ],
-        "public":  false,
-        "next_gate":  "Keep private — extract control-model lessons into show-control designs only.",
-        "doctrine_notes":  [
-                               "proprietary console RE — private-rd, never public projection"
-                           ],
-        "parent":  null
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "Admission candidate (PRODUCTS.md) — supervised validation of the network-mutating tool class, then: single working entry point (homelab_portal + rest_api fixes), untrack 8.1GB LFS runtime junk, README reconcile to HOMELAB.md truth.",
+    "doctrine_notes": [
+      "candidate in PRODUCTS.md — admission pending, four planes documented",
+      "honest-state doc: HOMELAB.md in-repo (verified-vs-claimed audit)",
+      "onboarded via BIBLE ONBOARDING.md — first product through the procedure",
+      "LAN-only verified: no telemetry/phone-home; aligns with local-power doctrine"
+    ],
+    "parent": null
+  },
+  {
+    "id": "game-tooling",
+    "name": "Game tooling (private R&D)",
+    "lane": "private-rd",
+    "cluster": "game-tooling",
+    "state": "r-d",
+    "maturity": 1,
+    "summary": "GameTrainerPro, UniversalTrainer, 7dtd-autobot, anticheat frameworks, DeepBasementMod (CascadeProjects); sh1mtbtw (E:\\CascadeProjects); NuclearsTrainerV1, DayzTry1, World War Legion V1, I'amTheOne (D:\\Home Projects) — single-player/offline tooling. Never a product lane.",
+    "local_path": "C:\\Users\\htsou\\CascadeProjects",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "securestream",
-        "name":  "SecureStream",
-        "lane":  "pipeline",
-        "cluster":  "infra",
-        "state":  "r-d",
-        "maturity":  2,
-        "summary":  "Secure streaming project — DESIGN.md + README, pushed to harrythebear18-lab/securestream.",
-        "local_path":  "E:\\SecureStream",
-        "repos":  {
-                      "dev":  "securestream",
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  3,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "Adjudicate: pipeline product or homelab tooling.",
-        "doctrine_notes":  [
-
-                           ],
-        "parent":  null
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "public": false,
+    "next_gate": "Keep private — memory/overlay techniques may feed HyperForge internals later.",
+    "doctrine_notes": [
+      "anti-cheat/ToS exposure — excluded from public projection"
+    ],
+    "parent": null
+  },
+  {
+    "id": "gma2-analysis",
+    "name": "grandMA2 analysis",
+    "lane": "private-rd",
+    "cluster": "show-control",
+    "state": "r-d",
+    "maturity": 2,
+    "summary": "grandMA2 console reverse-engineering — analysis report + RE plan; informs ShowControl/Wing control-surface doctrine.",
+    "local_path": "E:\\Cascade\\gMA2",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "nrs",
-        "name":  "NrS",
-        "lane":  "pipeline",
-        "cluster":  "infra",
-        "state":  "r-d",
-        "maturity":  2,
-        "summary":  "NrS — protocols/GUI project with EXAMPLES/PROTOCOLS docs, pushed to harrythebear18-lab/NrS.",
-        "local_path":  "E:\\CascadeProjects\\NrS",
-        "repos":  {
-                      "dev":  "NrS",
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  3,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "Adjudicate purpose and lane.",
-        "doctrine_notes":  [
-
-                           ],
-        "parent":  null
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "public": false,
+    "next_gate": "Keep private — extract control-model lessons into show-control designs only.",
+    "doctrine_notes": [
+      "proprietary console RE — private-rd, never public projection"
+    ],
+    "parent": null
+  },
+  {
+    "id": "securestream",
+    "name": "SecureStream",
+    "lane": "pipeline",
+    "cluster": "infra",
+    "state": "r-d",
+    "maturity": 2,
+    "summary": "Secure streaming project — DESIGN.md + README, pushed to harrythebear18-lab/securestream.",
+    "local_path": "E:\\SecureStream",
+    "repos": {
+      "dev": "securestream",
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "diydropbox",
-        "name":  "DIY Dropbox",
-        "lane":  "pipeline",
-        "cluster":  "infra",
-        "state":  "r-d",
-        "maturity":  2,
-        "summary":  "Self-hosted file-sync utility — pushed to harrythebear18-lab/DIYDROPBOX.",
-        "local_path":  "D:\\Home Projects\\diydropbox",
-        "repos":  {
-                      "dev":  "DIYDROPBOX",
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  3,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "Adjudicate: utility product or homelab infra.",
-        "doctrine_notes":  [
-
-                           ],
-        "parent":  null
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "Adjudicate: pipeline product or homelab tooling.",
+    "doctrine_notes": [],
+    "parent": null
+  },
+  {
+    "id": "nrs",
+    "name": "NrS",
+    "lane": "pipeline",
+    "cluster": "infra",
+    "state": "r-d",
+    "maturity": 2,
+    "summary": "NrS — protocols/GUI project with EXAMPLES/PROTOCOLS docs, pushed to harrythebear18-lab/NrS.",
+    "local_path": "E:\\CascadeProjects\\NrS",
+    "repos": {
+      "dev": "NrS",
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "sentinal-doctrine",
-        "name":  "Sentinal Doctrine + BIBLE (the canon)",
-        "lane":  "infra",
-        "cluster":  null,
-        "state":  "product",
-        "maturity":  3,
-        "summary":  "The holy documents. Sentinal-Doctrine: DOCTRINE.md (constitution, admission test), PRODUCTS.md, AGENT-CHARTER, EXEC-OVERVIEW, INTUITION, FOUNDATION-YEAR, .sentinal-brand.json + bridge/ (brand-guard.mjs, scan.mjs — NameGuard machinery). sentinal-systems-BIBLE: RELEASE-PIPELINE, REPO-MODEL (DEV/OPS/OP split), AUDIT/DOC-CONVENTIONS — the build playbook proven on Workstation v0.1.1.",
-        "local_path":  "C:\\Users\\htsou\\Desktop\\Sentinal-Doctrine",
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-                              "doctrine-rules",
-                              "brand-schema",
-                              "release-pipeline",
-                              "repo-model"
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  0,
-        "artifacts":  [
-                          {
-                              "kind":  "dir",
-                              "path":  "C:\\Users\\htsou\\Desktop\\sentinal-systems-BIBLE"
-                          }
-                      ],
-        "next_gate":  "Reconcile sentinal-ops doctrine/RULES.json + registry against DOCTRINE.md, PRODUCTS.md and BIBLE conventions — the ops layer must derive from the canon, not restate it.",
-        "doctrine_notes":  [
-                               "canon lives on Desktop — durable enough, but consider versioning it inside sentinal-ops or its own repo for git-backed audit trail"
-                           ],
-        "parent":  null
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "Adjudicate purpose and lane.",
+    "doctrine_notes": [],
+    "parent": null
+  },
+  {
+    "id": "diydropbox",
+    "name": "DIY Dropbox",
+    "lane": "pipeline",
+    "cluster": "infra",
+    "state": "r-d",
+    "maturity": 2,
+    "summary": "Self-hosted file-sync utility — pushed to harrythebear18-lab/DIYDROPBOX.",
+    "local_path": "D:\\Home Projects\\diydropbox",
+    "repos": {
+      "dev": "DIYDROPBOX",
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "7dtd-autobot",
-        "name":  "7dtd-autobot",
-        "lane":  "private-rd",
-        "cluster":  null,
-        "parent":  "game-tooling",
-        "state":  "r-d",
-        "maturity":  1,
-        "summary":  "single-player/offline game tooling - never public",
-        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\7dtd-autobot",
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  3,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "none",
-        "doctrine_notes":  [
-
-                           ],
-        "public":  false
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "Adjudicate: utility product or homelab infra.",
+    "doctrine_notes": [],
+    "parent": null
+  },
+  {
+    "id": "sentinal-doctrine",
+    "name": "Sentinal Doctrine + BIBLE (the canon)",
+    "lane": "infra",
+    "cluster": null,
+    "state": "product",
+    "maturity": 3,
+    "summary": "The holy documents. Sentinal-Doctrine: DOCTRINE.md (constitution, admission test), PRODUCTS.md, AGENT-CHARTER, EXEC-OVERVIEW, INTUITION, FOUNDATION-YEAR, .sentinal-brand.json + bridge/ (brand-guard.mjs, scan.mjs — NameGuard machinery). sentinal-systems-BIBLE: RELEASE-PIPELINE, REPO-MODEL (DEV/OPS/OP split), AUDIT/DOC-CONVENTIONS — the build playbook proven on Workstation v0.1.1.",
+    "local_path": "C:\\Users\\htsou\\Desktop\\Sentinal-Doctrine",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "anticheat-test-framework",
-        "name":  "anticheat-test-framework",
-        "lane":  "private-rd",
-        "cluster":  null,
-        "parent":  "game-tooling",
-        "state":  "r-d",
-        "maturity":  1,
-        "summary":  "single-player/offline game tooling - never public",
-        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\anticheat-test-framework",
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  3,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "none",
-        "doctrine_notes":  [
-
-                           ],
-        "public":  false
+    "contracts_out": [
+      "doctrine-rules",
+      "brand-schema",
+      "release-pipeline",
+      "repo-model"
+    ],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 0,
+    "artifacts": [
+      {
+        "kind": "dir",
+        "path": "C:\\Users\\htsou\\Desktop\\sentinal-systems-BIBLE"
+      }
+    ],
+    "next_gate": "Reconcile sentinal-ops doctrine/RULES.json + registry against DOCTRINE.md, PRODUCTS.md and BIBLE conventions — the ops layer must derive from the canon, not restate it.",
+    "doctrine_notes": [
+      "canon lives on Desktop — durable enough, but consider versioning it inside sentinal-ops or its own repo for git-backed audit trail"
+    ],
+    "parent": null
+  },
+  {
+    "id": "7dtd-autobot",
+    "name": "7dtd-autobot",
+    "lane": "private-rd",
+    "cluster": null,
+    "parent": "game-tooling",
+    "state": "r-d",
+    "maturity": 1,
+    "summary": "single-player/offline game tooling - never public",
+    "local_path": "C:\\Users\\htsou\\CascadeProjects\\7dtd-autobot",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "deepbasementmod",
-        "name":  "DeepBasementMod",
-        "lane":  "private-rd",
-        "cluster":  null,
-        "parent":  "game-tooling",
-        "state":  "r-d",
-        "maturity":  1,
-        "summary":  "single-player/offline game tooling - never public",
-        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\DeepBasementMod",
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  3,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "none",
-        "doctrine_notes":  [
-
-                           ],
-        "public":  false
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "none",
+    "doctrine_notes": [],
+    "public": false
+  },
+  {
+    "id": "anticheat-test-framework",
+    "name": "anticheat-test-framework",
+    "lane": "private-rd",
+    "cluster": null,
+    "parent": "game-tooling",
+    "state": "r-d",
+    "maturity": 1,
+    "summary": "single-player/offline game tooling - never public",
+    "local_path": "C:\\Users\\htsou\\CascadeProjects\\anticheat-test-framework",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "defcon-0us-anticheat",
-        "name":  "Defcon-0us-AntiCheat",
-        "lane":  "private-rd",
-        "cluster":  null,
-        "parent":  "game-tooling",
-        "state":  "r-d",
-        "maturity":  1,
-        "summary":  "single-player/offline game tooling - never public",
-        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\Defcon-0us-AntiCheat",
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  3,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "none",
-        "doctrine_notes":  [
-
-                           ],
-        "public":  false
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "none",
+    "doctrine_notes": [],
+    "public": false
+  },
+  {
+    "id": "deepbasementmod",
+    "name": "DeepBasementMod",
+    "lane": "private-rd",
+    "cluster": null,
+    "parent": "game-tooling",
+    "state": "r-d",
+    "maturity": 1,
+    "summary": "single-player/offline game tooling - never public",
+    "local_path": "C:\\Users\\htsou\\CascadeProjects\\DeepBasementMod",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "gametrainerpro",
-        "name":  "GameTrainerPro",
-        "lane":  "private-rd",
-        "cluster":  null,
-        "parent":  "game-tooling",
-        "state":  "r-d",
-        "maturity":  1,
-        "summary":  "single-player/offline game tooling - never public",
-        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\GameTrainerPro",
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  3,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "none",
-        "doctrine_notes":  [
-
-                           ],
-        "public":  false
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "none",
+    "doctrine_notes": [],
+    "public": false
+  },
+  {
+    "id": "defcon-0us-anticheat",
+    "name": "Defcon-0us-AntiCheat",
+    "lane": "private-rd",
+    "cluster": null,
+    "parent": "game-tooling",
+    "state": "r-d",
+    "maturity": 1,
+    "summary": "single-player/offline game tooling - never public",
+    "local_path": "C:\\Users\\htsou\\CascadeProjects\\Defcon-0us-AntiCheat",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "godot-mod-loader",
-        "name":  "godot-mod-loader-extracted",
-        "lane":  "private-rd",
-        "cluster":  null,
-        "parent":  "game-tooling",
-        "state":  "r-d",
-        "maturity":  1,
-        "summary":  "single-player/offline game tooling - never public",
-        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\godot-mod-loader-extracted",
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  3,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "none",
-        "doctrine_notes":  [
-
-                           ],
-        "public":  false
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "none",
+    "doctrine_notes": [],
+    "public": false
+  },
+  {
+    "id": "gametrainerpro",
+    "name": "GameTrainerPro",
+    "lane": "private-rd",
+    "cluster": null,
+    "parent": "game-tooling",
+    "state": "r-d",
+    "maturity": 1,
+    "summary": "single-player/offline game tooling - never public",
+    "local_path": "C:\\Users\\htsou\\CascadeProjects\\GameTrainerPro",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "universaltrainer",
-        "name":  "UniversalTrainer",
-        "lane":  "private-rd",
-        "cluster":  null,
-        "parent":  "game-tooling",
-        "state":  "r-d",
-        "maturity":  1,
-        "summary":  "single-player/offline game tooling - never public",
-        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\UniversalTrainer",
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  3,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "none",
-        "doctrine_notes":  [
-
-                           ],
-        "public":  false
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "none",
+    "doctrine_notes": [],
+    "public": false
+  },
+  {
+    "id": "godot-mod-loader",
+    "name": "godot-mod-loader-extracted",
+    "lane": "private-rd",
+    "cluster": null,
+    "parent": "game-tooling",
+    "state": "r-d",
+    "maturity": 1,
+    "summary": "single-player/offline game tooling - never public",
+    "local_path": "C:\\Users\\htsou\\CascadeProjects\\godot-mod-loader-extracted",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "cnc-game",
-        "name":  "cnc_game",
-        "lane":  "private-rd",
-        "cluster":  null,
-        "parent":  "game-tooling",
-        "state":  "r-d",
-        "maturity":  1,
-        "summary":  "single-player/offline game tooling - never public",
-        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\cnc_game",
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  3,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "none",
-        "doctrine_notes":  [
-
-                           ],
-        "public":  false
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "none",
+    "doctrine_notes": [],
+    "public": false
+  },
+  {
+    "id": "universaltrainer",
+    "name": "UniversalTrainer",
+    "lane": "private-rd",
+    "cluster": null,
+    "parent": "game-tooling",
+    "state": "r-d",
+    "maturity": 1,
+    "summary": "single-player/offline game tooling - never public",
+    "local_path": "C:\\Users\\htsou\\CascadeProjects\\UniversalTrainer",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "sh1mtbtw-c",
-        "name":  "sh1mtbtw (C:)",
-        "lane":  "private-rd",
-        "cluster":  null,
-        "parent":  "game-tooling",
-        "state":  "r-d",
-        "maturity":  1,
-        "summary":  "single-player/offline game tooling - never public",
-        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\sh1mtbtw",
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  3,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "none",
-        "doctrine_notes":  [
-
-                           ],
-        "public":  false
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "none",
+    "doctrine_notes": [],
+    "public": false
+  },
+  {
+    "id": "cnc-game",
+    "name": "cnc_game",
+    "lane": "private-rd",
+    "cluster": null,
+    "parent": "game-tooling",
+    "state": "r-d",
+    "maturity": 1,
+    "summary": "single-player/offline game tooling - never public",
+    "local_path": "C:\\Users\\htsou\\CascadeProjects\\cnc_game",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "sh1mtbtw-e",
-        "name":  "sh1mtbtw (E:)",
-        "lane":  "private-rd",
-        "cluster":  null,
-        "parent":  "game-tooling",
-        "state":  "r-d",
-        "maturity":  1,
-        "summary":  "single-player/offline game tooling - never public",
-        "local_path":  "E:\\CascadeProjects\\sh1mtbtw",
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  3,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "none",
-        "doctrine_notes":  [
-
-                           ],
-        "public":  false
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "none",
+    "doctrine_notes": [],
+    "public": false
+  },
+  {
+    "id": "sh1mtbtw-c",
+    "name": "sh1mtbtw (C:)",
+    "lane": "private-rd",
+    "cluster": null,
+    "parent": "game-tooling",
+    "state": "r-d",
+    "maturity": 1,
+    "summary": "single-player/offline game tooling - never public",
+    "local_path": "C:\\Users\\htsou\\CascadeProjects\\sh1mtbtw",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "nuclears-trainer",
-        "name":  "NuclearsTrainerV1",
-        "lane":  "private-rd",
-        "cluster":  null,
-        "parent":  "game-tooling",
-        "state":  "r-d",
-        "maturity":  1,
-        "summary":  "single-player/offline game tooling - never public",
-        "local_path":  "D:\\Home Projects\\NuclearsTrainerV1(NotforDx11User)",
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  3,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "none",
-        "doctrine_notes":  [
-
-                           ],
-        "public":  false
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "none",
+    "doctrine_notes": [],
+    "public": false
+  },
+  {
+    "id": "sh1mtbtw-e",
+    "name": "sh1mtbtw (E:)",
+    "lane": "private-rd",
+    "cluster": null,
+    "parent": "game-tooling",
+    "state": "r-d",
+    "maturity": 1,
+    "summary": "single-player/offline game tooling - never public",
+    "local_path": "E:\\CascadeProjects\\sh1mtbtw",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "dayztry1",
-        "name":  "DayzTry1",
-        "lane":  "private-rd",
-        "cluster":  null,
-        "parent":  "game-tooling",
-        "state":  "r-d",
-        "maturity":  1,
-        "summary":  "single-player/offline game tooling - never public",
-        "local_path":  "D:\\Home Projects\\DayzTry1",
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  3,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "none",
-        "doctrine_notes":  [
-
-                           ],
-        "public":  false
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "none",
+    "doctrine_notes": [],
+    "public": false
+  },
+  {
+    "id": "nuclears-trainer",
+    "name": "NuclearsTrainerV1",
+    "lane": "private-rd",
+    "cluster": null,
+    "parent": "game-tooling",
+    "state": "r-d",
+    "maturity": 1,
+    "summary": "single-player/offline game tooling - never public",
+    "local_path": "D:\\Home Projects\\NuclearsTrainerV1(NotforDx11User)",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "world-war-legion",
-        "name":  "World War Legion V1",
-        "lane":  "private-rd",
-        "cluster":  null,
-        "parent":  "game-tooling",
-        "state":  "r-d",
-        "maturity":  1,
-        "summary":  "single-player/offline game tooling - never public",
-        "local_path":  "D:\\Home Projects\\World War Legion V1",
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  3,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "none",
-        "doctrine_notes":  [
-
-                           ],
-        "public":  false
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "none",
+    "doctrine_notes": [],
+    "public": false
+  },
+  {
+    "id": "dayztry1",
+    "name": "DayzTry1",
+    "lane": "private-rd",
+    "cluster": null,
+    "parent": "game-tooling",
+    "state": "r-d",
+    "maturity": 1,
+    "summary": "single-player/offline game tooling - never public",
+    "local_path": "D:\\Home Projects\\DayzTry1",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "homelab-ecosystem-c",
-        "name":  "HomelabEcosystem (C:)",
-        "lane":  "infra",
-        "cluster":  null,
-        "parent":  "homelab-stack",
-        "state":  "r-d",
-        "maturity":  1,
-        "summary":  "homelab member - internal infra, no product intent",
-        "local_path":  "C:\\Users\\htsou\\HomelabEcosystem",
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  3,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
-        "doctrine_notes":  [
-
-                           ]
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "none",
+    "doctrine_notes": [],
+    "public": false
+  },
+  {
+    "id": "world-war-legion",
+    "name": "World War Legion V1",
+    "lane": "private-rd",
+    "cluster": null,
+    "parent": "game-tooling",
+    "state": "r-d",
+    "maturity": 1,
+    "summary": "single-player/offline game tooling - never public",
+    "local_path": "D:\\Home Projects\\World War Legion V1",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "homelab-ecosystem-e",
-        "name":  "HomelabEcosystem (E:)",
-        "lane":  "infra",
-        "cluster":  null,
-        "parent":  "homelab-stack",
-        "state":  "r-d",
-        "maturity":  1,
-        "summary":  "homelab member - internal infra, no product intent",
-        "local_path":  "E:\\HomelabEcosystem",
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  3,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
-        "doctrine_notes":  [
-
-                           ]
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "none",
+    "doctrine_notes": [],
+    "public": false
+  },
+  {
+    "id": "homelab-ecosystem-c",
+    "name": "HomelabEcosystem (C:)",
+    "lane": "infra",
+    "cluster": null,
+    "parent": "homelab-stack",
+    "state": "r-d",
+    "maturity": 1,
+    "summary": "homelab member - internal infra, no product intent",
+    "local_path": "C:\\Users\\htsou\\HomelabEcosystem",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "homelab-ecosystem-e2",
-        "name":  "homelab_ecosystem (E:\\Cascade)",
-        "lane":  "infra",
-        "cluster":  null,
-        "parent":  "homelab-stack",
-        "state":  "r-d",
-        "maturity":  1,
-        "summary":  "homelab member - internal infra, no product intent",
-        "local_path":  "E:\\Cascade\\homelab_ecosystem",
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  3,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
-        "doctrine_notes":  [
-
-                           ]
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
+    "doctrine_notes": []
+  },
+  {
+    "id": "homelab-ecosystem-e",
+    "name": "HomelabEcosystem (E:)",
+    "lane": "infra",
+    "cluster": null,
+    "parent": "homelab-stack",
+    "state": "r-d",
+    "maturity": 1,
+    "summary": "homelab member - internal infra, no product intent",
+    "local_path": "E:\\HomelabEcosystem",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "storage-manager",
-        "name":  "storage-manager",
-        "lane":  "infra",
-        "cluster":  null,
-        "parent":  "homelab-stack",
-        "state":  "r-d",
-        "maturity":  1,
-        "summary":  "homelab member - internal infra, no product intent",
-        "local_path":  "E:\\Cascade\\storage-manager",
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  3,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
-        "doctrine_notes":  [
-
-                           ]
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
+    "doctrine_notes": []
+  },
+  {
+    "id": "homelab-ecosystem-e2",
+    "name": "homelab_ecosystem (E:\\Cascade)",
+    "lane": "infra",
+    "cluster": null,
+    "parent": "homelab-stack",
+    "state": "r-d",
+    "maturity": 1,
+    "summary": "homelab member - internal infra, no product intent",
+    "local_path": "E:\\Cascade\\homelab_ecosystem",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "hl-anymaker",
-        "name":  "(HomeLab) AnyMaker",
-        "lane":  "infra",
-        "cluster":  null,
-        "parent":  "homelab-stack",
-        "state":  "r-d",
-        "maturity":  1,
-        "summary":  "homelab member - internal infra, no product intent",
-        "local_path":  "D:\\Home Projects\\(HomeLab) AnyMaker",
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  3,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
-        "doctrine_notes":  [
-
-                           ]
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
+    "doctrine_notes": []
+  },
+  {
+    "id": "storage-manager",
+    "name": "storage-manager",
+    "lane": "infra",
+    "cluster": null,
+    "parent": "homelab-stack",
+    "state": "r-d",
+    "maturity": 1,
+    "summary": "homelab member - internal infra, no product intent",
+    "local_path": "E:\\Cascade\\storage-manager",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "hl-vr-launcher",
-        "name":  "(HomeLab) VR Launcher",
-        "lane":  "infra",
-        "cluster":  null,
-        "parent":  "homelab-stack",
-        "state":  "r-d",
-        "maturity":  1,
-        "summary":  "homelab member - internal infra, no product intent",
-        "local_path":  "D:\\Home Projects\\(HomeLab) VR Launcher",
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  3,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
-        "doctrine_notes":  [
-
-                           ]
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
+    "doctrine_notes": []
+  },
+  {
+    "id": "hl-anymaker",
+    "name": "(HomeLab) AnyMaker",
+    "lane": "infra",
+    "cluster": null,
+    "parent": "homelab-stack",
+    "state": "r-d",
+    "maturity": 1,
+    "summary": "homelab member - internal infra, no product intent",
+    "local_path": "D:\\Home Projects\\(HomeLab) AnyMaker",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "hl-vr-launcher-mk2",
-        "name":  "(HomeLab) VrLauncer mk2",
-        "lane":  "infra",
-        "cluster":  null,
-        "parent":  "homelab-stack",
-        "state":  "r-d",
-        "maturity":  1,
-        "summary":  "homelab member - internal infra, no product intent",
-        "local_path":  "D:\\Home Projects\\(HomeLab) VrLauncer mk2",
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  3,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
-        "doctrine_notes":  [
-
-                           ]
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
+    "doctrine_notes": []
+  },
+  {
+    "id": "hl-vr-launcher",
+    "name": "(HomeLab) VR Launcher",
+    "lane": "infra",
+    "cluster": null,
+    "parent": "homelab-stack",
+    "state": "r-d",
+    "maturity": 1,
+    "summary": "homelab member - internal infra, no product intent",
+    "local_path": "D:\\Home Projects\\(HomeLab) VR Launcher",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "hl-llm",
-        "name":  "(HomeLab)LLM",
-        "lane":  "infra",
-        "cluster":  null,
-        "parent":  "homelab-stack",
-        "state":  "r-d",
-        "maturity":  1,
-        "summary":  "homelab member - internal infra, no product intent",
-        "local_path":  "D:\\Home Projects\\(HomeLab)LLM",
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  3,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
-        "doctrine_notes":  [
-
-                           ]
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
+    "doctrine_notes": []
+  },
+  {
+    "id": "hl-vr-launcher-mk2",
+    "name": "(HomeLab) VrLauncer mk2",
+    "lane": "infra",
+    "cluster": null,
+    "parent": "homelab-stack",
+    "state": "r-d",
+    "maturity": 1,
+    "summary": "homelab member - internal infra, no product intent",
+    "local_path": "D:\\Home Projects\\(HomeLab) VrLauncer mk2",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "hl-orchestrator",
-        "name":  "HomeLabOrchstrator",
-        "lane":  "infra",
-        "cluster":  null,
-        "parent":  "homelab-stack",
-        "state":  "r-d",
-        "maturity":  1,
-        "summary":  "homelab member - internal infra, no product intent",
-        "local_path":  "D:\\Home Projects\\HomeLabOrchstrator",
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  3,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
-        "doctrine_notes":  [
-
-                           ]
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
+    "doctrine_notes": []
+  },
+  {
+    "id": "hl-llm",
+    "name": "(HomeLab)LLM",
+    "lane": "infra",
+    "cluster": null,
+    "parent": "homelab-stack",
+    "state": "r-d",
+    "maturity": 1,
+    "summary": "homelab member - internal infra, no product intent",
+    "local_path": "D:\\Home Projects\\(HomeLab)LLM",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "hl-dx11",
-        "name":  "dx11(homelab)",
-        "lane":  "infra",
-        "cluster":  null,
-        "parent":  "homelab-stack",
-        "state":  "r-d",
-        "maturity":  1,
-        "summary":  "homelab member - internal infra, no product intent",
-        "local_path":  "D:\\Home Projects\\dx11(homelab)",
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  3,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
-        "doctrine_notes":  [
-
-                           ]
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
+    "doctrine_notes": []
+  },
+  {
+    "id": "hl-orchestrator",
+    "name": "HomeLabOrchstrator",
+    "lane": "infra",
+    "cluster": null,
+    "parent": "homelab-stack",
+    "state": "r-d",
+    "maturity": 1,
+    "summary": "homelab member - internal infra, no product intent",
+    "local_path": "D:\\Home Projects\\HomeLabOrchstrator",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "hl-flightsim-vr",
-        "name":  "homelab flightsim vr",
-        "lane":  "infra",
-        "cluster":  null,
-        "parent":  "homelab-stack",
-        "state":  "r-d",
-        "maturity":  1,
-        "summary":  "homelab member - internal infra, no product intent",
-        "local_path":  "D:\\Home Projects\\homelab flightsim vr",
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  3,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
-        "doctrine_notes":  [
-
-                           ]
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
+    "doctrine_notes": []
+  },
+  {
+    "id": "hl-dx11",
+    "name": "dx11(homelab)",
+    "lane": "infra",
+    "cluster": null,
+    "parent": "homelab-stack",
+    "state": "r-d",
+    "maturity": 1,
+    "summary": "homelab member - internal infra, no product intent",
+    "local_path": "D:\\Home Projects\\dx11(homelab)",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "hl-diy",
-        "name":  "DIY",
-        "lane":  "infra",
-        "cluster":  null,
-        "parent":  "homelab-stack",
-        "state":  "r-d",
-        "maturity":  1,
-        "summary":  "homelab member - internal infra, no product intent",
-        "local_path":  "D:\\Home Projects\\DIY",
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  3,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
-        "doctrine_notes":  [
-
-                           ]
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
+    "doctrine_notes": []
+  },
+  {
+    "id": "hl-flightsim-vr",
+    "name": "homelab flightsim vr",
+    "lane": "infra",
+    "cluster": null,
+    "parent": "homelab-stack",
+    "state": "r-d",
+    "maturity": 1,
+    "summary": "homelab member - internal infra, no product intent",
+    "local_path": "D:\\Home Projects\\homelab flightsim vr",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "hl-launch-control",
-        "name":  "launch_control",
-        "lane":  "infra",
-        "cluster":  null,
-        "parent":  "homelab-stack",
-        "state":  "r-d",
-        "maturity":  1,
-        "summary":  "homelab member - internal infra, no product intent",
-        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\launch_control",
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  3,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
-        "doctrine_notes":  [
-
-                           ]
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
+    "doctrine_notes": []
+  },
+  {
+    "id": "hl-diy",
+    "name": "DIY",
+    "lane": "infra",
+    "cluster": null,
+    "parent": "homelab-stack",
+    "state": "r-d",
+    "maturity": 1,
+    "summary": "homelab member - internal infra, no product intent",
+    "local_path": "D:\\Home Projects\\DIY",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
     },
-    {
-        "id":  "hl-module-launcher",
-        "name":  "module-launcher",
-        "lane":  "infra",
-        "cluster":  null,
-        "parent":  "homelab-stack",
-        "state":  "r-d",
-        "maturity":  1,
-        "summary":  "homelab member - internal infra, no product intent",
-        "local_path":  "C:\\Users\\htsou\\CascadeProjects\\module-launcher",
-        "repos":  {
-                      "dev":  null,
-                      "public":  null,
-                      "sdk":  null
-                  },
-        "contracts_out":  [
-
-                          ],
-        "contracts_in":  [
-
-                         ],
-        "claims":  {
-
-                   },
-        "version":  null,
-        "releases":  [
-
-                     ],
-        "priority":  3,
-        "artifacts":  [
-
-                      ],
-        "next_gate":  "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
-        "doctrine_notes":  [
-
-                           ]
-    }
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
+    "doctrine_notes": []
+  },
+  {
+    "id": "hl-launch-control",
+    "name": "launch_control",
+    "lane": "infra",
+    "cluster": null,
+    "parent": "homelab-stack",
+    "state": "r-d",
+    "maturity": 1,
+    "summary": "homelab member - internal infra, no product intent",
+    "local_path": "C:\\Users\\htsou\\CascadeProjects\\launch_control",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
+    },
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
+    "doctrine_notes": []
+  },
+  {
+    "id": "hl-module-launcher",
+    "name": "module-launcher",
+    "lane": "infra",
+    "cluster": null,
+    "parent": "homelab-stack",
+    "state": "r-d",
+    "maturity": 1,
+    "summary": "homelab member - internal infra, no product intent",
+    "local_path": "C:\\Users\\htsou\\CascadeProjects\\module-launcher",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
+    },
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive.",
+    "doctrine_notes": []
+  }
 ]

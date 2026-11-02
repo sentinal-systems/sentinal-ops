@@ -1,6 +1,6 @@
 # SENTINAL SYSTEMS UK — Ops Dashboard
 
-_generated: 2026-10-29T13:30:36Z · 130 entities · 0 violations · 0 unverifiable_
+_generated: 2026-11-01T21:44:07Z · 130 entities · 1 violations · 0 unverifiable_
 
 ## PRODUCT
 
@@ -37,6 +37,8 @@ _generated: 2026-10-29T13:30:36Z · 130 entities · 0 violations · 0 unverifiab
 | AI 3D Creator | r-d | ★★ | — | Assess as authoring-surface R&D feeding the local-AI lane. | ok |
 | GameBot (smc-autosort) | r-d | ★★ | — | Vision-loop patterns feed OllamaVisionFeedback + Patch Bay AI review. | ok |
 | ClimateOcean Tracker | r-d | ★★ | — | Consolidation candidate — ocean domain folds into weather-radar hub. | ok |
+| codesurfer_mobile (Flutter) | archived | ★ | — | none | ok |
+| CodeSurfer MobileIDE | internal-alpha | ★★ | — | Deploy to staff devices for internal testing; validate USB OTG workflow on re... | FAIL (1) |
 | Terrain Scout | pipeline | ★★ | — | Likely superseded by osint-global-os — confirm and archive. | ok |
 | OSINT dashboards | r-d | ★ | — | Fold into workstation OSINT lane or consolidated monitor. | ok |
 | SecureStream | r-d | ★★ | — | Adjudicate: pipeline product or homelab tooling. | ok |
@@ -48,9 +50,7 @@ _generated: 2026-10-29T13:30:36Z · 130 entities · 0 violations · 0 unverifiab
 | TheBox / ClarityBox | r-d | ★★ | — | Dedupe three sibling trees; adjudicate vs ShowControl matrix overlap. | ok |
 | Lighting Control Suite | r-d | ★★ | — | Evaluate as show-control lighting lane vs standalone utility. | ok |
 | EasyConvert | r-d | ★★ | — | Near-product: accessibility niche; decide ship vs fold into AI lane learnings. | ok |
-| CodeSurfer MobileIDE | r-d | ★★ | — | Dedupe the two trees (codesurfer_mobile has no remote); adjudicate product vs... | ok |
 | skywatch | r-d | ★ | — | none | ok |
-| codesurfer_mobile | r-d | ★ | — | none | ok |
 | scam-radar | r-d | ★ | — | none | ok |
 | osint-dashboard | r-d | ★ | — | none | ok |
 | unified-dashboard | r-d | ★ | — | none | ok |
@@ -183,12 +183,14 @@ _generated: 2026-10-29T13:30:36Z · 130 entities · 0 violations · 0 unverifiab
 - **NOTE** `hl-vr-launcher-mk2` [local-path-exists]: working tree dirty (10 change(s))
 - **NOTE** `hl-dx11` [local-path-exists]: working tree dirty (135 change(s))
 - **NOTE** `hl-diy` [local-path-exists]: working tree dirty (44 change(s))
+- **FAIL** `codesurfer-mobileide` [enum-valid]: 'state'='internal-alpha' not in enum
 - **NOTE** `codesurfer-mobileide` [local-path-exists]: working tree dirty (42 change(s))
 - **NOTE** `codesurfer-mobile` [local-path-exists]: working tree dirty (230 change(s))
 - **NOTE** `weather-radar` [local-path-exists]: working tree dirty (3 change(s))
 - **NOTE** `climate-tracker` [local-path-exists]: working tree dirty (14 change(s))
 - **NOTE** `fractal-canvas` [local-path-exists]: working tree dirty (5 change(s))
 - **NOTE** `rtx-audio-visualizer` [local-path-exists]: working tree dirty (2 change(s))
+- **NOTE** `resonatex` [local-path-exists]: working tree dirty (1 change(s))
 - **NOTE** `hyperforge` [local-path-exists]: working tree dirty (7 change(s))
 - **NOTE** `sentinal-sound` [local-path-exists]: working tree dirty (2 change(s))
 - **NOTE** `sentinal-hall` [local-path-exists]: working tree dirty (4 change(s))

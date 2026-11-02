@@ -1,0 +1,35 @@
+{
+  "proposer": "agent:devin",
+  "date": "2026-11-02",
+  "target": "veritas",
+  "rationale": "Register Veritas — YouTube engagement-integrity scanner. Phase 0 proven 2026-11-02: score:check green (planted engagement patterns flagged, humans unflagged), Electron boots, isomorphic scorer runs in 3 runtimes (node/Electron main/renderer).",
+  "actions": [
+    {
+      "type": "add-entity",
+      "entity": {
+        "id": "veritas",
+        "name": "Veritas",
+        "lane": "r-d",
+        "cluster": null,
+        "state": "spike",
+        "maturity": 1,
+        "summary": "YouTube engagement-integrity scanner — heuristic suspicion scoring of the interaction graph around content (account age, empty channels, rapid comments, text duplication, generic praise, handles). Evidence attached; suspicion not verdicts. Observability tool, not truth machine.",
+        "local_path": "C:\\Users\\htsou\\CascadeProjects\\veritas",
+        "repos": { "dev": null, "public": null, "sdk": null },
+        "contracts_out": [],
+        "contracts_in": ["youtube-data-api-v3"],
+        "claims": {},
+        "version": null,
+        "releases": [],
+        "priority": 3,
+        "artifacts": [],
+        "next_gate": "Operator-run live scan on a real video (needs user's YouTube API key); then multi-video network view + snapshot store for history analysis.",
+        "doctrine_notes": [
+          "Analyses the interaction graph AROUND content, never the creator. Bands describe interaction patterns, not actor identity.",
+          "Same contract as NameGuard/OSINT: show me the evidence, let me decide."
+        ],
+        "parent": null
+      }
+    }
+  ]
+}

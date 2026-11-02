@@ -1,37 +1,57 @@
-﻿{
-    "id":  "living-earth",
-    "name":  "Living Earth (working title)",
-    "lane":  "r-d",
-    "cluster":  "world-engine",
-    "state":  "spike",
-    "maturity":  1,
-    "summary":  "Hyper-real educational real-Earth ecosystem sim — ages ~5-99. OSINT workstation skeleton: one repo, Electron desktop + static web renderer + headless paired sessions. Absorbs HyperForge scope.",
-    "local_path":  "C:\\Users\\htsou\\CascadeProjects\\living-earth",
-    "repos":  {
-                  "dev":  null,
-                  "public":  null,
-                  "sdk":  null
-              },
-    "contracts_out":  [
-
-                      ],
-    "contracts_in":  [
-
-                     ],
-    "claims":  {
-
-               },
-    "version":  null,
-    "releases":  [
-
-                 ],
-    "priority":  1,
-    "artifacts":  [
-
-                  ],
-    "next_gate":  "Concept doc + first-playable scope: one real place, small cast of species, one season cycle. Then scaffold repo on the workstation skeleton.",
-    "doctrine_notes":  [
-
-                       ],
-    "parent":  null
-}
+[
+  {
+    "id": "living-earth",
+    "name": "Living Earth (working title)",
+    "lane": "r-d",
+    "cluster": "world-engine",
+    "state": "spike",
+    "maturity": 1,
+    "summary": "Hyper-real educational real-Earth ecosystem sim — ages ~5-99. OSINT workstation skeleton: one repo, Electron desktop + static web renderer + headless paired sessions. Absorbs HyperForge scope.",
+    "local_path": "C:\\Users\\htsou\\CascadeProjects\\living-earth",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
+    },
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 1,
+    "artifacts": [],
+    "next_gate": "Concept doc + first-playable scope: one real place, small cast of species, one season cycle. Then scaffold repo on the workstation skeleton.",
+    "doctrine_notes": [],
+    "parent": null
+  },
+  {
+    "id": "veritas",
+    "name": "Veritas",
+    "lane": "r-d",
+    "cluster": null,
+    "state": "spike",
+    "maturity": 1,
+    "summary": "YouTube engagement-integrity scanner — heuristic suspicion scoring of the interaction graph around content (account age, empty channels, rapid comments, text duplication, generic praise, handles). Evidence attached; suspicion not verdicts. Observability tool, not truth machine.",
+    "local_path": "C:\\Users\\htsou\\CascadeProjects\\veritas",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
+    },
+    "contracts_out": [],
+    "contracts_in": [
+      "youtube-data-api-v3"
+    ],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "Operator-run live scan on a real video (needs user's YouTube API key); then multi-video network view + snapshot store for history analysis.",
+    "doctrine_notes": [
+      "Analyses the interaction graph AROUND content, never the creator. Bands describe interaction patterns, not actor identity.",
+      "Same contract as NameGuard/OSINT: show me the evidence, let me decide."
+    ],
+    "parent": null
+  }
+]
