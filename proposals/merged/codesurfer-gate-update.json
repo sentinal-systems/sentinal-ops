@@ -1,0 +1,16 @@
+{
+  "proposer": "agent:devin",
+  "date": "2026-11-02",
+  "target": "codesurfer-mobileide",
+  "rationale": "Update next-gate to reflect verified state: APK signed + installs but crashes on launch. Two fixes landed (getMainComponentName, Flipper guard) — neither confirmed as the crash. Next step is evidence-led: wireless adb logcat, not blind rebuilds.",
+  "actions": [
+    {
+      "type": "set-next-gate",
+      "value": "Get actual crash exception via wireless adb logcat (adb pair over Wi-Fi, no cable) — fix the traced fault, not plausible suspects. Then model transfer (4.36GB GGUF) + staff test."
+    },
+    {
+      "type": "add-note",
+      "value": "2026-11-02: signed APK build 3902e05c live at /downloads/codesurfer-mobileide.apk (temporary, remove after install). Installs OK, crashes on launch — cause unknown pending logcat."
+    }
+  ]
+}

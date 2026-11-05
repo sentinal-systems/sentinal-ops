@@ -1,11 +1,12 @@
 # SENTINAL SYSTEMS UK — Ops Dashboard
 
-_generated: 2026-11-01T21:44:07Z · 130 entities · 1 violations · 0 unverifiable_
+_generated: 2026-11-05T15:52:57Z · 132 entities · 0 violations · 10 unverifiable_
 
 ## PRODUCT
 
 | Entity | State | Maturity | Ver | Next gate | Doctrine |
 |---|---|---|---|---|---|
+| Semi to Stage | pipeline | ★★ | 0.1.0 | deploy out/renderer static on Debian 12 VPS (Hall pattern) | unverifiable |
 | RTX Audio Visualizer | released | ★★★ | 1.1.0 | Flagship adjudication (modes 72-79 + OK batch); generative showcase pass; hea... | ok |
 | OSINT Sentinal Workstation | product | ★★★ | — | Keep canonical contract healthy; port budget/residency lessons back from prod... | ok |
 | NameGuard | product | ★★★ | — | Record shipped version + release evidence (tag/asset) so the release claim is... | ok |
@@ -24,8 +25,8 @@ _generated: 2026-11-01T21:44:07Z · 130 entities · 1 violations · 0 unverifiab
 | ShowControl Engine | pipeline | ★★★ | — | Write the matrix/analyzer contract doc — the 'ResonateX-SEAM for show control'. | ok |
 | WeatherRadar V3 | pipeline | ★★★ | — | Anchor of the consolidation plan — fold the sibling dashboards behind this hu... | ok |
 | OSINT Global OS | product | ★★★ | 1.2.0 | Relationship to Workstation/HyperForge — consolidate vs federate the Earth la... | ok |
+| ThermalIO | r-d | ★★ | — | Design review: standalone utility vs Workstation module - operator decision | ok |
 | ResonateX | r-d | ★★★ | — | Grow feed layers L3-L6 (percept/tonal/temporal/scene); formalize feed contrac... | ok |
-| ThermalIO | r-d | ★★ | — | Genuinely novel utility — viable standalone product or Workstation module. | ok |
 | FractalCanvas | r-d | ★★ | — | Strong native-app R&D; VR paint vertical when engine lane matures. | ok |
 | VR Estate Viewer | r-d | ★★ | — | Dormant vertical — reactivate if property-viewer demand appears. | ok |
 | Wing RTA | r-d | ★★ | — | Metering decode informs ShowControl analyzer lane. | ok |
@@ -38,7 +39,6 @@ _generated: 2026-11-01T21:44:07Z · 130 entities · 1 violations · 0 unverifiab
 | GameBot (smc-autosort) | r-d | ★★ | — | Vision-loop patterns feed OllamaVisionFeedback + Patch Bay AI review. | ok |
 | ClimateOcean Tracker | r-d | ★★ | — | Consolidation candidate — ocean domain folds into weather-radar hub. | ok |
 | codesurfer_mobile (Flutter) | archived | ★ | — | none | ok |
-| CodeSurfer MobileIDE | internal-alpha | ★★ | — | Deploy to staff devices for internal testing; validate USB OTG workflow on re... | FAIL (1) |
 | Terrain Scout | pipeline | ★★ | — | Likely superseded by osint-global-os — confirm and archive. | ok |
 | OSINT dashboards | r-d | ★ | — | Fold into workstation OSINT lane or consolidated monitor. | ok |
 | SecureStream | r-d | ★★ | — | Adjudicate: pipeline product or homelab tooling. | ok |
@@ -50,6 +50,7 @@ _generated: 2026-11-01T21:44:07Z · 130 entities · 1 violations · 0 unverifiab
 | TheBox / ClarityBox | r-d | ★★ | — | Dedupe three sibling trees; adjudicate vs ShowControl matrix overlap. | ok |
 | Lighting Control Suite | r-d | ★★ | — | Evaluate as show-control lighting lane vs standalone utility. | ok |
 | EasyConvert | r-d | ★★ | — | Near-product: accessibility niche; decide ship vs fold into AI lane learnings. | ok |
+| CodeSurfer MobileIDE | r-d | ★★ | — | APK installs but crashes — wireless ADB/logcat diagnosis pending (open issue ... | ok |
 | skywatch | r-d | ★ | — | none | ok |
 | scam-radar | r-d | ★ | — | none | ok |
 | osint-dashboard | r-d | ★ | — | none | ok |
@@ -134,14 +135,14 @@ _generated: 2026-11-01T21:44:07Z · 130 entities · 1 violations · 0 unverifiab
 | windsurf-project-2 (E:) | archived | ★ | — | none | ok |
 | Assorted spikes | archived | ★ | — | Adjudicate leftovers — worldview, mct, pcview, FileConverter, MyVTOL, SphereV... | ok |
 | AudioVisualizer (E:) | archived | ★ | — | none | ok |
-| windsurf-project | archived | ★ | — | none | ok |
-| windsurf-project-2 | archived | ★ | — | none | ok |
-| windsurf-project-3 | archived | ★ | — | none | ok |
-| windsurf-project-4 | archived | ★ | — | none | ok |
-| windsurf-project-5 | archived | ★ | — | none | ok |
-| windsurf-project-6 | archived | ★ | — | none | ok |
-| windsurf-project-7 | archived | ★ | — | none | ok |
-| windsurf-project-8 | archived | ★ | — | none | ok |
+| windsurf-project | archived | ★ | — | none | unverifiable |
+| windsurf-project-2 | archived | ★ | — | none | unverifiable |
+| windsurf-project-3 | archived | ★ | — | none | unverifiable |
+| windsurf-project-4 | archived | ★ | — | none | unverifiable |
+| windsurf-project-5 | archived | ★ | — | none | unverifiable |
+| windsurf-project-6 | archived | ★ | — | none | unverifiable |
+| windsurf-project-7 | archived | ★ | — | none | unverifiable |
+| windsurf-project-8 | archived | ★ | — | none | unverifiable |
 | art-app | archived | ★ | — | none | ok |
 | garden-companion | archived | ★ | — | none | ok |
 | hydro-tycoon | archived | ★ | — | none | ok |
@@ -175,6 +176,14 @@ _generated: 2026-11-01T21:44:07Z · 130 entities · 1 violations · 0 unverifiab
 
 ## FINDINGS
 
+- **UNVERIFIABLE** `windsurf-project` [local-path-exists]: local_path not found: C:\Users\htsou\CascadeProjects\windsurf-project
+- **UNVERIFIABLE** `windsurf-project-2` [local-path-exists]: local_path not found: C:\Users\htsou\CascadeProjects\windsurf-project-2
+- **UNVERIFIABLE** `windsurf-project-3` [local-path-exists]: local_path not found: C:\Users\htsou\CascadeProjects\windsurf-project-3
+- **UNVERIFIABLE** `windsurf-project-4` [local-path-exists]: local_path not found: C:\Users\htsou\CascadeProjects\windsurf-project-4
+- **UNVERIFIABLE** `windsurf-project-5` [local-path-exists]: local_path not found: C:\Users\htsou\CascadeProjects\windsurf-project-5
+- **UNVERIFIABLE** `windsurf-project-6` [local-path-exists]: local_path not found: C:\Users\htsou\CascadeProjects\windsurf-project-6
+- **UNVERIFIABLE** `windsurf-project-7` [local-path-exists]: local_path not found: C:\Users\htsou\CascadeProjects\windsurf-project-7
+- **UNVERIFIABLE** `windsurf-project-8` [local-path-exists]: local_path not found: C:\Users\htsou\CascadeProjects\windsurf-project-8
 - **NOTE** `ai-portal` [local-path-exists]: working tree dirty (4 change(s))
 - **NOTE** `iamtheone` [local-path-exists]: working tree dirty (2 change(s))
 - **NOTE** `homelab-stack` [local-path-exists]: working tree dirty (24 change(s))
@@ -183,7 +192,6 @@ _generated: 2026-11-01T21:44:07Z · 130 entities · 1 violations · 0 unverifiab
 - **NOTE** `hl-vr-launcher-mk2` [local-path-exists]: working tree dirty (10 change(s))
 - **NOTE** `hl-dx11` [local-path-exists]: working tree dirty (135 change(s))
 - **NOTE** `hl-diy` [local-path-exists]: working tree dirty (44 change(s))
-- **FAIL** `codesurfer-mobileide` [enum-valid]: 'state'='internal-alpha' not in enum
 - **NOTE** `codesurfer-mobileide` [local-path-exists]: working tree dirty (42 change(s))
 - **NOTE** `codesurfer-mobile` [local-path-exists]: working tree dirty (230 change(s))
 - **NOTE** `weather-radar` [local-path-exists]: working tree dirty (3 change(s))
@@ -194,6 +202,8 @@ _generated: 2026-11-01T21:44:07Z · 130 entities · 1 violations · 0 unverifiab
 - **NOTE** `hyperforge` [local-path-exists]: working tree dirty (7 change(s))
 - **NOTE** `sentinal-sound` [local-path-exists]: working tree dirty (2 change(s))
 - **NOTE** `sentinal-hall` [local-path-exists]: working tree dirty (4 change(s))
+- **UNVERIFIABLE** `semi-to-stage` [local-path-exists]: local_path not found: C:UsershtsouCascadeProjectssemi-to-stage
+- **UNVERIFIABLE** `semi-to-stage` [release-tag-exists]: public repo unreachable: https://github.com/harrythebear18-lab/Semi-Stage-OP.git
 
 ## LEDGER (latest)
 
