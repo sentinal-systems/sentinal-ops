@@ -434,7 +434,7 @@
   "state": "pipeline",
   "maturity": 2,
   "summary": "Live-production super-tool — one .show.json dataset drives inventory, truck pack (stacking+LIFO), venue power (multi-feed+assignment), mm-true stage plot (2D/2.5D/3D+WebXR), ISO 9613-1 acoustic coverage, crew+run-of-show. PCO-fusion pattern for festivals/tours/corporate.",
-  "local_path": "C:\Users\htsou\CascadeProjects\semi-to-stage",
+  "local_path": "C:\\Users\\htsou\\CascadeProjects\\semi-to-stage",
   "repos": {
    "dev": "Semi-Stage",
    "public": "Semi-Stage-OP",
