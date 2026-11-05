@@ -1,13 +1,13 @@
 # SENTINAL SYSTEMS UK — Ops Dashboard
 
-_generated: 2026-11-05T15:52:57Z · 132 entities · 0 violations · 10 unverifiable_
+_generated: 2026-11-05T16:53:31Z · 132 entities · 0 violations · 0 unverifiable_
 
 ## PRODUCT
 
 | Entity | State | Maturity | Ver | Next gate | Doctrine |
 |---|---|---|---|---|---|
-| Semi to Stage | pipeline | ★★ | 0.1.0 | deploy out/renderer static on Debian 12 VPS (Hall pattern) | unverifiable |
 | RTX Audio Visualizer | released | ★★★ | 1.1.0 | Flagship adjudication (modes 72-79 + OK batch); generative showcase pass; hea... | ok |
+| Semi to Stage | released | ★★ | 0.2.0 | verify live at domain + iterate v0.3 | ok |
 | OSINT Sentinal Workstation | product | ★★★ | — | Keep canonical contract healthy; port budget/residency lessons back from prod... | ok |
 | NameGuard | product | ★★★ | — | Record shipped version + release evidence (tag/asset) so the release claim is... | ok |
 | Sentinal Systems website | product | ★★★ | — | Record deploy target (VPS path/service) as evidence; note auto-propagation co... | ok |
@@ -135,14 +135,14 @@ _generated: 2026-11-05T15:52:57Z · 132 entities · 0 violations · 10 unverifia
 | windsurf-project-2 (E:) | archived | ★ | — | none | ok |
 | Assorted spikes | archived | ★ | — | Adjudicate leftovers — worldview, mct, pcview, FileConverter, MyVTOL, SphereV... | ok |
 | AudioVisualizer (E:) | archived | ★ | — | none | ok |
-| windsurf-project | archived | ★ | — | none | unverifiable |
-| windsurf-project-2 | archived | ★ | — | none | unverifiable |
-| windsurf-project-3 | archived | ★ | — | none | unverifiable |
-| windsurf-project-4 | archived | ★ | — | none | unverifiable |
-| windsurf-project-5 | archived | ★ | — | none | unverifiable |
-| windsurf-project-6 | archived | ★ | — | none | unverifiable |
-| windsurf-project-7 | archived | ★ | — | none | unverifiable |
-| windsurf-project-8 | archived | ★ | — | none | unverifiable |
+| windsurf-project | archived | ★ | — | none | ok |
+| windsurf-project-2 | archived | ★ | — | none | ok |
+| windsurf-project-3 | archived | ★ | — | none | ok |
+| windsurf-project-4 | archived | ★ | — | none | ok |
+| windsurf-project-5 | archived | ★ | — | none | ok |
+| windsurf-project-6 | archived | ★ | — | none | ok |
+| windsurf-project-7 | archived | ★ | — | none | ok |
+| windsurf-project-8 | archived | ★ | — | none | ok |
 | art-app | archived | ★ | — | none | ok |
 | garden-companion | archived | ★ | — | none | ok |
 | hydro-tycoon | archived | ★ | — | none | ok |
@@ -176,14 +176,6 @@ _generated: 2026-11-05T15:52:57Z · 132 entities · 0 violations · 10 unverifia
 
 ## FINDINGS
 
-- **UNVERIFIABLE** `windsurf-project` [local-path-exists]: local_path not found: C:\Users\htsou\CascadeProjects\windsurf-project
-- **UNVERIFIABLE** `windsurf-project-2` [local-path-exists]: local_path not found: C:\Users\htsou\CascadeProjects\windsurf-project-2
-- **UNVERIFIABLE** `windsurf-project-3` [local-path-exists]: local_path not found: C:\Users\htsou\CascadeProjects\windsurf-project-3
-- **UNVERIFIABLE** `windsurf-project-4` [local-path-exists]: local_path not found: C:\Users\htsou\CascadeProjects\windsurf-project-4
-- **UNVERIFIABLE** `windsurf-project-5` [local-path-exists]: local_path not found: C:\Users\htsou\CascadeProjects\windsurf-project-5
-- **UNVERIFIABLE** `windsurf-project-6` [local-path-exists]: local_path not found: C:\Users\htsou\CascadeProjects\windsurf-project-6
-- **UNVERIFIABLE** `windsurf-project-7` [local-path-exists]: local_path not found: C:\Users\htsou\CascadeProjects\windsurf-project-7
-- **UNVERIFIABLE** `windsurf-project-8` [local-path-exists]: local_path not found: C:\Users\htsou\CascadeProjects\windsurf-project-8
 - **NOTE** `ai-portal` [local-path-exists]: working tree dirty (4 change(s))
 - **NOTE** `iamtheone` [local-path-exists]: working tree dirty (2 change(s))
 - **NOTE** `homelab-stack` [local-path-exists]: working tree dirty (24 change(s))
@@ -202,8 +194,7 @@ _generated: 2026-11-05T15:52:57Z · 132 entities · 0 violations · 10 unverifia
 - **NOTE** `hyperforge` [local-path-exists]: working tree dirty (7 change(s))
 - **NOTE** `sentinal-sound` [local-path-exists]: working tree dirty (2 change(s))
 - **NOTE** `sentinal-hall` [local-path-exists]: working tree dirty (4 change(s))
-- **UNVERIFIABLE** `semi-to-stage` [local-path-exists]: local_path not found: C:UsershtsouCascadeProjectssemi-to-stage
-- **UNVERIFIABLE** `semi-to-stage` [release-tag-exists]: public repo unreachable: https://github.com/harrythebear18-lab/Semi-Stage-OP.git
+- **NOTE** `semi-to-stage` [local-path-exists]: working tree dirty (1 change(s))
 
 ## LEDGER (latest)
 

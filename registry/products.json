@@ -431,13 +431,13 @@
   "name": "Semi to Stage",
   "lane": "product",
   "cluster": "show-control",
-  "state": "pipeline",
+  "state": "released",
   "maturity": 2,
   "summary": "Live-production super-tool — one .show.json dataset drives inventory, truck pack (stacking+LIFO), venue power (multi-feed+assignment), mm-true stage plot (2D/2.5D/3D+WebXR), ISO 9613-1 acoustic coverage, crew+run-of-show. PCO-fusion pattern for festivals/tours/corporate.",
   "local_path": "C:\\Users\\htsou\\CascadeProjects\\semi-to-stage",
   "repos": {
    "dev": "Semi-Stage",
-   "public": "Semi-Stage-OP",
+   "public": "sentinal-systems/Semi-Stage-OP",
    "sdk": "Semi-Stage-SDK"
   },
   "contracts_out": [
@@ -460,7 +460,8 @@
    "xr": "three.js scene + WebXR button",
    "underlay": true,
    "autobackup": "localStorage autosave + .show.json save/load",
-   "release": "v0.2.0 on Semi-Stage-OP — NSIS installer + portable + obfuscated web bundle, sha256-verified"
+   "release": "v0.2.0 on Semi-Stage-OP — NSIS installer + portable + obfuscated web bundle, sha256-verified",
+   "deploy": "out/renderer static on Debian 12 VPS (deployed 2026-11-05)"
   },
   "version": "0.2.0",
   "releases": [
@@ -473,6 +474,6 @@
   ],
   "priority": 0,
   "public": true,
-  "next_gate": "deploy out/renderer static on Debian 12 VPS (Hall pattern)"
+  "next_gate": "verify live at domain + iterate v0.3"
  }
 ]

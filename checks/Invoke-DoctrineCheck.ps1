@@ -99,7 +99,9 @@ foreach ($e in $entities) {
   }
   # public repo reachability + release tag (best-effort; offline = unverifiable)
   if ($e.repos.public -and $e.releases -and $e.releases[-1].tag) {
-    $url = "https://github.com/harrythebear18-lab/$($e.repos.public).git"
+    # owner-qualified names (org/repo) resolve verbatim; bare names default to the personal account
+    $repoPath = if ($e.repos.public -match '/') { $e.repos.public } else { "harrythebear18-lab/$($e.repos.public)" }
+    $url = "https://github.com/$repoPath.git"
     $refs = git ls-remote --tags $url $e.releases[-1].tag 2>$null
     if ($LASTEXITCODE -ne 0) {
       Add-Finding $e.id 'release-tag-exists' 'unverifiable' "public repo unreachable: $url"
@@ -192,3 +194,6 @@ $sb.ToString() | Set-Content (Join-Path $RepoRoot 'DASHBOARD.md') -Encoding UTF8
 Write-Host "doctrine-check: $($entities.Count) entities | $($fails.Count) FAIL | $($unver.Count) unverifiable | $($notes.Count) notes"
 Write-Host "  -> status\status.json + DASHBOARD.md"
 if ($fails.Count -gt 0) { exit 1 }
+# explicit clean exit — a stray $LASTEXITCODE from git/network calls
+# must not leak out as a false failure to cron/monitor processes
+exit 0
