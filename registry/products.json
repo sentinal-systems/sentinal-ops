@@ -436,7 +436,7 @@
   "summary": "Live-production super-tool — one .show.json dataset drives inventory, truck pack (stacking+LIFO), venue power (multi-feed+assignment), mm-true stage plot (2D/2.5D/3D+WebXR), ISO 9613-1 acoustic coverage, crew+run-of-show. PCO-fusion pattern for festivals/tours/corporate.",
   "local_path": "C:\\Users\\htsou\\CascadeProjects\\semi-to-stage",
   "repos": {
-   "dev": "Semi-Stage",
+   "dev": "sentinal-systems/Semi-Stage-DEV",
    "public": "sentinal-systems/Semi-Stage-OP",
    "sdk": "Semi-Stage-SDK"
   },
@@ -461,7 +461,7 @@
    "underlay": true,
    "autobackup": "localStorage autosave + .show.json save/load",
    "release": "v0.2.0 on Semi-Stage-OP — NSIS installer + portable + obfuscated web bundle, sha256-verified",
-   "deploy": "out/renderer static on Debian 12 VPS (deployed 2026-11-05)"
+   "deploy": "out/renderer static on Debian 12 VPS — live + visually confirmed 2026-11-05"
   },
   "version": "0.2.0",
   "releases": [
@@ -474,6 +474,9 @@
   ],
   "priority": 0,
   "public": true,
-  "next_gate": "verify live at domain + iterate v0.3"
+  "next_gate": "v0.3 iteration — XR horizon, live telemetry, venue-spec ingestion lanes",
+  "doctrine_notes": [
+   "3-tier corrected to REPO-MODEL 2026-11-05: dev renamed Semi-Stage-DEV, SDK reduced to contract surface"
+  ]
  }
 ]
