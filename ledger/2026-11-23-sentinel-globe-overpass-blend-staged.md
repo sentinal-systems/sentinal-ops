@@ -1,0 +1,41 @@
+# 2026-11-23 — Sentinel globe update staged locally (Overpass rework + blend overlay)
+
+## Decision
+Batch of workstation changes held uncommitted in the DEV working tree
+(`E:\osint-sentinel-workstation`) pending the owner's VPS deploy window.
+Nothing committed/tagged/deployed yet — deploy contract (committed bundle
+→ VPS pull → serve) means this cannot ship until committed.
+
+## What staged
+- Shared Overpass transport (`src/main/services/overpass.ts`): concurrent
+  mirror fan-out, single hard deadline, `SENTINEL_OVERPASS_URLS` /
+  `SENTINEL_OVERPASS_TIMEOUT_MS` env overrides; rejects HTML/non-JSON/
+  error-JSON bodies. Migrated water, roads, infrastructure, history,
+  rail, subsurface services.
+- Plugin-visible errors: water/roads set `status:'error'` + `lastError`
+  instead of silent/HTML failures — fixes the hosted OSM overlay HTML
+  error the owner reported.
+- Blend imagery slot: second layer above base, provider picker
+  (Esri/GIBS/Wayback) + independent opacity (`LayerPanel.tsx`).
+- Stable imagery ownership: Globe-owned layers tracked by ref; plugin
+  imagery no longer reordered/destroyed on base swaps.
+- BBox selection outline-only (polyline, no fill — fill was polluting
+  hillshade).
+- GIBS catalog: dead `sentinel-2-mosaic` → `landsat-weld-bands-157`;
+  added snow/SST/chlorophyll/OPERA surface-water layers.
+- Web shim: auth banner deferred to DOMContentLoaded.
+
+## Verified (2026-11-23, dev machine)
+`tsc --noEmit` clean; `npm run build` + `build:server` pass; headless
+server on :9777 serves `/globe/` + `/web-api.js`; water fetch returned
+134 real features via `/rpc`; roads fetch fails closed in ~15s with
+per-endpoint causes.
+
+## Caveats carried forward
+- Public Overpass mirrors intermittently unhealthy from dev network
+  (502/504/timeouts; private.coffee intermittent). Hosted fix = pin a
+  VPS-reachable mirror via `SENTINEL_OVERPASS_URLS`, not code.
+- TomTom traffic intentionally OFF on hosted site — `TOMTOM_API_KEY`
+  stays out of `sentinel.env`; plugin reports missing-key by design.
+- VPS changeover doc written: `Sentinal Systems - Server Docs/CHANGEOVER.md`
+  (OPS-STATUS.md + WHATS-DONE.md pending sections updated to match).

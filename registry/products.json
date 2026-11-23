@@ -130,7 +130,8 @@
   ],
   "next_gate": "Keep canonical contract healthy; port budget/residency lessons back from products.",
   "doctrine_notes": [
-   "stale clone at E:\\osint-worksation (typo dir, Sep 6) — cleanup candidate; build outputs live in E:\\osint-builds"
+   "stale clone at E:\\osint-worksation (typo dir, Sep 6) — cleanup candidate; build outputs live in E:\\osint-builds",
+   "2026-11-23: uncommitted globe batch staged in working tree (Overpass transport rework, blend overlay, outline-only bbox, GIBS fixes) — VPS changeover pending, see Server Docs CHANGEOVER.md"
   ],
   "parent": null
  },
