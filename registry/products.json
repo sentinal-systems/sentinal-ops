@@ -131,7 +131,7 @@
   "next_gate": "Keep canonical contract healthy; port budget/residency lessons back from products.",
   "doctrine_notes": [
    "stale clone at E:\\osint-worksation (typo dir, Sep 6) — cleanup candidate; build outputs live in E:\\osint-builds",
-   "2026-11-23: globe batch committed+pushed to DEV as 0344d86 (Overpass transport rework, blend overlay, outline-only bbox, GIBS fixes) — awaiting prod build + VPS deploy, see Server Docs CHANGEOVER.md"
+   "2026-11-23: globe batch deployed to hosted site as DEV 0344d86 (Overpass transport rework, blend overlay, outline-only bbox, GIBS fixes) — verified live; watch Overpass mirror health, see Server Docs CHANGEOVER.md"
   ],
   "parent": null
  },
