@@ -1,10 +1,15 @@
-# 2026-11-23 — Sentinel globe update staged locally (Overpass rework + blend overlay)
+# 2026-11-23 — Sentinel globe update committed to DEV (Overpass rework + blend overlay)
 
 ## Decision
-Batch of workstation changes held uncommitted in the DEV working tree
-(`E:\osint-sentinel-workstation`) pending the owner's VPS deploy window.
-Nothing committed/tagged/deployed yet — deploy contract (committed bundle
-→ VPS pull → serve) means this cannot ship until committed.
+Batch of workstation changes committed and pushed to DEV `main` as
+`0344d86` later the same day. Nothing built for prod or deployed yet —
+deploy contract (committed bundle → VPS pull → serve) means the VPS
+still runs the previous build until the hosted-globe lane runs.
+
+## Process note
+First ops-sync ran while the batch was still uncommitted; registry,
+ledger, and atlas snapshot were updated afterward to reflect the
+commit. Correct order for future batches: commit → ops-sync → deploy.
 
 ## What staged
 - Shared Overpass transport (`src/main/services/overpass.ts`): concurrent
