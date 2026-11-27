@@ -3,18 +3,23 @@
 // webhook when something changed since the last post. Runs hourly on
 // the VPS via sentinal-discord-digest.timer.
 // Requires DISCORD_ADMIN_WEBHOOK in the environment (env file only —
-// never committed). Output content is sanitized: no server paths,
-// no IPs, no secrets.
+// never committed). Optional DISCORD_MENTION_IDS = comma-separated
+// user IDs to ping on change/alert posts. Output content is
+// sanitized: no server paths, no IPs, no secrets.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { createHash } from 'node:crypto';
+import { execSync } from 'node:child_process';
 
 const OPS_DIR = process.env.OPS_DATA_DIR || '/opt/sentinal-ops/web/dist-ops-web/data';
 const API_DATA = process.env.API_DATA_JSON || '/var/lib/sentinal-systems-api/data.json';
 const ACCESS_LOG = process.env.NGINX_ACCESS_LOG || '/var/log/nginx/access.log';
 const STATE_FILE = process.env.DIGEST_STATE_FILE || '/var/lib/sentinal-ops/discord-digest-state.json';
 const HEARTBEAT_HOURS = +(process.env.DIGEST_HEARTBEAT_HOURS || 24);
+const STALE_PUBLISH_HOURS = +(process.env.DIGEST_STALE_PUBLISH_HOURS || 48);
 const WEBHOOK = process.env.DISCORD_ADMIN_WEBHOOK;
+const MENTIONS = (process.env.DISCORD_MENTION_IDS || '')
+  .split(',').map((s) => s.trim()).filter(Boolean).map((id) => `<@${id}>`).join(' ');
 
 if (!WEBHOOK) {
   console.log('DISCORD_ADMIN_WEBHOOK not set — skipping digest');
@@ -58,54 +63,92 @@ const state = read(`${OPS_DIR}/state.json`) || { entities: [] };
 const byState = {};
 for (const e of state.entities) byState[e.state || '?'] = (byState[e.state || '?'] || 0) + 1;
 const stateLine = Object.entries(byState).map(([s, n]) => `${s} ${n}`).join(' · ');
-let published = 'unknown';
-try { published = readFileSync(`${OPS_DIR}/../published_utc.txt`, 'utf8').trim(); } catch {}
+let published = 'unknown', publishAgeH = null;
+try {
+  published = readFileSync(`${OPS_DIR}/../published_utc.txt`, 'utf8').trim();
+  publishAgeH = (Date.now() - Date.parse(published)) / 3600000;
+} catch {}
 
-// ── change detection: hash the parts that matter ──
-const signature = createHash('sha256').update(JSON.stringify({
+// ── service health ──
+const svcStatus = (name) => {
+  try { return execSync(`systemctl is-active ${name} 2>/dev/null`).toString().trim(); }
+  catch { return 'unknown'; }
+};
+const services = ['sentinal-globe', 'sentinal-ops', 'sentinal-systems-api', 'nginx'];
+const svcLine = services.map((s) => {
+  const st = svcStatus(s);
+  return `${st === 'active' ? '🟢' : '🔴'} ${s.replace('sentinal-', '')}`;
+}).join('  ');
+const unhealthy = services.some((s) => svcStatus(s) !== 'active');
+const publishStale = publishAgeH !== null && publishAgeH > STALE_PUBLISH_HOURS;
+
+// ── change detection + delta text ──
+const snap = {
   published,
   entities: state.entities.length,
   byState,
   downloadsTotal: downloads.length,
   lastDownload: downloads[downloads.length - 1]?.timestamp || null,
-})).digest('hex').slice(0, 16);
+};
+const signature = createHash('sha256').update(JSON.stringify(snap)).digest('hex').slice(0, 16);
 
 const prev = read(STATE_FILE) || {};
+const diffs = [];
+if (prev.snapshot) {
+  if (prev.snapshot.published !== snap.published) diffs.push('ops republished');
+  if (snap.downloadsTotal > prev.snapshot.downloadsTotal)
+    diffs.push(`+${snap.downloadsTotal - prev.snapshot.downloadsTotal} download(s)`);
+  if (snap.entities !== prev.snapshot.entities)
+    diffs.push(`entities ${prev.snapshot.entities} → ${snap.entities}`);
+  if (JSON.stringify(prev.snapshot.byState) !== JSON.stringify(snap.byState)
+      && snap.entities === prev.snapshot.entities) diffs.push('entity states shifted');
+}
 const stale = !prev.postedAt || (Date.now() - Date.parse(prev.postedAt)) > HEARTBEAT_HOURS * 3600000;
-const reason = prev.signature !== signature ? 'changes detected' : stale ? 'scheduled heartbeat' : null;
+const changed = prev.signature !== signature;
+const isHeartbeat = !changed && stale;
+const reason = changed ? (diffs.join(' · ') || 'changes detected') : isHeartbeat ? 'scheduled heartbeat' : null;
 
-if (!reason) {
+if (!reason && !unhealthy && !publishStale) {
   console.log('no changes — staying quiet');
   process.exit(0);
 }
 
+const warnings = [];
+if (unhealthy) warnings.push('service down');
+if (publishStale) warnings.push(`ops data ${publishAgeH.toFixed(0)}h old`);
+
 const embed = {
-  title: `Sentinal Systems — ops digest (${reason})`,
-  color: 0x4f8cff,
+  title: `Sentinal Systems — ${warnings.length ? '⚠ ' : ''}ops digest`,
+  description: [reason || 'health alert', warnings.length ? `**Warnings:** ${warnings.join(' · ')}` : null]
+    .filter(Boolean).join('\n'),
+  color: warnings.length ? 0xe74c3c : 0x4f8cff,
   timestamp: new Date().toISOString(),
   fields: [
-    { name: 'Downloads (24h)', value: `${recent.length}`, inline: true },
-    { name: 'Requests (24h)', value: `${reqs}`, inline: true },
-    { name: 'Unique visitors', value: `${uniq.size}`, inline: true },
-    { name: 'Data served', value: `${(bytes / 1048576).toFixed(0)} MB`, inline: true },
-    { name: 'Ops entities', value: `${state.entities.length}\n${stateLine}`, inline: true },
-    { name: 'Ops published', value: published, inline: true },
+    { name: 'Services', value: svcLine },
+    { name: 'Site (24h)', value: `${reqs} requests · ${uniq.size} visitors · ${(bytes / 1048576).toFixed(0)} MB`, inline: true },
+    { name: 'Downloads (24h)', value: `${recent.length} new · ${downloads.length} total`, inline: true },
+    { name: 'Ops registry', value: `${state.entities.length} entities\n${stateLine}\npublished ${publishAgeH !== null ? publishAgeH.toFixed(0) + 'h ago' : 'unknown'}`, inline: true },
     { name: 'Top pages', value: topPaths.slice(0, 1024) },
     { name: 'Downloads by product (all time)', value: topProducts.slice(0, 1024) },
   ],
 };
 
+// ping on changes + alerts; heartbeats stay silent
+const content = (!isHeartbeat || warnings.length) && MENTIONS ? MENTIONS : undefined;
+
 const res = await fetch(WEBHOOK, {
   method: 'POST',
   headers: { 'content-type': 'application/json' },
-  body: JSON.stringify({ embeds: [embed] }),
+  body: JSON.stringify({ content, embeds: [embed] }),
 });
-console.log(`digest ${res.ok ? 'posted' : 'failed'} (${res.status}) — ${reason}`);
+console.log(`digest ${res.ok ? 'posted' : 'failed'} (${res.status}) — ${reason || 'health alert'}`);
 
 if (res.ok) {
   try {
     mkdirSync(dirname(STATE_FILE), { recursive: true });
-    writeFileSync(STATE_FILE, JSON.stringify({ signature, postedAt: new Date().toISOString() }));
+    writeFileSync(STATE_FILE, JSON.stringify({
+      signature, snapshot: snap, postedAt: new Date().toISOString(),
+    }));
   } catch (e) { console.log(`state write failed: ${e.message}`); }
 }
 process.exit(res.ok ? 0 : 1);
