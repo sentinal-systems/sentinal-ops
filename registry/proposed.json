@@ -61,7 +61,7 @@
   "state": "spike",
   "maturity": 1,
   "summary": "Proprietary in-house Electron equivalent — estate-wide app runtime: per-OS thin hosts (WebView2/WKWebView/WebKitGTK) + shared window.* bridge contract + shared-memory lane for high-rate data (ResonateX lineage). Shell swappable by design — renderer stays a clean browser bundle.",
-  "local_path": "C:UsershtsouCascadeProjectssentinal-shell",
+  "local_path": "C:\\Users\\htsou\\CascadeProjects\\sentinal-shell",
   "repos": {
    "dev": null,
    "public": null,
@@ -96,7 +96,7 @@
   "state": "spike",
   "maturity": 1,
   "summary": "In-house Stormworks Build & Rescue companion — Electron-wrapped local tool: Ollama Lua forge (microcontroller + addon codegen with validation gate), localhost HTTP bridge to an in-game companion addon (server.httpGet), mission/state dataset. Pattern: semi-to-stage shape.",
-  "local_path": "C:UsershtsouCascadeProjectsstormlink",
+  "local_path": "C:\\Users\\htsou\\CascadeProjects\\stormlink",
   "repos": {
    "dev": null,
    "public": null,
@@ -183,7 +183,7 @@
   "state": "spike",
   "maturity": 1,
   "summary": "Educational sim around Fred Dibnah — true-3D: climbable chimney meshes, masonry materials, steam traction-engine mechanics. Learn engineering by doing what Fred did. Mesh-first (heritage scans / parametric models); declared simplified physics.",
-  "local_path": "C:UsershtsouCascadeProjectssteeplejack",
+  "local_path": "C:\\Users\\htsou\\CascadeProjects\\steeplejack",
   "repos": {
    "dev": null,
    "public": null,
