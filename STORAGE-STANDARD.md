@@ -97,6 +97,9 @@ version — the checker can see drift.
    is regenerated; the registry notes it exists, doesn't track it.
 5. **New kind of thing → new row in §1/§2 first.** The convention grows
    by amendment (ledger entry + doc edit), not by someone making a dir.
+   **Live changes get a same-day ledger entry.** New services, timers,
+   nginx blocks, deploys, security config — anything that alters live
+   VPS/site state is recorded the day it ships, not reconstructed later.
 6. **Site-linked files live inside the deploy artifact.** A binary the
    site links to must exist in `public\downloads\` so every deploy
    re-ships it. Files scp'd to the VPS outside the bundle get wiped by
