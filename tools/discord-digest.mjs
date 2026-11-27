@@ -17,6 +17,7 @@ const ACCESS_LOG = process.env.NGINX_ACCESS_LOG || '/var/log/nginx/access.log';
 const STATE_FILE = process.env.DIGEST_STATE_FILE || '/var/lib/sentinal-ops/discord-digest-state.json';
 const HEARTBEAT_HOURS = +(process.env.DIGEST_HEARTBEAT_HOURS || 24);
 const STALE_PUBLISH_HOURS = +(process.env.DIGEST_STALE_PUBLISH_HOURS || 48);
+const DIRTY_WARN_REPOS = +(process.env.DIGEST_DIRTY_WARN_REPOS || 10);
 const WEBHOOK = process.env.DISCORD_ADMIN_WEBHOOK;
 const MENTIONS = (process.env.DISCORD_MENTION_IDS || '')
   .split(',').map((s) => s.trim()).filter(Boolean).map((id) => `<@${id}>`).join(' ');
@@ -82,6 +83,19 @@ const svcLine = services.map((s) => {
 const unhealthy = services.some((s) => svcStatus(s) !== 'active');
 const publishStale = publishAgeH !== null && publishAgeH > STALE_PUBLISH_HOURS;
 
+// ── estate repo coverage (git drift metric) ──
+const atlas = read(`${OPS_DIR}/atlas.json`) || {};
+const rows = Array.isArray(atlas.atlas?.rows)
+  ? atlas.atlas.rows
+  : Object.values(atlas.atlas?.rows || {});
+const repos = rows.filter((r) => r.git && r.git.is_repo);
+const dirtyRepos = repos.filter((r) => r.git.dirty > 0);
+const dirtyFiles = dirtyRepos.reduce((s, r) => s + r.git.dirty, 0);
+const repoDrift = dirtyRepos.length > DIRTY_WARN_REPOS;
+const repoLine = repos.length
+  ? `${repos.length} tracked · ${dirtyRepos.length} dirty (${dirtyFiles} files)`
+  : 'no atlas data';
+
 // ── change detection + delta text ──
 const snap = {
   published,
@@ -89,6 +103,8 @@ const snap = {
   byState,
   downloadsTotal: downloads.length,
   lastDownload: downloads[downloads.length - 1]?.timestamp || null,
+  repoCount: repos.length,
+  dirtyRepoCount: dirtyRepos.length,
 };
 const signature = createHash('sha256').update(JSON.stringify(snap)).digest('hex').slice(0, 16);
 
@@ -102,13 +118,17 @@ if (prev.snapshot) {
     diffs.push(`entities ${prev.snapshot.entities} → ${snap.entities}`);
   if (JSON.stringify(prev.snapshot.byState) !== JSON.stringify(snap.byState)
       && snap.entities === prev.snapshot.entities) diffs.push('entity states shifted');
+  if (snap.dirtyRepoCount !== prev.snapshot.dirtyRepoCount)
+    diffs.push(`dirty repos ${prev.snapshot.dirtyRepoCount} → ${snap.dirtyRepoCount}`);
+  if (snap.repoCount !== prev.snapshot.repoCount)
+    diffs.push(`repos ${prev.snapshot.repoCount} → ${snap.repoCount}`);
 }
 const stale = !prev.postedAt || (Date.now() - Date.parse(prev.postedAt)) > HEARTBEAT_HOURS * 3600000;
 const changed = prev.signature !== signature;
 const isHeartbeat = !changed && stale;
 const reason = changed ? (diffs.join(' · ') || 'changes detected') : isHeartbeat ? 'scheduled heartbeat' : null;
 
-if (!reason && !unhealthy && !publishStale) {
+if (!reason && !unhealthy && !publishStale && !repoDrift) {
   console.log('no changes — staying quiet');
   process.exit(0);
 }
@@ -116,6 +136,7 @@ if (!reason && !unhealthy && !publishStale) {
 const warnings = [];
 if (unhealthy) warnings.push('service down');
 if (publishStale) warnings.push(`ops data ${publishAgeH.toFixed(0)}h old`);
+if (repoDrift) warnings.push(`${dirtyRepos.length} repos have uncommitted work`);
 
 const embed = {
   title: `Sentinal Systems — ${warnings.length ? '⚠ ' : ''}ops digest`,
@@ -128,6 +149,7 @@ const embed = {
     { name: 'Site (24h)', value: `${reqs} requests · ${uniq.size} visitors · ${(bytes / 1048576).toFixed(0)} MB`, inline: true },
     { name: 'Downloads (24h)', value: `${recent.length} new · ${downloads.length} total`, inline: true },
     { name: 'Ops registry', value: `${state.entities.length} entities\n${stateLine}\npublished ${publishAgeH !== null ? publishAgeH.toFixed(0) + 'h ago' : 'unknown'}`, inline: true },
+    { name: 'Estate repos', value: repoLine, inline: true },
     { name: 'Top pages', value: topPaths.slice(0, 1024) },
     { name: 'Downloads by product (all time)', value: topProducts.slice(0, 1024) },
   ],
