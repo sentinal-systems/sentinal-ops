@@ -1,14 +1,19 @@
 #!/usr/bin/env node
-// discord-digest — posts a sanitized daily ops summary to the admin Discord
-// webhook. Runs on the VPS via sentinal-discord-digest.timer.
+// discord-digest — posts a sanitized ops summary to the staff Discord
+// webhook when something changed since the last post. Runs hourly on
+// the VPS via sentinal-discord-digest.timer.
 // Requires DISCORD_ADMIN_WEBHOOK in the environment (env file only —
 // never committed). Output content is sanitized: no server paths,
 // no IPs, no secrets.
-import { readFileSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { dirname } from 'node:path';
+import { createHash } from 'node:crypto';
 
 const OPS_DIR = process.env.OPS_DATA_DIR || '/opt/sentinal-ops/web/dist-ops-web/data';
 const API_DATA = process.env.API_DATA_JSON || '/var/lib/sentinal-systems-api/data.json';
 const ACCESS_LOG = process.env.NGINX_ACCESS_LOG || '/var/log/nginx/access.log';
+const STATE_FILE = process.env.DIGEST_STATE_FILE || '/var/lib/sentinal-ops/discord-digest-state.json';
+const HEARTBEAT_HOURS = +(process.env.DIGEST_HEARTBEAT_HOURS || 24);
 const WEBHOOK = process.env.DISCORD_ADMIN_WEBHOOK;
 
 if (!WEBHOOK) {
@@ -33,7 +38,7 @@ const topProducts = Object.entries(byProduct)
   .map(([p, n]) => `${p}: ${n}`)
   .join('\n') || 'none yet';
 
-// ── traffic (today's access.log) ──
+// ── traffic (last 24h of access.log) ──
 let reqs = 0, uniq = new Set(), paths = {}, bytes = 0;
 try {
   for (const line of readFileSync(ACCESS_LOG, 'utf8').split('\n')) {
@@ -56,8 +61,26 @@ const stateLine = Object.entries(byState).map(([s, n]) => `${s} ${n}`).join(' ·
 let published = 'unknown';
 try { published = readFileSync(`${OPS_DIR}/../published_utc.txt`, 'utf8').trim(); } catch {}
 
+// ── change detection: hash the parts that matter ──
+const signature = createHash('sha256').update(JSON.stringify({
+  published,
+  entities: state.entities.length,
+  byState,
+  downloadsTotal: downloads.length,
+  lastDownload: downloads[downloads.length - 1]?.timestamp || null,
+})).digest('hex').slice(0, 16);
+
+const prev = read(STATE_FILE) || {};
+const stale = !prev.postedAt || (Date.now() - Date.parse(prev.postedAt)) > HEARTBEAT_HOURS * 3600000;
+const reason = prev.signature !== signature ? 'changes detected' : stale ? 'scheduled heartbeat' : null;
+
+if (!reason) {
+  console.log('no changes — staying quiet');
+  process.exit(0);
+}
+
 const embed = {
-  title: 'Sentinal Systems — daily ops digest',
+  title: `Sentinal Systems — ops digest (${reason})`,
   color: 0x4f8cff,
   timestamp: new Date().toISOString(),
   fields: [
@@ -77,5 +100,12 @@ const res = await fetch(WEBHOOK, {
   headers: { 'content-type': 'application/json' },
   body: JSON.stringify({ embeds: [embed] }),
 });
-console.log(`digest ${res.ok ? 'posted' : 'failed'} (${res.status})`);
+console.log(`digest ${res.ok ? 'posted' : 'failed'} (${res.status}) — ${reason}`);
+
+if (res.ok) {
+  try {
+    mkdirSync(dirname(STATE_FILE), { recursive: true });
+    writeFileSync(STATE_FILE, JSON.stringify({ signature, postedAt: new Date().toISOString() }));
+  } catch (e) { console.log(`state write failed: ${e.message}`); }
+}
 process.exit(res.ok ? 0 : 1);
