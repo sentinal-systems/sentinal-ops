@@ -1,0 +1,28 @@
+{
+  "proposer": "agent:devin",
+  "date": "2026-12-02",
+  "target": "archive-sentinel",
+  "rationale": "Queue entry for the newly registered archive-sentinel spike — scaffold + Time Machine Search slice 1.",
+  "actions": [
+    {
+      "type": "queue-reorder",
+      "queue": [
+        {"rank": 1, "entity": "sentinal-hall", "item": "Web audio-visualizer shipped: sentinal-systems.uk/hall live + verified across desktop/browser/mobile surfaces", "state": "done"},
+        {"rank": 2, "entity": "rtx-audio-visualizer", "item": "Flagship adjudication — modes 72-79 batch + 12 OK modes need eyes", "state": "open"},
+        {"rank": 3, "entity": "patch-bay", "item": "Headless entry — file inbox/CLI into ValidateDef→SaveDefFile→RegisterRuntimeMode", "state": "open"},
+        {"rank": 4, "entity": "showcontrol-engine", "item": "Write matrix/analyzer contract doc (the show-control SEAM)", "state": "open"},
+        {"rank": 5, "entity": "rtx-audio-visualizer", "item": "generative — DX12U work-graph showcase pass (deferred infra job)", "state": "open"},
+        {"rank": 6, "entity": "monitoring-siblings", "item": "Consolidation plan — fold dashboard swarm behind weather-radar hub", "state": "open"},
+        {"rank": 7, "entity": "resonatex", "item": "Grow feed to L3-L6; promote seam contract to v1.0 at next gate", "state": "open"},
+        {"rank": 8, "entity": "nameguard", "item": "Record shipped version + release evidence (tag/asset) — source home now declared at E:\\CascadeProjects\\NameGuard", "state": "open"},
+        {"rank": 9, "entity": "sentinal-atlas", "item": "Prototype ecosystem mapper — scan declared roots, snapshot footprints, treemap + contract-graph view, diff over time", "state": "open"},
+        {"rank": 10, "entity": "sentinal-doctrine", "item": "Reconcile RULES.json + registry against Desktop canon (DOCTRINE.md, PRODUCTS.md, BIBLE) — ops layer derives from canon", "state": "open"},
+        {"rank": 11, "entity": "windsurf-spikes", "item": "Adjudicate leftover dirs (worldview, mct, pcview, FileConverter, MyVTOL, SphereVegas, GMA) — keep vs archive", "state": "open"},
+        {"rank": 12, "entity": "sonos-bridge", "item": "POC: WASAPI loopback -> PCM HTTP stream -> AVTransport trigger to one Sonos zone (SCOPE.md written)", "state": "done"},
+        {"rank": 12, "entity": "sentinal-hall", "item": "POC: Electron + WebGPU spectrum rendered off /live.wav or ResonateX bridge feed — Deck mode first (SCOPE.md written) — SHIPPED: Deck+Hall+browser lane live (SCOPE.md verified)", "state": "done"},
+        {"rank": 13, "entity": "homelab-stack", "item": "Admission gate — supervised validation of network-mutating class, single working entry point (portal + rest_api fixes), untrack 8.1GB LFS junk, README reconcile; then adjudicate 14 member dirs vs canonical repo", "state": "open"},
+        {"rank": 14, "entity": "archive-sentinel", "item": "Scaffold on workstation skeleton + Time Machine Search slice 1: domain/URL → Wayback CDX timeline; then Availability + SPN probe (SCOPE.md written)", "state": "open"}
+      ]
+    }
+  ]
+}

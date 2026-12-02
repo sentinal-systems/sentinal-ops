@@ -1,0 +1,57 @@
+{
+  "proposer": "agent:devin",
+  "date": "2026-12-02",
+  "target": "archive-sentinel",
+  "rationale": "New OSINT estate member scoped by operator: historical web/media/evidence reconstruction — companion + search-enhancer over Archive.org/Wayback public APIs, Time Machine Search as the killer feature. Full spec kept as north star; MVP phased weekend-build.",
+  "actions": [
+    {
+      "type": "add-entity",
+      "entity": {
+        "id": "archive-sentinel",
+        "name": "Archive Sentinel",
+        "lane": "r-d",
+        "cluster": null,
+        "state": "spike",
+        "maturity": 1,
+        "summary": "Historical web/media/evidence reconstruction platform — unified layer over Wayback CDX, Archive.org, Common Crawl, media mirrors and search indexes producing snapshot timelines, missing-media recovery, entity correlation and evidence-labelled investigation timelines. Killer feature: Time Machine Search — one query → one reconstructed timeline. Companion-first build on the OSINT workstation skeleton; public APIs only.",
+        "local_path": "C:\\Users\\htsou\\CascadeProjects\\archive-sentinel",
+        "repos": { "dev": null, "public": null, "sdk": null },
+        "contracts_out": [],
+        "contracts_in": ["wayback-cdx-api", "archive-org-apis", "common-crawl-index-api"],
+        "claims": {},
+        "version": null,
+        "releases": [],
+        "priority": 2,
+        "artifacts": [],
+        "next_gate": "Scaffold repo on workstation skeleton + Time Machine Search slice 1: domain/URL → Wayback CDX timeline (snapshot count, first/last capture, per-capture status); then Availability + SavePageNow probe. SCOPE.md written.",
+        "doctrine_notes": [
+          "Full spec = north star; build order is companion-first (Phase 1: Wayback search, snapshot viewer, timeline, diff engine, evidence export).",
+          "Public archival APIs only — no auth scraping or ToS-grey endpoints.",
+          "Every finding evidence-labelled: recovered vs inferred + source count + confidence — suspicion not verdict (NameGuard/Veritas contract).",
+          "Simplified stack: OSINT workstation skeleton (Electron + Node services + renderer), not the spec's ASP.NET/Postgres/ElasticSearch — add infra only when scale demands."
+        ],
+        "parent": null
+      }
+    },
+    {
+      "type": "queue-reorder",
+      "queue": [
+        {"rank": 1, "entity": "sentinal-hall", "item": "Web audio-visualizer shipped: sentinal-systems.uk/hall live + verified across desktop/browser/mobile surfaces", "state": "done"},
+        {"rank": 2, "entity": "rtx-audio-visualizer", "item": "Flagship adjudication — modes 72-79 batch + 12 OK modes need eyes", "state": "open"},
+        {"rank": 3, "entity": "patch-bay", "item": "Headless entry — file inbox/CLI into ValidateDef→SaveDefFile→RegisterRuntimeMode", "state": "open"},
+        {"rank": 4, "entity": "showcontrol-engine", "item": "Write matrix/analyzer contract doc (the show-control SEAM)", "state": "open"},
+        {"rank": 5, "entity": "rtx-audio-visualizer", "item": "generative — DX12U work-graph showcase pass (deferred infra job)", "state": "open"},
+        {"rank": 6, "entity": "monitoring-siblings", "item": "Consolidation plan — fold dashboard swarm behind weather-radar hub", "state": "open"},
+        {"rank": 7, "entity": "resonatex", "item": "Grow feed to L3-L6; promote seam contract to v1.0 at next gate", "state": "open"},
+        {"rank": 8, "entity": "nameguard", "item": "Record shipped version + release evidence (tag/asset) — source home now declared at E:\\CascadeProjects\\NameGuard", "state": "open"},
+        {"rank": 9, "entity": "sentinal-atlas", "item": "Prototype ecosystem mapper — scan declared roots, snapshot footprints, treemap + contract-graph view, diff over time", "state": "open"},
+        {"rank": 10, "entity": "sentinal-doctrine", "item": "Reconcile RULES.json + registry against Desktop canon (DOCTRINE.md, PRODUCTS.md, BIBLE) — ops layer derives from canon", "state": "open"},
+        {"rank": 11, "entity": "windsurf-spikes", "item": "Adjudicate leftover dirs (worldview, mct, pcview, FileConverter, MyVTOL, SphereVegas, GMA) — keep vs archive", "state": "open"},
+        {"rank": 12, "entity": "sonos-bridge", "item": "POC: WASAPI loopback -> PCM HTTP stream -> AVTransport trigger to one Sonos zone (SCOPE.md written)", "state": "done"},
+        {"rank": 12, "entity": "sentinal-hall", "item": "POC: Electron + WebGPU spectrum rendered off /live.wav or ResonateX bridge feed — Deck mode first (SCOPE.md written) — SHIPPED: Deck+Hall+browser lane live (SCOPE.md verified)", "state": "done"},
+        {"rank": 13, "entity": "homelab-stack", "item": "Admission gate — supervised validation of network-mutating class, single working entry point (portal + rest_api fixes), untrack 8.1GB LFS junk, README reconcile; then adjudicate 14 member dirs vs canonical repo", "state": "open"},
+        {"rank": 14, "entity": "archive-sentinel", "item": "Scaffold on workstation skeleton + Time Machine Search slice 1: domain/URL → Wayback CDX timeline; then Availability + SPN probe (SCOPE.md written)", "state": "open"}
+      ]
+    }
+  ]
+}

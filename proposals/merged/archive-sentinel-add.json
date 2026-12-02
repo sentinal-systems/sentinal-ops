@@ -1,0 +1,37 @@
+{
+  "proposer": "agent:devin",
+  "date": "2026-12-02",
+  "target": "archive-sentinel",
+  "rationale": "New OSINT estate member scoped by operator: historical web/media/evidence reconstruction — companion + search-enhancer over Archive.org/Wayback public APIs, Time Machine Search as the killer feature. Full spec kept as north star; MVP phased weekend-build.",
+  "actions": [
+    {
+      "type": "add-entity",
+      "entity": {
+        "id": "archive-sentinel",
+        "name": "Archive Sentinel",
+        "lane": "r-d",
+        "cluster": null,
+        "state": "spike",
+        "maturity": 1,
+        "summary": "Historical web/media/evidence reconstruction platform — unified layer over Wayback CDX, Archive.org, Common Crawl, media mirrors and search indexes producing snapshot timelines, missing-media recovery, entity correlation and evidence-labelled investigation timelines. Killer feature: Time Machine Search — one query → one reconstructed timeline. Companion-first build on the OSINT workstation skeleton; public APIs only.",
+        "local_path": "C:\\Users\\htsou\\CascadeProjects\\archive-sentinel",
+        "repos": { "dev": null, "public": null, "sdk": null },
+        "contracts_out": [],
+        "contracts_in": ["wayback-cdx-api", "archive-org-apis", "common-crawl-index-api"],
+        "claims": {},
+        "version": null,
+        "releases": [],
+        "priority": 2,
+        "artifacts": [],
+        "next_gate": "Scaffold repo on workstation skeleton + Time Machine Search slice 1: domain/URL → Wayback CDX timeline (snapshot count, first/last capture, per-capture status); then Availability + SavePageNow probe. SCOPE.md written.",
+        "doctrine_notes": [
+          "Full spec = north star; build order is companion-first (Phase 1: Wayback search, snapshot viewer, timeline, diff engine, evidence export).",
+          "Public archival APIs only — no auth scraping or ToS-grey endpoints.",
+          "Every finding evidence-labelled: recovered vs inferred + source count + confidence — suspicion not verdict (NameGuard/Veritas contract).",
+          "Simplified stack: OSINT workstation skeleton (Electron + Node services + renderer), not the spec's ASP.NET/Postgres/ElasticSearch — add infra only when scale demands."
+        ],
+        "parent": null
+      }
+    }
+  ]
+}
