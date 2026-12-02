@@ -1,0 +1,16 @@
+{
+  "proposer": "agent:devin",
+  "date": "2026-12-02",
+  "target": "archive-sentinel",
+  "rationale": "Operator design decision: multi-provider aggregation from day one — provider interface, allSettled fan-out, normalised TimelineEvent output, Sources Consulted reporting. Update gate + record the architecture note.",
+  "actions": [
+    {
+      "type": "set-next-gate",
+      "value": "Scaffold repo on workstation skeleton + provider layer slice 1: HistoricalProvider interface + Wayback CDX adapter + Archive.org metadata adapter → normalised TimelineEvent merge for a single domain/URL with Sources Consulted report; then Availability + SavePageNow probe. SCOPE.md written."
+    },
+    {
+      "type": "add-note",
+      "value": "Architecture decision (operator, 2026-12-02): aggregate providers from day one — HistoricalProvider interface, Promise.allSettled fan-out (partial results on failure, never dead search), normalised TimelineEvent/EvidenceItem/ArchiveCapture output, Sources Consulted report as investigative context. Layers stay separate: Collection → Normalization → Correlation → Presentation (NameGuard pattern). New provider = adapter + contract mapping only."
+    }
+  ]
+}
