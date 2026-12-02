@@ -1,0 +1,16 @@
+{
+  "proposer": "agent:devin",
+  "date": "2026-12-02",
+  "target": "archive-sentinel",
+  "rationale": "Operator risk framing for the new spike — record that it reuses existing estate evidence patterns and name the real technical challenge.",
+  "actions": [
+    {
+      "type": "add-note",
+      "value": "Risk framing (operator, 2026-12-02): reuses existing estate patterns — evidence collection, source attribution, confidence scoring, investigation workflows, offline-first operation, case-based research, public-source OSINT ingestion. Low-risk extension of existing capability, not greenfield."
+    },
+    {
+      "type": "add-note",
+      "value": "Primary technical challenge: source integration + timeline normalization across heterogeneous archival providers — aligns with existing estate architecture and ops experience."
+    }
+  ]
+}

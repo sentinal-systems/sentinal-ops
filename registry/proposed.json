@@ -249,7 +249,9 @@
       "Full spec = north star; build order is companion-first (Phase 1: Wayback search, snapshot viewer, timeline, diff engine, evidence export).",
       "Public archival APIs only — no auth scraping or ToS-grey endpoints.",
       "Every finding evidence-labelled: recovered vs inferred + source count + confidence — suspicion not verdict (NameGuard/Veritas contract).",
-      "Simplified stack: OSINT workstation skeleton (Electron + Node services + renderer), not the spec's ASP.NET/Postgres/ElasticSearch — add infra only when scale demands."
+      "Simplified stack: OSINT workstation skeleton (Electron + Node services + renderer), not the spec's ASP.NET/Postgres/ElasticSearch — add infra only when scale demands.",
+      "Risk framing (operator, 2026-12-02): reuses existing estate patterns — evidence collection, source attribution, confidence scoring, investigation workflows, offline-first operation, case-based research, public-source OSINT ingestion. Low-risk extension of existing capability, not greenfield.",
+      "Primary technical challenge: source integration + timeline normalization across heterogeneous archival providers — aligns with existing estate architecture and ops experience."
     ],
     "parent": null
   }
