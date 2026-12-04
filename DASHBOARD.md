@@ -1,6 +1,6 @@
 ﻿# SENTINAL SYSTEMS UK — Ops Dashboard
 
-_generated: 2026-12-04T09:22:09Z · 137 entities · 0 violations · 0 unverifiable_
+_generated: 2026-12-04T22:26:50Z · 137 entities · 0 violations · 0 unverifiable_
 
 ## PRODUCT
 
@@ -8,12 +8,13 @@ _generated: 2026-12-04T09:22:09Z · 137 entities · 0 violations · 0 unverifiab
 |---|---|---|---|---|---|
 | Semi to Stage | released | ★★ | 0.2.0 | v0.3 iteration — XR horizon, live telemetry, venue-spec ingestion lanes | ok |
 | RTX Audio Visualizer | released | ★★★ | 1.1.0 | Flagship adjudication (modes 72-79 + OK batch); generative showcase pass; hea... | ok |
-| OSINT Sentinal Workstation | product | ★★★ | — | Keep canonical contract healthy; port budget/residency lessons back from prod... | ok |
 | Sentinal Web (hosted globe) | product | ★★★ | — | Record deploy details (VPS service/paths) as evidence; declare version. | ok |
-| NameGuard | product | ★★★ | — | Record shipped version + release evidence (tag/asset) so the release claim is... | ok |
 | Sentinal Systems website | product | ★★★ | — | Record deploy target (VPS path/service) as evidence; note auto-propagation co... | ok |
+| OSINT Sentinal Workstation | product | ★★★ | — | Keep canonical contract healthy; port budget/residency lessons back from prod... | ok |
+| NameGuard | product | ★★★ | — | Record shipped version + release evidence (tag/asset) so the release claim is... | ok |
 | Sentinel SDK | product | ★★★ | — | Record version + confirm consumption contract with HyperForge. | ok |
 | Sentinal Hall (working title) | released | ★★ | 0.1.0 | Post-launch: resolve gallery-black on WebGL2-denied hosts (lane reports canva... | ok |
+| Archive Sentinel | released | ★★★ | 0.1.0 | P3: entity graph + AI correlation + multi-source reconstruction (north-star s... | ok |
 | Sentinal-Sound (Product Line #4) | product | ★ | — | none | ok |
 
 ## PIPELINE
@@ -182,7 +183,6 @@ _generated: 2026-12-04T09:22:09Z · 137 entities · 0 violations · 0 unverifiab
 - **NOTE** `homelab-stack` [local-path-exists]: working tree dirty (24 change(s))
 - **NOTE** `world-war-legion` [local-path-exists]: working tree dirty (1 change(s))
 - **NOTE** `hl-dx11` [local-path-exists]: working tree dirty (135 change(s))
-- **NOTE** `archive-sentinel` [local-path-exists]: working tree dirty (3 change(s))
 
 ## LEDGER (latest)
 

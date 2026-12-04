@@ -1,483 +1,567 @@
 [
- {
-  "id": "rtx-audio-visualizer",
-  "name": "RTX Audio Visualizer",
-  "lane": "product",
-  "cluster": null,
-  "state": "released",
-  "maturity": 3,
-  "summary": "Flagship surface of the Sentinal-Sound line (Product Line #4): DX12U GPU audio visualizer — 84 modes, perceptual layer (Bark/masking/roughness), Patch Bay authoring, honest DX11 fallback. ResonateX is its engine.",
-  "local_path": "C:\\Users\\htsou\\CascadeProjects\\RTXAudioVisualizer",
-  "repos": {
-   "dev": "AudioVisuliserDX12U",
-   "public": "RTX-Audio-Visualizer-OP",
-   "sdk": "RTX-Audio-Visualizer-SDK"
+  {
+    "id": "rtx-audio-visualizer",
+    "name": "RTX Audio Visualizer",
+    "lane": "product",
+    "cluster": null,
+    "state": "released",
+    "maturity": 3,
+    "summary": "Flagship surface of the Sentinal-Sound line (Product Line #4): DX12U GPU audio visualizer — 84 modes, perceptual layer (Bark/masking/roughness), Patch Bay authoring, honest DX11 fallback. ResonateX is its engine.",
+    "local_path": "C:\\Users\\htsou\\CascadeProjects\\RTXAudioVisualizer",
+    "repos": {
+      "dev": "AudioVisuliserDX12U",
+      "public": "RTX-Audio-Visualizer-OP",
+      "sdk": "RTX-Audio-Visualizer-SDK"
+    },
+    "contracts_out": [
+      "PATCH-GRAMMAR",
+      "MODE-SHADER-CONTRACT",
+      "RDMA-TRANSPORT",
+      "MODE-REGISTRY"
+    ],
+    "contracts_in": [
+      "RESONATEX-SEAM",
+      "AUDIO-BRAIN"
+    ],
+    "claims": {
+      "modes": 84,
+      "telemetry": "none",
+      "endpoints": [
+        "localhost:11434 (opt-in Ollama)"
+      ]
+    },
+    "version": "1.1.0",
+    "releases": [
+      {
+        "tag": "v1.1.0",
+        "date": "2026-10-19",
+        "zip_sha256": "94d6778b844cf190d393f360ae5cc93b20b2df8fe1b7b2ee11fbdc05895457c3",
+        "commit": "9473f5c"
+      }
+    ],
+    "priority": 0,
+    "artifacts": [
+      {
+        "kind": "zip",
+        "path": "C:\\Users\\htsou\\CascadeProjects\\RTXAudioVisualizer\\v2\\release\\RTX-Audio-Visualizer-v1.1.0-sentinal.zip",
+        "sha256": "94d6778b844cf190d393f360ae5cc93b20b2df8fe1b7b2ee11fbdc05895457c3"
+      },
+      {
+        "kind": "zip",
+        "path": "D:\\Home Projects\\Sentinal-Systems-website\\visentrix-app\\public\\downloads\\RTX-Audio-Visualizer-v1.1.0-sentinal.zip",
+        "sha256": "94d6778b844cf190d393f360ae5cc93b20b2df8fe1b7b2ee11fbdc05895457c3"
+      },
+      {
+        "kind": "manifest",
+        "path": "D:\\Home Projects\\Sentinal-Systems-website\\visentrix-app\\public\\downloads\\RTX-Audio-Visualizer-MANIFEST.sha256",
+        "sha256": null
+      }
+    ],
+    "next_gate": "Flagship adjudication (modes 72-79 + OK batch); generative showcase pass; headless Patch Bay inbox for the AI lane.",
+    "doctrine_notes": [],
+    "parent": "sentinal-sound"
   },
-  "contracts_out": [
-   "PATCH-GRAMMAR",
-   "MODE-SHADER-CONTRACT",
-   "RDMA-TRANSPORT",
-   "MODE-REGISTRY"
-  ],
-  "contracts_in": [
-   "RESONATEX-SEAM",
-   "AUDIO-BRAIN"
-  ],
-  "claims": {
-   "modes": 84,
-   "telemetry": "none",
-   "endpoints": [
-    "localhost:11434 (opt-in Ollama)"
-   ]
+  {
+    "id": "resonatex",
+    "name": "ResonateX",
+    "lane": "pipeline",
+    "cluster": null,
+    "state": "r-d",
+    "maturity": 3,
+    "summary": "The DSP engine — FFT, bands, LUFS, THD, phase coherence, routing, feed producer. Owns analysis correctness. Currently ships embedded inside RTX Audio Visualizer; standalone release pending.",
+    "local_path": "C:\\Users\\htsou\\CascadeProjects\\ResonateX",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
+    },
+    "contracts_out": [
+      "RESONATEX-SEAM"
+    ],
+    "contracts_in": [],
+    "claims": {
+      "feed_layers_emitted": [
+        "L0",
+        "L2"
+      ]
+    },
+    "version": null,
+    "releases": [],
+    "priority": 1,
+    "artifacts": [],
+    "next_gate": "Grow feed layers L3-L6 (percept/tonal/temporal/scene); formalize feed contract to v1.0; standalone release decision — separate product or permanent AV component.",
+    "doctrine_notes": [],
+    "parent": "sentinal-sound"
   },
-  "version": "1.1.0",
-  "releases": [
-   {
-    "tag": "v1.1.0",
-    "date": "2026-10-19",
-    "zip_sha256": "94d6778b844cf190d393f360ae5cc93b20b2df8fe1b7b2ee11fbdc05895457c3",
-    "commit": "9473f5c"
-   }
-  ],
-  "priority": 0,
-  "artifacts": [
-   {
-    "kind": "zip",
-    "path": "C:\\Users\\htsou\\CascadeProjects\\RTXAudioVisualizer\\v2\\release\\RTX-Audio-Visualizer-v1.1.0-sentinal.zip",
-    "sha256": "94d6778b844cf190d393f360ae5cc93b20b2df8fe1b7b2ee11fbdc05895457c3"
-   },
-   {
-    "kind": "zip",
-    "path": "D:\\Home Projects\\Sentinal-Systems-website\\visentrix-app\\public\\downloads\\RTX-Audio-Visualizer-v1.1.0-sentinal.zip",
-    "sha256": "94d6778b844cf190d393f360ae5cc93b20b2df8fe1b7b2ee11fbdc05895457c3"
-   },
-   {
-    "kind": "manifest",
-    "path": "D:\\Home Projects\\Sentinal-Systems-website\\visentrix-app\\public\\downloads\\RTX-Audio-Visualizer-MANIFEST.sha256",
-    "sha256": null
-   }
-  ],
-  "next_gate": "Flagship adjudication (modes 72-79 + OK batch); generative showcase pass; headless Patch Bay inbox for the AI lane.",
-  "doctrine_notes": [],
-  "parent": "sentinal-sound"
- },
- {
-  "id": "resonatex",
-  "name": "ResonateX",
-  "lane": "pipeline",
-  "cluster": null,
-  "state": "r-d",
-  "maturity": 3,
-  "summary": "The DSP engine — FFT, bands, LUFS, THD, phase coherence, routing, feed producer. Owns analysis correctness. Currently ships embedded inside RTX Audio Visualizer; standalone release pending.",
-  "local_path": "C:\\Users\\htsou\\CascadeProjects\\ResonateX",
-  "repos": {
-   "dev": null,
-   "public": null,
-   "sdk": null
+  {
+    "id": "osint-sentinel-workstation",
+    "name": "OSINT Sentinal Workstation",
+    "lane": "product",
+    "cluster": null,
+    "state": "product",
+    "maturity": 3,
+    "summary": "Canonical HAL — multilayer compute infra, contract source of truth, real-planet data services. Reference implementation of ladder + contract.",
+    "local_path": "E:\\osint-sentinel-workstation",
+    "repos": {
+      "dev": "OSint-Sentinal-Workstation-DEV",
+      "public": "Osint-Sentinal-Workstation-OP",
+      "sdk": null
+    },
+    "contracts_out": [
+      "compute-contract",
+      "backend-ladder"
+    ],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 1,
+    "artifacts": [
+      {
+        "kind": "exe",
+        "path": "D:\\Home Projects\\Sentinal-Systems-website\\visentrix-app\\public\\downloads\\OSINT-Sentinal-Workstation-Setup-0.2.0.exe",
+        "sha256": "659e70a72560e4c7da35ae433356c92a31f93104c96818209dd0e3725a082588"
+      },
+      {
+        "kind": "exe",
+        "path": "D:\\Home Projects\\Sentinal-Systems-website\\visentrix-app\\public\\downloads\\OSINT-Sentinal-Workstation-0.2.0.exe",
+        "sha256": "c1d961515ef7b616e45169f863b417641a1aa7c4b9003dddb6af594fc0a3cfe7"
+      }
+    ],
+    "next_gate": "Keep canonical contract healthy; port budget/residency lessons back from products.",
+    "doctrine_notes": [
+      "stale clone at E:\\osint-worksation (typo dir, Sep 6) — cleanup candidate; build outputs live in E:\\osint-builds",
+      "2026-11-23: globe batch deployed to hosted site as DEV 0344d86 (Overpass transport rework, blend overlay, outline-only bbox, GIBS fixes) — verified live; watch Overpass mirror health, see Server Docs CHANGEOVER.md"
+    ],
+    "parent": null
   },
-  "contracts_out": [
-   "RESONATEX-SEAM"
-  ],
-  "contracts_in": [],
-  "claims": {
-   "feed_layers_emitted": [
-    "L0",
-    "L2"
-   ]
+  {
+    "id": "hyperforge",
+    "name": "HyperForge",
+    "lane": "pipeline",
+    "cluster": "world-engine",
+    "state": "archived",
+    "maturity": 3,
+    "summary": "C++ DX12U world engine fused with Sentinel real-planet data (DEM, imagery, landcover, roads, entities, weather). The programmable-Earth chassis; Electron workbench.",
+    "local_path": "C:\\Users\\htsou\\CascadeProjects\\HyperForge",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
+    },
+    "contracts_out": [],
+    "contracts_in": [
+      "Sentinel world data (consumed, never modified)"
+    ],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 1,
+    "artifacts": [],
+    "next_gate": "Archived — scope absorbed by living-earth. DX12 chassis stays parked; revisit only if the sim outgrows the WebGL/WASM ceiling.",
+    "doctrine_notes": [
+      "2026-10-27: superseded by living-earth. The Electron base now embodies — and exceeds — the programmable-Earth intent this entity carried. Dream kept, vehicle changed."
+    ],
+    "parent": null
   },
-  "version": null,
-  "releases": [],
-  "priority": 1,
-  "artifacts": [],
-  "next_gate": "Grow feed layers L3-L6 (percept/tonal/temporal/scene); formalize feed contract to v1.0; standalone release decision — separate product or permanent AV component.",
-  "doctrine_notes": [],
-  "parent": "sentinal-sound"
- },
- {
-  "id": "osint-sentinel-workstation",
-  "name": "OSINT Sentinal Workstation",
-  "lane": "product",
-  "cluster": null,
-  "state": "product",
-  "maturity": 3,
-  "summary": "Canonical HAL — multilayer compute infra, contract source of truth, real-planet data services. Reference implementation of ladder + contract.",
-  "local_path": "E:\\osint-sentinel-workstation",
-  "repos": {
-   "dev": "OSint-Sentinal-Workstation-DEV",
-   "public": "Osint-Sentinal-Workstation-OP",
-   "sdk": null
+  {
+    "id": "nameguard",
+    "name": "NameGuard",
+    "lane": "product",
+    "cluster": null,
+    "state": "product",
+    "maturity": 3,
+    "summary": "Identity intelligence engine (canon class: Engine) — deterministic scoring pipeline for naming/brand-guard; standalone product AND workstation module. Same dev/OP/SDK three-repo pattern as RTX AV.",
+    "local_path": "E:\\CascadeProjects\\NameGuard",
+    "repos": {
+      "dev": "NameGuard",
+      "public": "NameGuard-OP",
+      "sdk": "NameGuard-SDK"
+    },
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {
+      "public_release": "live on sentinal site"
+    },
+    "version": null,
+    "releases": [],
+    "priority": 1,
+    "artifacts": [
+      {
+        "kind": "exe",
+        "path": "D:\\Home Projects\\Sentinal-Systems-website\\visentrix-app\\public\\downloads\\NameGuard-Setup-0.1.0.exe",
+        "sha256": "240969fa38bb3269110aa9e3656d2e8acef02f19981870a8e87827af8bb5660b"
+      },
+      {
+        "kind": "exe",
+        "path": "D:\\Home Projects\\Sentinal-Systems-website\\visentrix-app\\public\\downloads\\NameGuard-0.1.0.exe",
+        "sha256": "5bbbe9b860b69866830527d589d3aadcc35005b1afbf5b0692a8984682b88eea"
+      }
+    ],
+    "next_gate": "Record shipped version + release evidence (tag/asset) so the release claim is verifiable.",
+    "doctrine_notes": [
+      "brand-guard machinery also lives in Desktop\\Sentinal-Doctrine\\bridge — declare which tree is canonical"
+    ],
+    "parent": null
   },
-  "contracts_out": [
-   "compute-contract",
-   "backend-ladder"
-  ],
-  "contracts_in": [],
-  "claims": {},
-  "version": null,
-  "releases": [],
-  "priority": 1,
-  "artifacts": [
-   {
-    "kind": "exe",
-    "path": "D:\\Home Projects\\Sentinal-Systems-website\\visentrix-app\\public\\downloads\\OSINT-Sentinal-Workstation-Setup-0.2.0.exe",
-    "sha256": "659e70a72560e4c7da35ae433356c92a31f93104c96818209dd0e3725a082588"
-   },
-   {
-    "kind": "exe",
-    "path": "D:\\Home Projects\\Sentinal-Systems-website\\visentrix-app\\public\\downloads\\OSINT-Sentinal-Workstation-0.2.0.exe",
-    "sha256": "c1d961515ef7b616e45169f863b417641a1aa7c4b9003dddb6af594fc0a3cfe7"
-   }
-  ],
-  "next_gate": "Keep canonical contract healthy; port budget/residency lessons back from products.",
-  "doctrine_notes": [
-   "stale clone at E:\\osint-worksation (typo dir, Sep 6) — cleanup candidate; build outputs live in E:\\osint-builds",
-   "2026-11-23: globe batch deployed to hosted site as DEV 0344d86 (Overpass transport rework, blend overlay, outline-only bbox, GIBS fixes) — verified live; watch Overpass mirror health, see Server Docs CHANGEOVER.md"
-  ],
-  "parent": null
- },
- {
-  "id": "hyperforge",
-  "name": "HyperForge",
-  "lane": "pipeline",
-  "cluster": "world-engine",
-  "state": "archived",
-  "maturity": 3,
-  "summary": "C++ DX12U world engine fused with Sentinel real-planet data (DEM, imagery, landcover, roads, entities, weather). The programmable-Earth chassis; Electron workbench.",
-  "local_path": "C:\\Users\\htsou\\CascadeProjects\\HyperForge",
-  "repos": {
-   "dev": null,
-   "public": null,
-   "sdk": null
+  {
+    "id": "sentinal-systems-website",
+    "name": "Sentinal Systems website",
+    "lane": "product",
+    "cluster": null,
+    "state": "product",
+    "maturity": 3,
+    "summary": "The public marketing/product site — product pages (Sentinal/NameGuard/RTX AV), pipeline page, downloads grid; auto-propagates from OP releases. Distinct from Sentinal Web (the hosted globe).",
+    "local_path": "D:\\Home Projects\\Sentinal-Systems-website",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
+    },
+    "contracts_out": [],
+    "contracts_in": [
+      "OP releases feed (auto-propagation)"
+    ],
+    "claims": {
+      "public_release": "deployed to VPS"
+    },
+    "version": null,
+    "releases": [],
+    "priority": 1,
+    "artifacts": [],
+    "next_gate": "Record deploy target (VPS path/service) as evidence; note auto-propagation contract from OP releases.",
+    "doctrine_notes": [],
+    "parent": null
   },
-  "contracts_out": [],
-  "contracts_in": [
-   "Sentinel world data (consumed, never modified)"
-  ],
-  "claims": {},
-  "version": null,
-  "releases": [],
-  "priority": 1,
-  "artifacts": [],
-  "next_gate": "Archived — scope absorbed by living-earth. DX12 chassis stays parked; revisit only if the sim outgrows the WebGL/WASM ceiling.",
-  "doctrine_notes": [
-   "2026-10-27: superseded by living-earth. The Electron base now embodies — and exceeds — the programmable-Earth intent this entity carried. Dream kept, vehicle changed."
-  ],
-  "parent": null
- },
- {
-  "id": "nameguard",
-  "name": "NameGuard",
-  "lane": "product",
-  "cluster": null,
-  "state": "product",
-  "maturity": 3,
-  "summary": "Identity intelligence engine (canon class: Engine) — deterministic scoring pipeline for naming/brand-guard; standalone product AND workstation module. Same dev/OP/SDK three-repo pattern as RTX AV.",
-  "local_path": "E:\\CascadeProjects\\NameGuard",
-  "repos": {
-   "dev": "NameGuard",
-   "public": "NameGuard-OP",
-   "sdk": "NameGuard-SDK"
+  {
+    "id": "sentinal-web",
+    "name": "Sentinal Web (hosted globe)",
+    "lane": "product",
+    "cluster": null,
+    "state": "product",
+    "maturity": 3,
+    "summary": "The public playground (canon class: Surface) — headless workstation server (out/server) on Debian VPS serving the world publicly: ephemeral browser sessions, access codes, /events WebSocket; server never renders.",
+    "local_path": "E:\\osint-sentinel-workstation",
+    "repos": {
+      "dev": "OSint-Sentinal-Workstation-DEV",
+      "public": "Osint-Sentinal-Workstation-OP",
+      "sdk": null
+    },
+    "contracts_out": [
+      "sentinal-web-api"
+    ],
+    "contracts_in": [
+      "compute-contract"
+    ],
+    "claims": {
+      "public_release": "live public globe"
+    },
+    "version": null,
+    "releases": [],
+    "priority": 1,
+    "artifacts": [],
+    "next_gate": "Record deploy details (VPS service/paths) as evidence; declare version.",
+    "doctrine_notes": [
+      "same codebase as the workstation, headless — entity tracks the deployed product, not a second tree"
+    ],
+    "parent": null
   },
-  "contracts_out": [],
-  "contracts_in": [],
-  "claims": {
-   "public_release": "live on sentinal site"
+  {
+    "id": "sentinel-sdk",
+    "name": "Sentinel SDK",
+    "lane": "product",
+    "cluster": null,
+    "state": "product",
+    "maturity": 3,
+    "summary": "The connective tissue (canon class: Contract) — RPC method table + JSON-RPC /rpc + /events WS, session/scope auth; the seam HyperForge and future products consume.",
+    "local_path": "E:\\Sentinel-SDK",
+    "repos": {
+      "dev": null,
+      "public": "Sentinel-SDK",
+      "sdk": null
+    },
+    "contracts_out": [
+      "sentinel-data-sdk"
+    ],
+    "contracts_in": [],
+    "claims": {
+      "public_release": "repo live: harrythebear18-lab/Sentinel-SDK"
+    },
+    "version": null,
+    "releases": [],
+    "priority": 2,
+    "artifacts": [],
+    "next_gate": "Record version + confirm consumption contract with HyperForge.",
+    "doctrine_notes": [],
+    "parent": null
   },
-  "version": null,
-  "releases": [],
-  "priority": 1,
-  "artifacts": [
-   {
-    "kind": "exe",
-    "path": "D:\\Home Projects\\Sentinal-Systems-website\\visentrix-app\\public\\downloads\\NameGuard-Setup-0.1.0.exe",
-    "sha256": "240969fa38bb3269110aa9e3656d2e8acef02f19981870a8e87827af8bb5660b"
-   },
-   {
-    "kind": "exe",
-    "path": "D:\\Home Projects\\Sentinal-Systems-website\\visentrix-app\\public\\downloads\\NameGuard-0.1.0.exe",
-    "sha256": "5bbbe9b860b69866830527d589d3aadcc35005b1afbf5b0692a8984682b88eea"
-   }
-  ],
-  "next_gate": "Record shipped version + release evidence (tag/asset) so the release claim is verifiable.",
-  "doctrine_notes": [
-   "brand-guard machinery also lives in Desktop\\Sentinal-Doctrine\\bridge — declare which tree is canonical"
-  ],
-  "parent": null
- },
- {
-  "id": "sentinal-systems-website",
-  "name": "Sentinal Systems website",
-  "lane": "product",
-  "cluster": null,
-  "state": "product",
-  "maturity": 3,
-  "summary": "The public marketing/product site — product pages (Sentinal/NameGuard/RTX AV), pipeline page, downloads grid; auto-propagates from OP releases. Distinct from Sentinal Web (the hosted globe).",
-  "local_path": "D:\\Home Projects\\Sentinal-Systems-website",
-  "repos": {
-   "dev": null,
-   "public": null,
-   "sdk": null
+  {
+    "id": "sentinal-atlas",
+    "name": "Sentinal Atlas",
+    "lane": "pipeline",
+    "cluster": null,
+    "state": "r-d",
+    "maturity": 2,
+    "summary": "In-house ecosystem cartographer - WinDirStat-style treemap over declared roots, contract-graph overlay (how entities interweave), snapshot diffs for change over time. Sovereign repo: sentinal-ops-ATLAS.",
+    "local_path": "C:\\Users\\htsou\\CascadeProjects\\sentinal-ops-atlas",
+    "repos": {
+      "dev": "sentinal-ops-ATLAS",
+      "public": null,
+      "sdk": null
+    },
+    "contracts_out": [
+      "atlas-snapshot-schema"
+    ],
+    "contracts_in": [
+      "registry-schema",
+      "storage-standard"
+    ],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 2,
+    "artifacts": [],
+    "next_gate": "Prototype scanner: walk declared roots from STORAGE-STANDARD/registry, emit per-entity footprint snapshot (size, filetype mix, git state, mtime heat); treemap + contract-edge view.",
+    "doctrine_notes": [
+      "reads registry/STORAGE-STANDARD only — meta-layer, never a runtime dependency of products"
+    ],
+    "parent": null
   },
-  "contracts_out": [],
-  "contracts_in": [
-   "OP releases feed (auto-propagation)"
-  ],
-  "claims": {
-   "public_release": "deployed to VPS"
+  {
+    "id": "sentinal-sound",
+    "name": "Sentinal-Sound (Product Line #4)",
+    "lane": "product",
+    "cluster": null,
+    "parent": null,
+    "state": "product",
+    "maturity": 1,
+    "summary": "the DSP+GPU audiovisual product line per canon PRODUCTS.md - RTX AV flagship, ResonateX engine, Patch Bay surface",
+    "local_path": "C:\\Users\\htsou\\CascadeProjects\\RTXAudioVisualizer",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
+    },
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "none",
+    "doctrine_notes": []
   },
-  "version": null,
-  "releases": [],
-  "priority": 1,
-  "artifacts": [],
-  "next_gate": "Record deploy target (VPS path/service) as evidence; note auto-propagation contract from OP releases.",
-  "doctrine_notes": [],
-  "parent": null
- },
- {
-  "id": "sentinal-web",
-  "name": "Sentinal Web (hosted globe)",
-  "lane": "product",
-  "cluster": null,
-  "state": "product",
-  "maturity": 3,
-  "summary": "The public playground (canon class: Surface) — headless workstation server (out/server) on Debian VPS serving the world publicly: ephemeral browser sessions, access codes, /events WebSocket; server never renders.",
-  "local_path": "E:\\osint-sentinel-workstation",
-  "repos": {
-   "dev": "OSint-Sentinal-Workstation-DEV",
-   "public": "Osint-Sentinal-Workstation-OP",
-   "sdk": null
+  {
+    "id": "sonos-bridge",
+    "name": "SonosBridge (working title)",
+    "lane": "pipeline",
+    "cluster": null,
+    "state": "r-d",
+    "maturity": 1,
+    "summary": "Desktop-to-Sonos audio bridge: WASAPI loopback + ResonateX DSP resample + Electron UI/HTTP/SSDP-UPnP control. R&D sub-system of ResonateX feeding Sentinal-Sound.",
+    "local_path": "C:\\Users\\htsou\\CascadeProjects\\SonosBridge",
+    "repos": {
+      "dev": "https://github.com/sentinal-systems/sonos-bridge-DEV.git",
+      "public": null,
+      "sdk": null
+    },
+    "contracts_out": [
+      "SONOS-TRANSPORT (candidate)"
+    ],
+    "contracts_in": [
+      "RESONATEX-SEAM"
+    ],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 2,
+    "artifacts": [],
+    "next_gate": "POC: WASAPI loopback -> PCM HTTP stream -> AVTransport trigger to one speaker; then SSDP discovery + latency measurement (publish real numbers).",
+    "doctrine_notes": [
+      "Honest limit: Sonos HTTP-stream buffer ~1-2s latency - music/video only, not sim sync. Standalone-vs-module decision at gate 4."
+    ],
+    "parent": "resonatex"
   },
-  "contracts_out": [
-   "sentinal-web-api"
-  ],
-  "contracts_in": [
-   "compute-contract"
-  ],
-  "claims": {
-   "public_release": "live public globe"
+  {
+    "id": "sentinal-hall",
+    "name": "Sentinal Hall (working title)",
+    "lane": "product",
+    "cluster": null,
+    "state": "released",
+    "maturity": 2,
+    "summary": "Unified audio-visual surface, web-first: static-deployed visualizer (deck + hall + 82-mode gallery) with honest lane ladder — visitor-local ResonateX feed -> js-local capture -> labelled demo. Independent sessions; no audio reaches the host. Live at sentinal-systems.uk/hall.",
+    "local_path": "C:\\Users\\htsou\\CascadeProjects\\SentinalHall",
+    "repos": {
+      "dev": "https://github.com/sentinal-systems/SentinalHall-DEV.git",
+      "public": null,
+      "sdk": null
+    },
+    "contracts_out": [
+      "RX-FEED (candidate)"
+    ],
+    "contracts_in": [
+      "RESONATEX-SEAM",
+      "SONOS-TRANSPORT (candidate consumer)"
+    ],
+    "claims": {
+      "endpoints": [
+        "localhost:8819 (ws feed, visitor-local only)"
+      ],
+      "telemetry": "none"
+    },
+    "version": "0.1.0",
+    "releases": [
+      {
+        "tag": "web-0.1.0",
+        "date": "2026-10-27",
+        "commit": "544594d",
+        "note": "first public web deploy — verified across desktop/browser/mobile surfaces"
+      }
+    ],
+    "priority": 2,
+    "artifacts": [],
+    "next_gate": "Post-launch: resolve gallery-black on WebGL2-denied hosts (lane reports canvas2d) + wstest.html ws probe on remote workstation; WebXR stereo render path remains unbuilt.",
+    "doctrine_notes": [
+      "Honest limits: browser has no WASAPI loopback (different source, document don't fake); WebXR needs HTTPS; SharedArrayBuffer needs COOP/COEP; per-mode latency claims, web is monitoring-grade not sync-critical."
+    ],
+    "parent": "resonatex"
   },
-  "version": null,
-  "releases": [],
-  "priority": 1,
-  "artifacts": [],
-  "next_gate": "Record deploy details (VPS service/paths) as evidence; declare version.",
-  "doctrine_notes": [
-   "same codebase as the workstation, headless — entity tracks the deployed product, not a second tree"
-  ],
-  "parent": null
- },
- {
-  "id": "sentinel-sdk",
-  "name": "Sentinel SDK",
-  "lane": "product",
-  "cluster": null,
-  "state": "product",
-  "maturity": 3,
-  "summary": "The connective tissue (canon class: Contract) — RPC method table + JSON-RPC /rpc + /events WS, session/scope auth; the seam HyperForge and future products consume.",
-  "local_path": "E:\\Sentinel-SDK",
-  "repos": {
-   "dev": null,
-   "public": "Sentinel-SDK",
-   "sdk": null
+  {
+    "id": "semi-to-stage",
+    "name": "Semi to Stage",
+    "lane": "product",
+    "cluster": "show-control",
+    "state": "released",
+    "maturity": 2,
+    "summary": "Live-production super-tool — one .show.json dataset drives inventory, truck pack (stacking+LIFO), venue power (multi-feed+assignment), mm-true stage plot (2D/2.5D/3D+WebXR), ISO 9613-1 acoustic coverage, crew+run-of-show. PCO-fusion pattern for festivals/tours/corporate.",
+    "local_path": "C:\\Users\\htsou\\CascadeProjects\\semi-to-stage",
+    "repos": {
+      "dev": "sentinal-systems/Semi-Stage-DEV",
+      "public": "sentinal-systems/Semi-Stage-OP",
+      "sdk": "Semi-Stage-SDK"
+    },
+    "contracts_out": [
+      "SCOPE",
+      "MODEL-CARDS"
+    ],
+    "contracts_in": [
+      "sentinal-systems-BIBLE"
+    ],
+    "claims": {
+      "commits": 44,
+      "checks": "show:check green",
+      "engines": [
+        "pack",
+        "power",
+        "plot",
+        "acoustic",
+        "schedule"
+      ],
+      "xr": "three.js scene + WebXR button",
+      "underlay": true,
+      "autobackup": "localStorage autosave + .show.json save/load",
+      "release": "v0.2.0 on Semi-Stage-OP — NSIS installer + portable + obfuscated web bundle, sha256-verified",
+      "deploy": "out/renderer static on Debian 12 VPS — live + visually confirmed 2026-11-05"
+    },
+    "version": "0.2.0",
+    "releases": [
+      {
+        "tag": "v0.2.0",
+        "date": "2026-11-05",
+        "zip_sha256": "a25c9ee01639103523200ed6f28c2d76c475ecbb5d19c5023360968c5bedb5b3",
+        "commit": "f8780dc"
+      }
+    ],
+    "priority": 0,
+    "public": true,
+    "next_gate": "v0.3 iteration — XR horizon, live telemetry, venue-spec ingestion lanes",
+    "doctrine_notes": [
+      "3-tier corrected to REPO-MODEL 2026-11-05: dev renamed Semi-Stage-DEV, SDK reduced to contract surface"
+    ]
   },
-  "contracts_out": [
-   "sentinel-data-sdk"
-  ],
-  "contracts_in": [],
-  "claims": {
-   "public_release": "repo live: harrythebear18-lab/Sentinel-SDK"
-  },
-  "version": null,
-  "releases": [],
-  "priority": 2,
-  "artifacts": [],
-  "next_gate": "Record version + confirm consumption contract with HyperForge.",
-  "doctrine_notes": [],
-  "parent": null
- },
- {
-  "id": "sentinal-atlas",
-  "name": "Sentinal Atlas",
-  "lane": "pipeline",
-  "cluster": null,
-  "state": "r-d",
-  "maturity": 2,
-  "summary": "In-house ecosystem cartographer - WinDirStat-style treemap over declared roots, contract-graph overlay (how entities interweave), snapshot diffs for change over time. Sovereign repo: sentinal-ops-ATLAS.",
-  "local_path": "C:\\Users\\htsou\\CascadeProjects\\sentinal-ops-atlas",
-  "repos": {
-   "dev": "sentinal-ops-ATLAS",
-   "public": null,
-   "sdk": null
-  },
-  "contracts_out": [
-   "atlas-snapshot-schema"
-  ],
-  "contracts_in": [
-   "registry-schema",
-   "storage-standard"
-  ],
-  "claims": {},
-  "version": null,
-  "releases": [],
-  "priority": 2,
-  "artifacts": [],
-  "next_gate": "Prototype scanner: walk declared roots from STORAGE-STANDARD/registry, emit per-entity footprint snapshot (size, filetype mix, git state, mtime heat); treemap + contract-edge view.",
-  "doctrine_notes": [
-   "reads registry/STORAGE-STANDARD only — meta-layer, never a runtime dependency of products"
-  ],
-  "parent": null
- },
- {
-  "id": "sentinal-sound",
-  "name": "Sentinal-Sound (Product Line #4)",
-  "lane": "product",
-  "cluster": null,
-  "parent": null,
-  "state": "product",
-  "maturity": 1,
-  "summary": "the DSP+GPU audiovisual product line per canon PRODUCTS.md - RTX AV flagship, ResonateX engine, Patch Bay surface",
-  "local_path": "C:\\Users\\htsou\\CascadeProjects\\RTXAudioVisualizer",
-  "repos": {
-   "dev": null,
-   "public": null,
-   "sdk": null
-  },
-  "contracts_out": [],
-  "contracts_in": [],
-  "claims": {},
-  "version": null,
-  "releases": [],
-  "priority": 3,
-  "artifacts": [],
-  "next_gate": "none",
-  "doctrine_notes": []
- },
- {
-  "id": "sonos-bridge",
-  "name": "SonosBridge (working title)",
-  "lane": "pipeline",
-  "cluster": null,
-  "state": "r-d",
-  "maturity": 1,
-  "summary": "Desktop-to-Sonos audio bridge: WASAPI loopback + ResonateX DSP resample + Electron UI/HTTP/SSDP-UPnP control. R&D sub-system of ResonateX feeding Sentinal-Sound.",
-  "local_path": "C:\\Users\\htsou\\CascadeProjects\\SonosBridge",
-  "repos": {
-   "dev": "https://github.com/sentinal-systems/sonos-bridge-DEV.git",
-   "public": null,
-   "sdk": null
-  },
-  "contracts_out": [
-   "SONOS-TRANSPORT (candidate)"
-  ],
-  "contracts_in": [
-   "RESONATEX-SEAM"
-  ],
-  "claims": {},
-  "version": null,
-  "releases": [],
-  "priority": 2,
-  "artifacts": [],
-  "next_gate": "POC: WASAPI loopback -> PCM HTTP stream -> AVTransport trigger to one speaker; then SSDP discovery + latency measurement (publish real numbers).",
-  "doctrine_notes": [
-   "Honest limit: Sonos HTTP-stream buffer ~1-2s latency - music/video only, not sim sync. Standalone-vs-module decision at gate 4."
-  ],
-  "parent": "resonatex"
- },
- {
-  "id": "sentinal-hall",
-  "name": "Sentinal Hall (working title)",
-  "lane": "product",
-  "cluster": null,
-  "state": "released",
-  "maturity": 2,
-  "summary": "Unified audio-visual surface, web-first: static-deployed visualizer (deck + hall + 82-mode gallery) with honest lane ladder — visitor-local ResonateX feed -> js-local capture -> labelled demo. Independent sessions; no audio reaches the host. Live at sentinal-systems.uk/hall.",
-  "local_path": "C:\\Users\\htsou\\CascadeProjects\\SentinalHall",
-  "repos": {
-   "dev": "https://github.com/sentinal-systems/SentinalHall-DEV.git",
-   "public": null,
-   "sdk": null
-  },
-  "contracts_out": [
-   "RX-FEED (candidate)"
-  ],
-  "contracts_in": [
-   "RESONATEX-SEAM",
-   "SONOS-TRANSPORT (candidate consumer)"
-  ],
-  "claims": {
-   "endpoints": [
-    "localhost:8819 (ws feed, visitor-local only)"
-   ],
-   "telemetry": "none"
-  },
-  "version": "0.1.0",
-  "releases": [
-   {
-    "tag": "web-0.1.0",
-    "date": "2026-10-27",
-    "commit": "544594d",
-    "note": "first public web deploy — verified across desktop/browser/mobile surfaces"
-   }
-  ],
-  "priority": 2,
-  "artifacts": [],
-  "next_gate": "Post-launch: resolve gallery-black on WebGL2-denied hosts (lane reports canvas2d) + wstest.html ws probe on remote workstation; WebXR stereo render path remains unbuilt.",
-  "doctrine_notes": [
-   "Honest limits: browser has no WASAPI loopback (different source, document don't fake); WebXR needs HTTPS; SharedArrayBuffer needs COOP/COEP; per-mode latency claims, web is monitoring-grade not sync-critical."
-  ],
-  "parent": "resonatex"
- },
- {
-  "id": "semi-to-stage",
-  "name": "Semi to Stage",
-  "lane": "product",
-  "cluster": "show-control",
-  "state": "released",
-  "maturity": 2,
-  "summary": "Live-production super-tool — one .show.json dataset drives inventory, truck pack (stacking+LIFO), venue power (multi-feed+assignment), mm-true stage plot (2D/2.5D/3D+WebXR), ISO 9613-1 acoustic coverage, crew+run-of-show. PCO-fusion pattern for festivals/tours/corporate.",
-  "local_path": "C:\\Users\\htsou\\CascadeProjects\\semi-to-stage",
-  "repos": {
-   "dev": "sentinal-systems/Semi-Stage-DEV",
-   "public": "sentinal-systems/Semi-Stage-OP",
-   "sdk": "Semi-Stage-SDK"
-  },
-  "contracts_out": [
-   "SCOPE",
-   "MODEL-CARDS"
-  ],
-  "contracts_in": [
-   "sentinal-systems-BIBLE"
-  ],
-  "claims": {
-   "commits": 44,
-   "checks": "show:check green",
-   "engines": [
-    "pack",
-    "power",
-    "plot",
-    "acoustic",
-    "schedule"
-   ],
-   "xr": "three.js scene + WebXR button",
-   "underlay": true,
-   "autobackup": "localStorage autosave + .show.json save/load",
-   "release": "v0.2.0 on Semi-Stage-OP — NSIS installer + portable + obfuscated web bundle, sha256-verified",
-   "deploy": "out/renderer static on Debian 12 VPS — live + visually confirmed 2026-11-05"
-  },
-  "version": "0.2.0",
-  "releases": [
-   {
-    "tag": "v0.2.0",
-    "date": "2026-11-05",
-    "zip_sha256": "a25c9ee01639103523200ed6f28c2d76c475ecbb5d19c5023360968c5bedb5b3",
-    "commit": "f8780dc"
-   }
-  ],
-  "priority": 0,
-  "public": true,
-  "next_gate": "v0.3 iteration — XR horizon, live telemetry, venue-spec ingestion lanes",
-  "doctrine_notes": [
-   "3-tier corrected to REPO-MODEL 2026-11-05: dev renamed Semi-Stage-DEV, SDK reduced to contract surface"
-  ]
- }
+  {
+    "id": "archive-sentinel",
+    "name": "Archive Sentinel",
+    "lane": "product",
+    "cluster": null,
+    "state": "released",
+    "maturity": 3,
+    "summary": "Historical web/media/evidence reconstruction platform — unified layer over Wayback CDX, Archive.org, Common Crawl, media mirrors and search indexes producing snapshot timelines, missing-media recovery, entity correlation and evidence-labelled investigation timelines. Killer feature: Time Machine Search — one query → one reconstructed timeline. Companion-first build on the OSINT workstation skeleton; public APIs only.",
+    "local_path": "C:\\Users\\htsou\\CascadeProjects\\archive-sentinel",
+    "repos": {
+      "dev": "archive-sentinal",
+      "public": "sentinal-systems/archive-sentinal",
+      "sdk": null
+    },
+    "contracts_out": [],
+    "contracts_in": [
+      "wayback-cdx-api",
+      "archive-org-apis",
+      "common-crawl-index-api",
+      "youtube-oembed",
+      "invidious-api"
+    ],
+    "claims": {
+      "telemetry": "none",
+      "endpoints": []
+    },
+    "version": "0.1.0",
+    "releases": [
+      {
+        "tag": "v0.1.0",
+        "date": "2026-12-05",
+        "zip_sha256": "481e93b0b82bb1c579df6833dc5a1b4e5af9e956738ee2a427a0a490877adb9d",
+        "commit": "6684d42"
+      }
+    ],
+    "priority": 2,
+    "artifacts": [
+      {
+        "kind": "exe",
+        "path": "C:\\Users\\htsou\\CascadeProjects\\archive-sentinel\\release\\v0.1.0\\payload\\Archive-Sentinal-Setup-0.1.0.exe",
+        "sha256": "481e93b0b82bb1c579df6833dc5a1b4e5af9e956738ee2a427a0a490877adb9d"
+      },
+      {
+        "kind": "exe",
+        "path": "C:\\Users\\htsou\\CascadeProjects\\archive-sentinel\\release\\v0.1.0\\payload\\Archive-Sentinal-0.1.0-portable.exe",
+        "sha256": "313454693079d6495737782e9b8d3ec34ee44013e7ed2d37dbcfc84f7c7114a8"
+      },
+      {
+        "kind": "exe",
+        "path": "D:\\Home Projects\\Sentinal-Systems-website\\visentrix-app\\public\\downloads\\Archive-Sentinal-Setup-0.1.0.exe",
+        "sha256": "481e93b0b82bb1c579df6833dc5a1b4e5af9e956738ee2a427a0a490877adb9d"
+      },
+      {
+        "kind": "exe",
+        "path": "D:\\Home Projects\\Sentinal-Systems-website\\visentrix-app\\public\\downloads\\Archive-Sentinal-0.1.0-portable.exe",
+        "sha256": "313454693079d6495737782e9b8d3ec34ee44013e7ed2d37dbcfc84f7c7114a8"
+      },
+      {
+        "kind": "manifest",
+        "path": "C:\\Users\\htsou\\CascadeProjects\\archive-sentinel\\release\\v0.1.0\\payload\\MANIFEST.sha256",
+        "sha256": null
+      },
+      {
+        "kind": "web-bundle",
+        "path": "C:\\Users\\htsou\\CascadeProjects\\archive-sentinel\\web\\dist-archive-web",
+        "sha256": null
+      }
+    ],
+    "next_gate": "P3: entity graph + AI correlation + multi-source reconstruction (north-star spec). v0.2 polish candidates: code-signing cert (SmartScreen), app icon, electron-vite major bump for 3 dev-only audit advisories.",
+    "doctrine_notes": [
+      "Full spec = north star; build order is companion-first (Phase 1: Wayback search, snapshot viewer, timeline, diff engine, evidence export).",
+      "P3 remainder (entity graph, AI correlation, multi-source reconstruction) is the long arc — release gate is packaging + docs, not feature-complete.",
+      "Public archival APIs only — no auth scraping or ToS-grey endpoints.",
+      "Every finding evidence-labelled: recovered vs inferred + source count + confidence — suspicion not verdict (NameGuard/Veritas contract).",
+      "Simplified stack: OSINT workstation skeleton (Electron + Node services + renderer), not the spec's ASP.NET/Postgres/ElasticSearch — add infra only when scale demands.",
+      "Risk framing (operator, 2026-12-02): reuses existing estate patterns — evidence collection, source attribution, confidence scoring, investigation workflows, offline-first operation, case-based research, public-source OSINT ingestion. Low-risk extension of existing capability, not greenfield.",
+      "Primary technical challenge: source integration + timeline normalization across heterogeneous archival providers — aligns with existing estate architecture and ops experience.",
+      "Architecture decision (operator, 2026-12-02): aggregate providers from day one — HistoricalProvider interface, Promise.allSettled fan-out (partial results on failure, never dead search), normalised TimelineEvent/EvidenceItem/ArchiveCapture output, Sources Consulted report as investigative context. Layers stay separate: Collection → Normalization → Correlation → Presentation (NameGuard pattern). New provider = adapter + contract mapping only.",
+      "Progress (2026-12-04): spike → r-d, maturity 2. Shipped in <48h: 4 providers (Wayback CDX+Availability, Archive.org, Common Crawl, YouTube oEmbed/Invidious), provider-family rate limiting + Retry-After, 24h disk cache, canonical-target dedupe, query compiler (heuristic + optional local Qwen via Ollama, AI-labelled), structured search + date ranges, interpretation panel, evidence export (JSON/MD), search history, summary strip, sandboxed Wayback if_ preview pane, investigation cases, entity summaries, portable CSS-var theming (THEME.md = Sentinel Design Runtime contract for estate retrofit). Verified live: bbc.com 3863 events; example.com stress-tested fallback path. P2 complete (2026-12-04): YouTube alias resolution (@handle↔/channel/UC↔legacy merged timeline), multi-capture compare tray with line-level snapshot diff (entity-decoded, block-aware), entity summaries, investigation cases. Release prep: README rewritten for community, electron-builder 26.18.0 wired (NSIS + portable x64), npm audit = 3 dev-only vite/esbuild advisories (documented, no runtime exposure). Webservable staged per estate model (2026-12-04): vite.web.config.ts → web/dist-archive-web committed bundle; browser archiveApi reuses provider layer via extracted merge.ts + endpoints.ts origin map; Wayback proxied through archive-proxy.mjs (127.0.0.1:8790, /cdx/+/web/ allowlist) behind nginx /api/archive/; deploy via archive-sentinel-deploy.timer 5-min git pull from bare remote; verified live sentinal-systems.uk/archive/ + CDX through proxy. v0.1.0 GitHub release exists but predates doctrine seal — reseal pending.",
+      "SEALED RELEASE + FULL DEPLOY (2026-12-05): doctrine pipeline tools/release.ps1 — electron-vite build -> dual obfuscate (main identifiers / renderer strings) -> packaged cold-launch smoke -> MANIFEST.sha256 + SEAL.txt + VERIFY.ps1 (PASS). Sealed exes replaced unsealed GH release assets via API. Live surfaces verified: /product-5 (website dist, sha256-verified downloads), /archive/ web app + /api/archive/ Wayback proxy (archive-proxy.service :8790, nginx restored after brief 404 window). Runbook: archive-sentinel/docs/VPS-DEPLOY.md. Ledger: ledger/2026-11-27-archive-sentinal-v010-deploy.md. Registry promoted proposed -> products, state=released maturity 3.",
+      "Provider endpoints (public archival APIs, no auth): web.archive.org, archive.org, index.commoncrawl.org, youtube oEmbed + Invidious instances (opt-in env), localhost:11434 Ollama (opt-in). Recorded here not in claims.endpoints — doctrine allowlist is localhost-only."
+    ],
+    "parent": null
+  }
 ]
