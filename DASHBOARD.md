@@ -1,13 +1,13 @@
 # SENTINAL SYSTEMS UK — Ops Dashboard
 
-_generated: 2026-11-05T16:53:31Z · 132 entities · 0 violations · 0 unverifiable_
+_generated: 2026-12-04T08:09:53Z · 137 entities · 0 violations · 0 unverifiable_
 
 ## PRODUCT
 
 | Entity | State | Maturity | Ver | Next gate | Doctrine |
 |---|---|---|---|---|---|
 | RTX Audio Visualizer | released | ★★★ | 1.1.0 | Flagship adjudication (modes 72-79 + OK batch); generative showcase pass; hea... | ok |
-| Semi to Stage | released | ★★ | 0.2.0 | verify live at domain + iterate v0.3 | ok |
+| Semi to Stage | released | ★★ | 0.2.0 | v0.3 iteration — XR horizon, live telemetry, venue-spec ingestion lanes | ok |
 | OSINT Sentinal Workstation | product | ★★★ | — | Keep canonical contract healthy; port budget/residency lessons back from prod... | ok |
 | NameGuard | product | ★★★ | — | Record shipped version + release evidence (tag/asset) so the release claim is... | ok |
 | Sentinal Systems website | product | ★★★ | — | Record deploy target (VPS path/service) as evidence; note auto-propagation co... | ok |
@@ -173,32 +173,19 @@ _generated: 2026-11-05T16:53:31Z · 132 entities · 0 violations · 0 unverifiab
 12. **sonos-bridge** — POC: WASAPI loopback -> PCM HTTP stream -> AVTransport trigger to one Sonos zone (SCOPE.md written) _[done]_
 12. **sentinal-hall** — POC: Electron + WebGPU spectrum rendered off /live.wav or ResonateX bridge feed — Deck mode first (SCOPE.md written) — SHIPPED: Deck+Hall+browser lane live (SCOPE.md verified) _[done]_
 13. **homelab-stack** — Admission gate — supervised validation of network-mutating class, single working entry point (portal + rest_api fixes), untrack 8.1GB LFS junk, README reconcile; then adjudicate 14 member dirs vs canonical repo _[open]_
+14. **archive-sentinel** — Scaffold on workstation skeleton + Time Machine Search slice 1: domain/URL → Wayback CDX timeline; then Availability + SPN probe (SCOPE.md written) _[open]_
 
 ## FINDINGS
 
-- **NOTE** `ai-portal` [local-path-exists]: working tree dirty (4 change(s))
 - **NOTE** `iamtheone` [local-path-exists]: working tree dirty (2 change(s))
+- **NOTE** `audiovisualizer-d` [local-path-exists]: working tree dirty (3 change(s))
 - **NOTE** `homelab-stack` [local-path-exists]: working tree dirty (24 change(s))
-- **NOTE** `securestream` [local-path-exists]: working tree dirty (1 change(s))
-- **NOTE** `diydropbox` [local-path-exists]: working tree dirty (7 change(s))
-- **NOTE** `hl-vr-launcher-mk2` [local-path-exists]: working tree dirty (10 change(s))
+- **NOTE** `world-war-legion` [local-path-exists]: working tree dirty (1 change(s))
 - **NOTE** `hl-dx11` [local-path-exists]: working tree dirty (135 change(s))
-- **NOTE** `hl-diy` [local-path-exists]: working tree dirty (44 change(s))
-- **NOTE** `codesurfer-mobileide` [local-path-exists]: working tree dirty (42 change(s))
-- **NOTE** `codesurfer-mobile` [local-path-exists]: working tree dirty (230 change(s))
-- **NOTE** `weather-radar` [local-path-exists]: working tree dirty (3 change(s))
-- **NOTE** `climate-tracker` [local-path-exists]: working tree dirty (14 change(s))
-- **NOTE** `fractal-canvas` [local-path-exists]: working tree dirty (5 change(s))
-- **NOTE** `rtx-audio-visualizer` [local-path-exists]: working tree dirty (2 change(s))
-- **NOTE** `resonatex` [local-path-exists]: working tree dirty (1 change(s))
-- **NOTE** `hyperforge` [local-path-exists]: working tree dirty (7 change(s))
-- **NOTE** `sentinal-sound` [local-path-exists]: working tree dirty (2 change(s))
-- **NOTE** `sentinal-hall` [local-path-exists]: working tree dirty (4 change(s))
-- **NOTE** `semi-to-stage` [local-path-exists]: working tree dirty (1 change(s))
 
 ## LEDGER (latest)
 
-- [2026-10-27-sentinal-hall-web-launch](ledger/2026-10-27-sentinal-hall-web-launch.md)
-- [2026-10-27-ops-web-auto-update-proven](ledger/2026-10-27-ops-web-auto-update-proven.md)
-- [2026-10-21-sonosbridge-group-model-and-session-fixes](ledger/2026-10-21-sonosbridge-group-model-and-session-fixes.md)
+- [2026-11-27-media-page-and-media-content-dir](ledger/2026-11-27-media-page-and-media-content-dir.md)
+- [2026-11-27-estate-vcs-coverage-and-drift-metric](ledger/2026-11-27-estate-vcs-coverage-and-drift-metric.md)
+- [2026-11-27-discord-digest-security-pass-and-unledgered-infra](ledger/2026-11-27-discord-digest-security-pass-and-unledgered-infra.md)
 
