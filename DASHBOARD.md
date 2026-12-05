@@ -1,6 +1,6 @@
 ﻿# SENTINAL SYSTEMS UK — Ops Dashboard
 
-_generated: 2026-12-04T22:26:50Z · 137 entities · 0 violations · 0 unverifiable_
+_generated: 2026-12-05T17:13:24Z · 138 entities · 0 violations · 1 unverifiable_
 
 ## PRODUCT
 
@@ -183,10 +183,11 @@ _generated: 2026-12-04T22:26:50Z · 137 entities · 0 violations · 0 unverifiab
 - **NOTE** `homelab-stack` [local-path-exists]: working tree dirty (24 change(s))
 - **NOTE** `world-war-legion` [local-path-exists]: working tree dirty (1 change(s))
 - **NOTE** `hl-dx11` [local-path-exists]: working tree dirty (135 change(s))
+- **UNVERIFIABLE** `sentinal-copilot` [local-path-exists]: local_path not found: C:UsershtsouCascadeProjectssentinal-copilot
 
 ## LEDGER (latest)
 
+- [2026-12-04-archive-sentinal-v010-deploy](ledger/2026-12-04-archive-sentinal-v010-deploy.md)
 - [2026-11-27-media-page-and-media-content-dir](ledger/2026-11-27-media-page-and-media-content-dir.md)
 - [2026-11-27-estate-vcs-coverage-and-drift-metric](ledger/2026-11-27-estate-vcs-coverage-and-drift-metric.md)
-- [2026-11-27-discord-digest-security-pass-and-unledgered-infra](ledger/2026-11-27-discord-digest-security-pass-and-unledgered-infra.md)
 

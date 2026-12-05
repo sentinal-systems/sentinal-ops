@@ -218,5 +218,40 @@
     "priority": 2,
     "public": false,
     "next_gate": "research: DIBNAH-METHODS doc + physics model sketch (stress vectors on timber props + mortar joints)"
+  },
+  {
+    "id": "sentinal-copilot",
+    "name": "Sentinal Copilot",
+    "lane": "r-d",
+    "cluster": null,
+    "state": "spike",
+    "maturity": 1,
+    "summary": "In-house operator copilot — deterministic tool router + estate file index over local Ollama models (offline-first, contract-over-code). Jarvis-derived architecture, built in-house per project brief: manifest tool bus (T0/T1/T2 + airgap), qwen2.5:3b router / qwen2.5-coder:7b worker on RTX 5060 8GB, SQLite audit+approvals+FTS5 estate catalog, single-page HUD. Companion layer to Atlas + Ops.",
+    "local_path": "C:UsershtsouCascadeProjectssentinal-copilot",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
+    },
+    "contracts_out": [
+      "TOOL-MANIFEST"
+    ],
+    "contracts_in": [],
+    "claims": {
+      "telemetry": "none",
+      "endpoints": [
+        "localhost:8890",
+        "localhost:11434 (Ollama)"
+      ]
+    },
+    "version": "0.1.0",
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "parent": null,
+    "next_gate": "Foundation proven (M0-M2). Next: real tool coverage (archive-sentinel search seam, ops digest triggers), worker-tier synthesis on multi-file outputs, then adjudicate hl-orchestrator/hl-llm placeholders vs this canonical build.",
+    "doctrine_notes": [
+      "Spike 2026-12-05: M0-M2 built to brief — manifests/tools/*.json + Ajv fail-closed validation, 3-hop cap, T1 approval queue, airgap toggle, mtime-incremental estate FTS5 indexer, HUD at /. Verified: copilot.status + ops.status dispatch loops return real answers; 8 offline unit tests pass. Non-goals honoured: no Qdrant/n8n/WebUI/voice/multi-node. qwen2.5:3b needed narration-guard + degenerate-final detection — worker fallback on bad JSON. Indexer+server share SQLite via busy_timeout."
+    ]
   }
 ]
