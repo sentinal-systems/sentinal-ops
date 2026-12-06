@@ -122,7 +122,14 @@ foreach ($f in $props) {
     switch ($a.type) {
       'add-entity' {
         $file = Join-Path $RepoRoot 'registry\proposed.json'
-        $arr = @(); if (Test-Path $file) { $arr = @(Get-Content $file -Raw -Encoding UTF8 | ConvertFrom-Json) }
+        $arr = @()
+        if (Test-Path $file) {
+          # NOTE: do NOT wrap the pipeline in @() — ConvertFrom-Json emits a
+          # JSON array as a single object, so @() nests it (value/Count
+          # corruption on re-serialize). Assign the parsed value directly.
+          $parsed = Get-Content $file -Raw -Encoding UTF8 | ConvertFrom-Json
+          if ($null -ne $parsed) { $arr = @($parsed) }
+        }
         $arr += $a.entity
         $arr | ConvertTo-Json -Depth 8 | Set-Content $file -Encoding UTF8
         $entities[$a.entity.id] = @{ file=$file; index=$arr.Count-1; obj=$a.entity; arr=$arr }
