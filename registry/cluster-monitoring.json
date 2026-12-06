@@ -1,4 +1,4 @@
-[
+﻿[
     {
         "id":  "weather-radar",
         "name":  "WeatherRadar V3",
@@ -32,7 +32,7 @@
                       ],
         "next_gate":  "Anchor of the consolidation plan — fold the sibling dashboards behind this hub rather than fork more.",
         "doctrine_notes":  [
-
+                               "Remote-only GitHub repo harrythebear18-lab/WeatherRadarV3 (public, last push 2026-11-27) found by sentinal-copilot scan; name strongly suggests this entity — declare repos.dev/public to link the remote."
                            ],
         "parent":  null
     },

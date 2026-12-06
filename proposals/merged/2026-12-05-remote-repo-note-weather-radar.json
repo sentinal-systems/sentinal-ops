@@ -1,0 +1,12 @@
+{
+  "proposer": "agent:devin",
+  "date": "2026-12-05",
+  "target": "weather-radar",
+  "rationale": "sentinal-copilot estate scan: remote GitHub repo has no registry link — suggest entity association for operator review",
+  "actions": [
+    {
+      "type": "add-note",
+      "value": "Remote-only GitHub repo harrythebear18-lab/WeatherRadarV3 (public, last push 2026-11-27) found by sentinal-copilot scan; name strongly suggests this entity — declare repos.dev/public to link the remote."
+    }
+  ]
+}

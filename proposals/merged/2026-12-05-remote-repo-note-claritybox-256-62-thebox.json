@@ -1,0 +1,12 @@
+{
+  "proposer": "agent:devin",
+  "date": "2026-12-05",
+  "target": "claritybox-256-62-thebox",
+  "rationale": "sentinal-copilot estate scan: remote GitHub repo has no registry link — suggest entity association for operator review",
+  "actions": [
+    {
+      "type": "add-note",
+      "value": "Remote-only GitHub repo harrythebear18-lab/256-62-TheBox (private, last push 2026-02-12) found by sentinal-copilot scan; name matches this ClarityBox sibling tree — declare repos.dev to link."
+    }
+  ]
+}

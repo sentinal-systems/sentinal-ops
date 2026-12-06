@@ -1,4 +1,4 @@
-[
+﻿[
     {
         "id":  "showcontrol-engine",
         "name":  "ShowControl Engine",
@@ -293,7 +293,7 @@
                       ],
         "next_gate":  "none",
         "doctrine_notes":  [
-
+                               "Remote-only GitHub repo harrythebear18-lab/256-62-TheBox (private, last push 2026-02-12) found by sentinal-copilot scan; name matches this ClarityBox sibling tree — declare repos.dev to link."
                            ]
     }
 ]

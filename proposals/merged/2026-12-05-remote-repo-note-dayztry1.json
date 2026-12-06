@@ -1,0 +1,12 @@
+{
+  "proposer": "agent:devin",
+  "date": "2026-12-05",
+  "target": "dayztry1",
+  "rationale": "sentinal-copilot estate scan: remote GitHub repo has no registry link — suggest entity association for operator review",
+  "actions": [
+    {
+      "type": "add-note",
+      "value": "Remote-only GitHub repo sentinal-systems/DAYZ-SM (private, last push 2026-04-29) found by sentinal-copilot scan; possibly related (SM may mean server-manager vs this single-player tooling) — operator to confirm before linking."
+    }
+  ]
+}

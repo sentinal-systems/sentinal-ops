@@ -1,0 +1,12 @@
+{
+  "proposer": "agent:devin",
+  "date": "2026-12-05",
+  "target": "hl-dx11",
+  "rationale": "sentinal-copilot estate scan: remote GitHub repo has no registry link — suggest entity association for operator review",
+  "actions": [
+    {
+      "type": "add-note",
+      "value": "Remote-only GitHub repo harrythebear18-lab/dx11-HomeLab- (private, last push 2026-05-13) found by sentinal-copilot scan; name matches this homelab dx11 entity — declare repos.dev to link."
+    }
+  ]
+}

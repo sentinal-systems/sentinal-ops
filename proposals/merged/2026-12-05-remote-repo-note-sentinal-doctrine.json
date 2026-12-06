@@ -1,0 +1,12 @@
+{
+  "proposer": "agent:devin",
+  "date": "2026-12-05",
+  "target": "sentinal-doctrine",
+  "rationale": "sentinal-copilot estate scan: remote GitHub repo has no registry link — suggest entity association for operator review",
+  "actions": [
+    {
+      "type": "add-note",
+      "value": "Remote-only GitHub repo sentinal-systems/Sentinal-Systems-BIBLE (public, last push 2026-11-27) found by sentinal-copilot scan; name matches the BIBLE canon this entity owns — declare repos.public to link."
+    }
+  ]
+}

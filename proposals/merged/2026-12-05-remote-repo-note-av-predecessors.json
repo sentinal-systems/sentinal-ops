@@ -1,0 +1,12 @@
+{
+  "proposer": "agent:devin",
+  "date": "2026-12-05",
+  "target": "av-predecessors",
+  "rationale": "sentinal-copilot estate scan: remote GitHub repo has no registry link — suggest entity association for operator review",
+  "actions": [
+    {
+      "type": "add-note",
+      "value": "Remote-only GitHub repo harrythebear18-lab/mdct2 (private, last push 2026-03-11) found by sentinal-copilot scan; likely an audio-DSP predecessor (MDCT lineage) belonging in this bucket — operator to confirm."
+    }
+  ]
+}

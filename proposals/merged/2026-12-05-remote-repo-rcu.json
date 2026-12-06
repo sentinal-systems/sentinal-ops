@@ -1,0 +1,31 @@
+{
+  "proposer": "agent:devin",
+  "date": "2026-12-05",
+  "rationale": "sentinal-copilot github.repos estate scan found remote GitHub repo with no registry entity and no local checkout. Registered as remote-only spike entity; operator triage decides adopt/archive/link.",
+  "actions": [
+    {
+      "type": "add-entity",
+      "entity": {
+        "id": "rcu",
+        "name": "RCU",
+        "lane": "r-d",
+        "cluster": null,
+        "state": "spike",
+        "maturity": 1,
+        "summary": "Remote-only GitHub repo (harrythebear18-lab/RCU, public) — acronym unclear, last push 2026-06. No local checkout; contents unverified. Discovered by sentinal-copilot estate scan 2026-12-05.",
+        "local_path": null,
+        "repos": { "dev": "RCU", "public": null, "sdk": null },
+        "contracts_out": [],
+        "contracts_in": [],
+        "claims": {},
+        "version": null,
+        "releases": [],
+        "priority": 3,
+        "artifacts": [],
+        "next_gate": "Operator triage: identify what RCU stands for, then adopt, archive, or link to an existing entity.",
+        "doctrine_notes": [],
+        "parent": null
+      }
+    }
+  ]
+}

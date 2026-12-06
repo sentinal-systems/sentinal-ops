@@ -1,0 +1,12 @@
+{
+  "proposer": "agent:devin",
+  "date": "2026-12-05",
+  "target": "mct",
+  "rationale": "sentinal-copilot estate scan: remote GitHub repo has no registry link — suggest entity association for operator review",
+  "actions": [
+    {
+      "type": "add-note",
+      "value": "Remote-only GitHub repo sentinal-systems/MineCraftServerManager-Testing + Working-MC-Server-files (private, last push 2026-04-09) found by sentinal-copilot scan; possibly related Minecraft server files — operator to confirm before linking."
+    }
+  ]
+}
