@@ -944,10 +944,10 @@
   "parent": "windsurf-spikes",
   "state": "archived",
   "maturity": 1,
-  "summary": "collective app spike - remote Visentrix/Collectiive",
+  "summary": "offline GTA5 trainer/mod menu spike - quarantined, no estate repos",
   "local_path": "D:\\Home Projects\\I'amTheOne",
   "repos": {
-   "dev": "Collectiive",
+   "dev": null,
    "public": null,
    "sdk": null
   },
