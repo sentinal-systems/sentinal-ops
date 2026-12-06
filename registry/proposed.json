@@ -227,7 +227,7 @@
     "state": "spike",
     "maturity": 1,
     "summary": "In-house operator copilot — deterministic tool router + estate file index over local Ollama models (offline-first, contract-over-code). Jarvis-derived architecture, built in-house per project brief: manifest tool bus (T0/T1/T2 + airgap), qwen2.5:3b router / qwen2.5-coder:7b worker on RTX 5060 8GB, SQLite audit+approvals+FTS5 estate catalog, single-page HUD. Companion layer to Atlas + Ops.",
-    "local_path": "C:UsershtsouCascadeProjectssentinal-copilot",
+    "local_path": "C:\\Users\\htsou\\CascadeProjects\\sentinal-copilot",
     "repos": {
       "dev": null,
       "public": null,
