@@ -1,0 +1,324 @@
+{
+  "proposer": "agent:sentinal-copilot",
+  "date": "2026-12-09",
+  "rationale": "11 GitHub repos found by estate scan with no registry entity (remote-only). Registered as spike entities for operator triage; nothing self-merges.",
+  "actions": [
+    {
+      "type": "add-entity",
+      "entity": {
+        "id": "256-62-thebox",
+        "name": "256-62-TheBox",
+        "lane": "private-rd",
+        "cluster": null,
+        "state": "spike",
+        "maturity": 1,
+        "summary": "Remote-only GitHub repo (harrythebear18-lab/256-62-TheBox, private, last push 2026-02-12) — 256 input to 62 output in the box mixer. No local checkout; contents unverified. Discovered by sentinal-copilot estate scan.",
+        "local_path": null,
+        "repos": {
+          "dev": "256-62-TheBox",
+          "public": null,
+          "sdk": null
+        },
+        "contracts_out": [],
+        "contracts_in": [],
+        "claims": {},
+        "version": null,
+        "releases": [],
+        "priority": 3,
+        "artifacts": [],
+        "next_gate": "Operator triage: adopt, archive, or link to an existing entity.",
+        "doctrine_notes": [],
+        "parent": null,
+        "public": false
+      }
+    },
+    {
+      "type": "add-entity",
+      "entity": {
+        "id": "codesurfer-flutter",
+        "name": "codesurfer-flutter",
+        "lane": "private-rd",
+        "cluster": null,
+        "state": "spike",
+        "maturity": 1,
+        "summary": "Remote-only GitHub repo (harrythebear18-lab/codesurfer-flutter, private, last push 2026-11-27). No local checkout; contents unverified. Discovered by sentinal-copilot estate scan.",
+        "local_path": null,
+        "repos": {
+          "dev": "codesurfer-flutter",
+          "public": null,
+          "sdk": null
+        },
+        "contracts_out": [],
+        "contracts_in": [],
+        "claims": {},
+        "version": null,
+        "releases": [],
+        "priority": 3,
+        "artifacts": [],
+        "next_gate": "Operator triage: adopt, archive, or link to an existing entity.",
+        "doctrine_notes": [],
+        "parent": null,
+        "public": false
+      }
+    },
+    {
+      "type": "add-entity",
+      "entity": {
+        "id": "dx11-homelab",
+        "name": "dx11-HomeLab-",
+        "lane": "private-rd",
+        "cluster": null,
+        "state": "spike",
+        "maturity": 1,
+        "summary": "Remote-only GitHub repo (harrythebear18-lab/dx11-HomeLab-, private, last push 2026-05-13) — dx11 ui. No local checkout; contents unverified. Discovered by sentinal-copilot estate scan.",
+        "local_path": null,
+        "repos": {
+          "dev": "dx11-HomeLab-",
+          "public": null,
+          "sdk": null
+        },
+        "contracts_out": [],
+        "contracts_in": [],
+        "claims": {},
+        "version": null,
+        "releases": [],
+        "priority": 3,
+        "artifacts": [],
+        "next_gate": "Operator triage: adopt, archive, or link to an existing entity.",
+        "doctrine_notes": [],
+        "parent": null,
+        "public": false
+      }
+    },
+    {
+      "type": "add-entity",
+      "entity": {
+        "id": "goingmedeval",
+        "name": "GoingMedeval",
+        "lane": "private-rd",
+        "cluster": null,
+        "state": "spike",
+        "maturity": 1,
+        "summary": "Remote-only GitHub repo (harrythebear18-lab/GoingMedeval, private, last push 2026-11-03) — mega colonies . No local checkout; contents unverified. Discovered by sentinal-copilot estate scan.",
+        "local_path": null,
+        "repos": {
+          "dev": "GoingMedeval",
+          "public": null,
+          "sdk": null
+        },
+        "contracts_out": [],
+        "contracts_in": [],
+        "claims": {},
+        "version": null,
+        "releases": [],
+        "priority": 3,
+        "artifacts": [],
+        "next_gate": "Operator triage: adopt, archive, or link to an existing entity.",
+        "doctrine_notes": [],
+        "parent": null,
+        "public": false
+      }
+    },
+    {
+      "type": "add-entity",
+      "entity": {
+        "id": "mdct2",
+        "name": "mdct2",
+        "lane": "private-rd",
+        "cluster": null,
+        "state": "spike",
+        "maturity": 1,
+        "summary": "Remote-only GitHub repo (harrythebear18-lab/mdct2, private, last push 2026-03-11). No local checkout; contents unverified. Discovered by sentinal-copilot estate scan.",
+        "local_path": null,
+        "repos": {
+          "dev": "mdct2",
+          "public": null,
+          "sdk": null
+        },
+        "contracts_out": [],
+        "contracts_in": [],
+        "claims": {},
+        "version": null,
+        "releases": [],
+        "priority": 3,
+        "artifacts": [],
+        "next_gate": "Operator triage: adopt, archive, or link to an existing entity.",
+        "doctrine_notes": [],
+        "parent": null,
+        "public": false
+      }
+    },
+    {
+      "type": "add-entity",
+      "entity": {
+        "id": "weatherradarv3",
+        "name": "WeatherRadarV3",
+        "lane": "r-d",
+        "cluster": null,
+        "state": "spike",
+        "maturity": 1,
+        "summary": "Remote-only GitHub repo (harrythebear18-lab/WeatherRadarV3, public, last push 2026-11-27). No local checkout; contents unverified. Discovered by sentinal-copilot estate scan.",
+        "local_path": null,
+        "repos": {
+          "dev": "WeatherRadarV3",
+          "public": null,
+          "sdk": null
+        },
+        "contracts_out": [],
+        "contracts_in": [],
+        "claims": {},
+        "version": null,
+        "releases": [],
+        "priority": 3,
+        "artifacts": [],
+        "next_gate": "Operator triage: adopt, archive, or link to an existing entity.",
+        "doctrine_notes": [],
+        "parent": null
+      }
+    },
+    {
+      "type": "add-entity",
+      "entity": {
+        "id": "minecraftservermanager-testing",
+        "name": "MineCraftServerManager-Testing",
+        "lane": "private-rd",
+        "cluster": null,
+        "state": "spike",
+        "maturity": 1,
+        "summary": "Remote-only GitHub repo (sentinal-systems/MineCraftServerManager-Testing, private, last push 2026-04-08) — test distro for minecraft server manager suite. No local checkout; contents unverified. Discovered by sentinal-copilot estate scan.",
+        "local_path": null,
+        "repos": {
+          "dev": "MineCraftServerManager-Testing",
+          "public": null,
+          "sdk": null
+        },
+        "contracts_out": [],
+        "contracts_in": [],
+        "claims": {},
+        "version": null,
+        "releases": [],
+        "priority": 3,
+        "artifacts": [],
+        "next_gate": "Operator triage: adopt, archive, or link to an existing entity.",
+        "doctrine_notes": [],
+        "parent": null,
+        "public": false
+      }
+    },
+    {
+      "type": "add-entity",
+      "entity": {
+        "id": "working-mc-server-files",
+        "name": "Working-MC-Server-files",
+        "lane": "private-rd",
+        "cluster": null,
+        "state": "spike",
+        "maturity": 1,
+        "summary": "Remote-only GitHub repo (sentinal-systems/Working-MC-Server-files, private, last push 2026-04-09) — Mods are currently Perfect world post production. No local checkout; contents unverified. Discovered by sentinal-copilot estate scan.",
+        "local_path": null,
+        "repos": {
+          "dev": "Working-MC-Server-files",
+          "public": null,
+          "sdk": null
+        },
+        "contracts_out": [],
+        "contracts_in": [],
+        "claims": {},
+        "version": null,
+        "releases": [],
+        "priority": 3,
+        "artifacts": [],
+        "next_gate": "Operator triage: adopt, archive, or link to an existing entity.",
+        "doctrine_notes": [],
+        "parent": null,
+        "public": false
+      }
+    },
+    {
+      "type": "add-entity",
+      "entity": {
+        "id": "dayz-sm",
+        "name": "DAYZ-SM",
+        "lane": "private-rd",
+        "cluster": null,
+        "state": "spike",
+        "maturity": 1,
+        "summary": "Remote-only GitHub repo (sentinal-systems/DAYZ-SM, private, last push 2026-04-29) — A New Game Engine . No local checkout; contents unverified. Discovered by sentinal-copilot estate scan.",
+        "local_path": null,
+        "repos": {
+          "dev": "DAYZ-SM",
+          "public": null,
+          "sdk": null
+        },
+        "contracts_out": [],
+        "contracts_in": [],
+        "claims": {},
+        "version": null,
+        "releases": [],
+        "priority": 3,
+        "artifacts": [],
+        "next_gate": "Operator triage: adopt, archive, or link to an existing entity.",
+        "doctrine_notes": [],
+        "parent": null,
+        "public": false
+      }
+    },
+    {
+      "type": "add-entity",
+      "entity": {
+        "id": "sentinal-system-website",
+        "name": "Sentinal-System-WEBSITE-",
+        "lane": "private-rd",
+        "cluster": null,
+        "state": "spike",
+        "maturity": 1,
+        "summary": "Remote-only GitHub repo (sentinal-systems/Sentinal-System-WEBSITE-, private, last push 2026-09-12) — 2026 ready to deploy site, . No local checkout; contents unverified. Discovered by sentinal-copilot estate scan.",
+        "local_path": null,
+        "repos": {
+          "dev": "Sentinal-System-WEBSITE-",
+          "public": null,
+          "sdk": null
+        },
+        "contracts_out": [],
+        "contracts_in": [],
+        "claims": {},
+        "version": null,
+        "releases": [],
+        "priority": 3,
+        "artifacts": [],
+        "next_gate": "Operator triage: adopt, archive, or link to an existing entity.",
+        "doctrine_notes": [],
+        "parent": null,
+        "public": false
+      }
+    },
+    {
+      "type": "add-entity",
+      "entity": {
+        "id": "sentinal-systems-bible",
+        "name": "Sentinal-Systems-BIBLE",
+        "lane": "r-d",
+        "cluster": null,
+        "state": "spike",
+        "maturity": 1,
+        "summary": "Remote-only GitHub repo (sentinal-systems/Sentinal-Systems-BIBLE, public, last push 2026-11-27) — FUTUERE BUILD RULES TO FOLLOW PLEASE SIRS . No local checkout; contents unverified. Discovered by sentinal-copilot estate scan.",
+        "local_path": null,
+        "repos": {
+          "dev": "Sentinal-Systems-BIBLE",
+          "public": null,
+          "sdk": null
+        },
+        "contracts_out": [],
+        "contracts_in": [],
+        "claims": {},
+        "version": null,
+        "releases": [],
+        "priority": 3,
+        "artifacts": [],
+        "next_gate": "Operator triage: adopt, archive, or link to an existing entity.",
+        "doctrine_notes": [],
+        "parent": null
+      }
+    }
+  ]
+}

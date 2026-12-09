@@ -1,0 +1,231 @@
+{
+  "proposer": "agent:sentinal-copilot",
+  "date": "2026-12-09",
+  "rationale": "8 local directories in estate roots are third-party/tooling checkouts (JUCE, OpenXR-SDK, cmake, etc.) with indexed files but no registry entity. Registered as infra-lane entities for operator triage; noise dirs excluded per operator ignore list.",
+  "actions": [
+    {
+      "type": "add-entity",
+      "entity": {
+        "id": "cmake-4-3-0-rc1",
+        "name": "cmake-4-3-0-rc1",
+        "lane": "infra",
+        "cluster": null,
+        "state": "spike",
+        "maturity": 1,
+        "summary": "Unregistered local project directory (D:\\Home Projects\\cmake-4.3.0-rc1) — 29,033 indexed files, third-party/tooling checkout, no registry entity. Discovered by sentinal-copilot estate scan; contents unverified.",
+        "local_path": "D:\\Home Projects\\cmake-4.3.0-rc1",
+        "repos": {
+          "dev": null,
+          "public": null,
+          "sdk": null
+        },
+        "contracts_out": [],
+        "contracts_in": [],
+        "claims": {},
+        "version": null,
+        "releases": [],
+        "priority": 3,
+        "artifacts": [],
+        "next_gate": "Operator triage: adopt as entity, merge into existing, or ignore (proposal can be left unmerged).",
+        "doctrine_notes": [],
+        "parent": null
+      }
+    },
+    {
+      "type": "add-entity",
+      "entity": {
+        "id": "cmake-4-3-0-rc1-windows-x86-64",
+        "name": "cmake-4-3-0-rc1-windows-x86-64",
+        "lane": "infra",
+        "cluster": null,
+        "state": "spike",
+        "maturity": 1,
+        "summary": "Unregistered local project directory (D:\\Home Projects\\cmake-4.3.0-rc1-windows-x86_64) — 8,579 indexed files, third-party/tooling checkout, no registry entity. Discovered by sentinal-copilot estate scan; contents unverified.",
+        "local_path": "D:\\Home Projects\\cmake-4.3.0-rc1-windows-x86_64",
+        "repos": {
+          "dev": null,
+          "public": null,
+          "sdk": null
+        },
+        "contracts_out": [],
+        "contracts_in": [],
+        "claims": {},
+        "version": null,
+        "releases": [],
+        "priority": 3,
+        "artifacts": [],
+        "next_gate": "Operator triage: adopt as entity, merge into existing, or ignore (proposal can be left unmerged).",
+        "doctrine_notes": [],
+        "parent": null
+      }
+    },
+    {
+      "type": "add-entity",
+      "entity": {
+        "id": "intro-to-dx12-master",
+        "name": "intro-to-dx12-master",
+        "lane": "infra",
+        "cluster": null,
+        "state": "spike",
+        "maturity": 1,
+        "summary": "Unregistered local project directory (D:\\Home Projects\\intro-to-dx12-master) — 413 indexed files, third-party/tooling checkout, no registry entity. Discovered by sentinal-copilot estate scan; contents unverified.",
+        "local_path": "D:\\Home Projects\\intro-to-dx12-master",
+        "repos": {
+          "dev": null,
+          "public": null,
+          "sdk": null
+        },
+        "contracts_out": [],
+        "contracts_in": [],
+        "claims": {},
+        "version": null,
+        "releases": [],
+        "priority": 3,
+        "artifacts": [],
+        "next_gate": "Operator triage: adopt as entity, merge into existing, or ignore (proposal can be left unmerged).",
+        "doctrine_notes": [],
+        "parent": null
+      }
+    },
+    {
+      "type": "add-entity",
+      "entity": {
+        "id": "irnightvision",
+        "name": "irnightvision",
+        "lane": "infra",
+        "cluster": null,
+        "state": "spike",
+        "maturity": 1,
+        "summary": "Unregistered local project directory (D:\\Home Projects\\irnightvision) — 53,109 indexed files, third-party/tooling checkout, no registry entity. Discovered by sentinal-copilot estate scan; contents unverified.",
+        "local_path": "D:\\Home Projects\\irnightvision",
+        "repos": {
+          "dev": null,
+          "public": null,
+          "sdk": null
+        },
+        "contracts_out": [],
+        "contracts_in": [],
+        "claims": {},
+        "version": null,
+        "releases": [],
+        "priority": 3,
+        "artifacts": [],
+        "next_gate": "Operator triage: adopt as entity, merge into existing, or ignore (proposal can be left unmerged).",
+        "doctrine_notes": [],
+        "parent": null
+      }
+    },
+    {
+      "type": "add-entity",
+      "entity": {
+        "id": "juce",
+        "name": "juce",
+        "lane": "infra",
+        "cluster": null,
+        "state": "spike",
+        "maturity": 1,
+        "summary": "Unregistered local project directory (D:\\Home Projects\\JUCE) — 7,688 indexed files, third-party/tooling checkout, no registry entity. Discovered by sentinal-copilot estate scan; contents unverified.",
+        "local_path": "D:\\Home Projects\\JUCE",
+        "repos": {
+          "dev": null,
+          "public": null,
+          "sdk": null
+        },
+        "contracts_out": [],
+        "contracts_in": [],
+        "claims": {},
+        "version": null,
+        "releases": [],
+        "priority": 3,
+        "artifacts": [],
+        "next_gate": "Operator triage: adopt as entity, merge into existing, or ignore (proposal can be left unmerged).",
+        "doctrine_notes": [],
+        "parent": null
+      }
+    },
+    {
+      "type": "add-entity",
+      "entity": {
+        "id": "minhook-detours-main",
+        "name": "minhook-detours-main",
+        "lane": "infra",
+        "cluster": null,
+        "state": "spike",
+        "maturity": 1,
+        "summary": "Unregistered local project directory (D:\\Home Projects\\minhook-detours-main) — 70 indexed files, third-party/tooling checkout, no registry entity. Discovered by sentinal-copilot estate scan; contents unverified.",
+        "local_path": "D:\\Home Projects\\minhook-detours-main",
+        "repos": {
+          "dev": null,
+          "public": null,
+          "sdk": null
+        },
+        "contracts_out": [],
+        "contracts_in": [],
+        "claims": {},
+        "version": null,
+        "releases": [],
+        "priority": 3,
+        "artifacts": [],
+        "next_gate": "Operator triage: adopt as entity, merge into existing, or ignore (proposal can be left unmerged).",
+        "doctrine_notes": [],
+        "parent": null
+      }
+    },
+    {
+      "type": "add-entity",
+      "entity": {
+        "id": "openxr-sdk-main",
+        "name": "openxr-sdk-main",
+        "lane": "infra",
+        "cluster": null,
+        "state": "spike",
+        "maturity": 1,
+        "summary": "Unregistered local project directory (D:\\Home Projects\\OpenXR-SDK-main) — 431 indexed files, third-party/tooling checkout, no registry entity. Discovered by sentinal-copilot estate scan; contents unverified.",
+        "local_path": "D:\\Home Projects\\OpenXR-SDK-main",
+        "repos": {
+          "dev": null,
+          "public": null,
+          "sdk": null
+        },
+        "contracts_out": [],
+        "contracts_in": [],
+        "claims": {},
+        "version": null,
+        "releases": [],
+        "priority": 3,
+        "artifacts": [],
+        "next_gate": "Operator triage: adopt as entity, merge into existing, or ignore (proposal can be left unmerged).",
+        "doctrine_notes": [],
+        "parent": null
+      }
+    },
+    {
+      "type": "add-entity",
+      "entity": {
+        "id": "tax-sniffer-main",
+        "name": "tax-sniffer-main",
+        "lane": "infra",
+        "cluster": null,
+        "state": "spike",
+        "maturity": 1,
+        "summary": "Unregistered local project directory (D:\\Home Projects\\tax-sniffer-main) — 22 indexed files, third-party/tooling checkout, no registry entity. Discovered by sentinal-copilot estate scan; contents unverified.",
+        "local_path": "D:\\Home Projects\\tax-sniffer-main",
+        "repos": {
+          "dev": null,
+          "public": null,
+          "sdk": null
+        },
+        "contracts_out": [],
+        "contracts_in": [],
+        "claims": {},
+        "version": null,
+        "releases": [],
+        "priority": 3,
+        "artifacts": [],
+        "next_gate": "Operator triage: adopt as entity, merge into existing, or ignore (proposal can be left unmerged).",
+        "doctrine_notes": [],
+        "parent": null
+      }
+    }
+  ]
+}
