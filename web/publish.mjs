@@ -66,11 +66,18 @@ function collectMirror() {
       }
     }
   }
-  entries.sort((a, b) => String(a.ts).localeCompare(String(b.ts)));
+  // dedupe by content — approval-resolve races used to append identical
+  // events with distinct ids; keep first occurrence per author|kind|summary
+  const seen = new Set();
+  const deduped = entries.filter(e => {
+    const k = `${e.author}|${e.kind}|${e.summary}`;
+    return seen.has(k) ? false : (seen.add(k), true);
+  });
+  deduped.sort((a, b) => String(a.ts).localeCompare(String(b.ts)));
   return {
     findings: loadJson(join(OPS_REPO, 'mirror', 'findings.json'), null),
     usage: loadJson(join(OPS_REPO, 'mirror', 'usage.json'), null),
-    journal: { count: entries.length, entries: entries.slice(-600) },
+    journal: { count: deduped.length, entries: deduped.slice(-600) },
   };
 }
 

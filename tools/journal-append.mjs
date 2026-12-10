@@ -17,7 +17,7 @@ for (let i = 2; i < process.argv.length; i += 2) args[process.argv[i].replace(/^
 
 const author = String(args.author || '')
 const kind = String(args.kind || '')
-const summary = String(args.summary || '')
+const summary = String(args.summary || '').replace(/\\n/g, ' ').replace(/\s+/g, ' ').trim()
 if (!['harry', 'devin', 'copilot'].includes(author)) { console.error('author must be harry|devin|copilot'); process.exit(2) }
 if (!['handoff', 'decision', 'note', 'event'].includes(kind)) { console.error('kind must be handoff|decision|note|event'); process.exit(2) }
 if (!summary) { console.error('--summary required'); process.exit(2) }
