@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T14:14:26.162Z",
-  "build": "4fb0d333bfa979f3be32fe4618184e1ef2397c47",
+  "generated_at": "2026-12-10T14:49:55.353Z",
+  "build": "f0de4bc57d0649f30a3f43e1ef3d99c20d8a5e48",
   "host": "HAZACER",
   "findings": [
     {
@@ -8,24 +8,24 @@
       "signature": "9702d56ff6ff6fe6",
       "summary": "1 entities diverge from atlas — worst: sentinal-copilot(5%,atlas-stale)",
       "first_seen": 1796860161862,
-      "last_seen": 1796912066159,
-      "seen_count": 19
+      "last_seen": 1796914195344,
+      "seen_count": 20
     },
     {
       "kind": "github-gaps",
       "signature": "eb3b00110243ab07",
       "summary": "github: 0 unregistered repos, 32 remote-only of 61",
       "first_seen": 1796857661864,
-      "last_seen": 1796912066159,
-      "seen_count": 21
+      "last_seen": 1796914195344,
+      "seen_count": 22
     },
     {
       "kind": "ops-digest",
       "signature": "472dd220785ef058",
       "summary": "ops: 0 violations, 12 queue items open, 8 findings",
       "first_seen": 1796905711737,
-      "last_seen": 1796912066159,
-      "seen_count": 12
+      "last_seen": 1796914195344,
+      "seen_count": 13
     },
     {
       "kind": "proposal-emit",
