@@ -19,7 +19,10 @@ const ATLAS_REPO = process.env.ATLAS_REPO || join(OPS_REPO, '..', 'sentinal-ops-
 const OUT = join(HERE, 'dist-ops-web');
 const REDACT = process.argv.includes('--redact');
 
-const loadJson = (p, fb) => { try { return JSON.parse(readFileSync(p, 'utf8')); } catch { return fb; } };
+// PowerShell-written JSON carries a UTF-8 BOM — JSON.parse rejects it,
+// which silently nulled status.json and most registry entities in the
+// bundle. Strip it here; opsDigest does the same on the read side.
+const loadJson = (p, fb) => { try { return JSON.parse(readFileSync(p, 'utf8').replace(/^﻿/, '')); } catch { return fb; } };
 const listDir = (d) => { try { return readdirSync(d).filter(n => n.endsWith('.json')); } catch { return []; } };
 
 function collectState() {
