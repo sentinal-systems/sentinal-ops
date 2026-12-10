@@ -117,6 +117,7 @@ for (const [name, dir] of [['ops', join(OPS_REPO, 'console')],
 // copilot mirror panel — single self-contained page, no console dir
 mkdirSync(join(OUT, 'ui', 'copilot'), { recursive: true });
 copyFileSync(join(HERE, 'copilot.html'), join(OUT, 'ui', 'copilot', 'index.html'));
+copyFileSync(join(HERE, 'copilot.js'), join(OUT, 'ui', 'copilot', 'copilot.js'));
 
 const mb = (readdirSync(join(OUT, 'data')).length, 0);
 console.log(`published -> ${OUT}`);
