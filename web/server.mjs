@@ -105,6 +105,12 @@ createServer((req, res) => {
       <div class="stat">${rows} registry rows</div>
       <div class="go">OPEN CONSOLE &rarr;</div>
     </a>
+    <a class="tile" href="${BASE}/sentinal-copilot/index.html?code=${CODE}">
+      <div class="name">SENTINAL COPILOT</div>
+      <div class="desc">Ops copilot mirror — findings, work journal, usage.</div>
+      <div class="stat">read-only</div>
+      <div class="go">OPEN CONSOLE &rarr;</div>
+    </a>
   </div>
   <footer>VIEW-ONLY — scans, checks, and exports run on the estate, not here.</footer>
 </div></body></html>`,
@@ -115,9 +121,9 @@ createServer((req, res) => {
   if (path === '/api/mirror') return sendFile(res, join(DATA, 'data', 'mirror.json'));
 
   // static console assets: /sentinal-ops/<file>, /sentinal-atlas/<file>
-  const m = path.match(/^\/(sentinal-ops|sentinal-atlas)\/(.+)$/);
+  const m = path.match(/^\/(sentinal-ops|sentinal-atlas|sentinal-copilot)\/(.+)$/);
   if (m) {
-    const sub = m[1] === 'sentinal-ops' ? 'ops' : 'atlas';
+    const sub = { 'sentinal-ops': 'ops', 'sentinal-atlas': 'atlas', 'sentinal-copilot': 'copilot' }[m[1]];
     const p = join(DATA, 'ui', sub, m[2]);
     if (!resolve(p).startsWith(join(DATA, 'ui'))) return send(res, 403, 'forbidden');
     return sendFile(res, p);

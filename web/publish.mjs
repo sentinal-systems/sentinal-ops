@@ -69,6 +69,7 @@ function collectMirror() {
   entries.sort((a, b) => String(a.ts).localeCompare(String(b.ts)));
   return {
     findings: loadJson(join(OPS_REPO, 'mirror', 'findings.json'), null),
+    usage: loadJson(join(OPS_REPO, 'mirror', 'usage.json'), null),
     journal: { count: entries.length, entries: entries.slice(-600) },
   };
 }
@@ -113,6 +114,9 @@ for (const [name, dir] of [['ops', join(OPS_REPO, 'console')],
   for (const f of ['index.html', 'renderer.js', 'styles.css', 'web-bridge.js'])
     copyFileSync(join(dir, f), join(outDir, f));
 }
+// copilot mirror panel — single self-contained page, no console dir
+mkdirSync(join(OUT, 'ui', 'copilot'), { recursive: true });
+copyFileSync(join(HERE, 'copilot.html'), join(OUT, 'ui', 'copilot', 'index.html'));
 
 const mb = (readdirSync(join(OUT, 'data')).length, 0);
 console.log(`published -> ${OUT}`);
