@@ -39,10 +39,11 @@
 <section><h2>Work Journal</h2><div id="journal"><span class="empty">loading…</span></div></section>
 
 <script>
+const BASE = location.pathname.startsWith('/ops') ? '/ops' : '';
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const KIND_CLS = { 'estate-drift':'bad', 'github-gaps':'warn', 'ops-digest':'warn', 'proposal-emit':'warn', 'check-error':'bad' };
 
-fetch('/api/mirror').then(r => r.json()).then(m => {
+fetch(BASE + '/api/mirror').then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json() }).then(m => {
   const f = m.findings || {};
   document.getElementById('stamp').innerHTML =
     'MIRROR <b>' + esc((f.generated_at || '?').slice(0, 19).replace('T',' ')) + ' UTC</b>' +
@@ -74,5 +75,6 @@ fetch('/api/mirror').then(r => r.json()).then(m => {
   document.getElementById('stamp').textContent = 'mirror unavailable — ' + e;
 });
 </script>
-<div class="sub" style="margin-top:18px">view-only — acting on the estate stays on the workstation. <a href="/">&larr; ops surface</a></div>
+<div class="sub" style="margin-top:18px">view-only — acting on the estate stays on the workstation. <a id="backLink" href="#">&larr; ops surface</a></div>
+<script>document.getElementById('backLink').href = BASE + '/';</script>
 </body></html>
