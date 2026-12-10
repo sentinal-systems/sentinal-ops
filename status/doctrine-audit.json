@@ -1,0 +1,60 @@
+﻿{
+    "generated_at":  "2026-12-10T19:38:13Z",
+    "method":  "heuristic grep evidence - human verification required for semantics",
+    "findings":  [
+                     {
+                         "rule":  "9.6-instruments-earn-voice",
+                         "impl":  "win11-lean brain",
+                         "verdict":  "compliant",
+                         "detail":  "all check groups matched",
+                         "groups_met":  3,
+                         "groups_total":  3
+                     },
+                     {
+                         "rule":  "9.6-instruments-earn-voice",
+                         "impl":  "ResourceBrain (GameOptimizerCpp)",
+                         "verdict":  "partial",
+                         "detail":  "missing evidence: maturity-gate, warmup-visible",
+                         "groups_met":  1,
+                         "groups_total":  3
+                     },
+                     {
+                         "rule":  "9.6-instruments-earn-voice",
+                         "impl":  "LightingBrain (ResonateX)",
+                         "verdict":  "partial",
+                         "detail":  "missing evidence: maturity-gate, warmup-visible",
+                         "groups_met":  1,
+                         "groups_total":  3
+                     },
+                     {
+                         "rule":  "9.6-instruments-earn-voice",
+                         "impl":  "LightingBrain (RTXAV main)",
+                         "verdict":  "partial",
+                         "detail":  "missing evidence: maturity-gate, warmup-visible",
+                         "groups_met":  1,
+                         "groups_total":  3
+                     },
+                     {
+                         "rule":  "9.6-instruments-earn-voice",
+                         "impl":  "MusicBrainAI (RTXAV)",
+                         "verdict":  "debt",
+                         "detail":  "missing evidence: maturity-gate, alert-cooldown, warmup-visible",
+                         "groups_met":  0,
+                         "groups_total":  3
+                     },
+                     {
+                         "rule":  "9.6-instruments-earn-voice",
+                         "impl":  "vis_brain (python)",
+                         "verdict":  "partial",
+                         "detail":  "missing evidence: maturity-gate, warmup-visible",
+                         "groups_met":  1,
+                         "groups_total":  3
+                     }
+                 ],
+    "summary":  {
+                    "compliant":  1,
+                    "partial":  4,
+                    "debt":  1,
+                    "unverifiable":  0
+                }
+}

@@ -1,0 +1,56 @@
+{
+  "version": "0.1",
+  "comment": "Behavioral doctrine rules - checks keyed to DOCTRINE.md sections, audited against CODE (not registry schema - that is RULES.json's job). Heuristic grep-level evidence: 'compliant' means the patterns were found, not that a human verified semantics. Targets resolve by tag globs under known roots.",
+  "roots": {
+    "cp": "C:/Users/htsou/CascadeProjects",
+    "desktop": "C:/Users/htsou/Desktop"
+  },
+  "rules": [
+    {
+      "id": "9.6-instruments-earn-voice",
+      "doctrine_ref": "DOCTRINE.md 9.6",
+      "name": "Instruments must earn their voice",
+      "tags": ["brain"],
+      "severity": "warn",
+      "targets": [
+        { "root": "cp", "glob": "win11-lean/win11-lean-dashboard.ps1", "impl": "win11-lean brain" },
+        { "root": "desktop", "glob": "Ram clean up/GameOptimizerCpp/brain.cpp", "impl": "ResourceBrain (GameOptimizerCpp)" },
+        { "root": "cp", "glob": "ResonateX/src/ResonateX.Brain/LightingBrain.cs", "impl": "LightingBrain (ResonateX)" },
+        { "root": "cp", "glob": "RTXAudioVisualizer/AudioPipeline/LightingBrain.cs", "impl": "LightingBrain (RTXAV main)" },
+        { "root": "cp", "glob": "RTXAudioVisualizer/AudioPipeline/MusicBrainAI.cs", "impl": "MusicBrainAI (RTXAV)" },
+        { "root": "cp", "glob": "RTXAudioVisualizer/audio/vis_brain.py", "impl": "vis_brain (python)" }
+      ],
+      "check_groups": [
+        {
+          "name": "maturity-gate",
+          "desc": "minimum time span AND sample count before alert/level/intervention",
+          "any_of": [
+            "(?i)span\\s*-ge\\s*\\d+",
+            "(?i)count\\s*-ge\\s*\\d+",
+            "(?i)min(imum)?[ _]?(samples?|history|window)",
+            "(?i)maturity|mature",
+            "(?i)warmup|warm[ -]?up|warming"
+          ]
+        },
+        {
+          "name": "alert-cooldown",
+          "desc": "cooldown between repeated alerts/interventions",
+          "any_of": [
+            "(?i)cooldown",
+            "(?i)lastAlert|lastBrainAlert|lastIntervene",
+            "(?i)interveneCooldown"
+          ]
+        },
+        {
+          "name": "warmup-visible",
+          "desc": "immature/warmup state is surfaced, not silent",
+          "any_of": [
+            "(?i)warming up",
+            "(?i)warmup|immature",
+            "(?i)brain off|suspended"
+          ]
+        }
+      ]
+    }
+  ]
+}
