@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-12-10T14:33:27.116Z",
+  "dispatches_total": 66,
+  "sessions": 8,
+  "messages": 30,
+  "top_tools": [
+    {
+      "t": "(dispatch)",
+      "c": 44
+    },
+    {
+      "t": "estate.move_file",
+      "c": 20
+    },
+    {
+      "t": "estate.find",
+      "c": 7
+    },
+    {
+      "t": "github.repos",
+      "c": 6
+    },
+    {
+      "t": "ops.status",
+      "c": 5
+    },
+    {
+      "t": "ops.entities",
+      "c": 3
+    }
+  ],
+  "avg_latency_ms": 3282,
+  "max_latency_ms": 37572,
+  "approvals": [
+    {
+      "decision": "approved_error",
+      "c": 9
+    },
+    {
+      "decision": "approved_executed",
+      "c": 11
+    },
+    {
+      "decision": "reject",
+      "c": 2
+    }
+  ],
+  "first_activity": "2026-12-05 17:05:11",
+  "last_activity": "2026-12-10 14:14:28"
+}
