@@ -46,3 +46,17 @@ sessions, messages, top_tools, avg_latency_ms), `journal`. Service
 re-restarted; `/api/mirror` + panel re-verified 200 authed, 401 anon.
 The "no usage snapshot yet" caveat is resolved — the panel is fully
 populated, not just scaffolded.
+
+## Fix (same day): CSP blocked the panel's inline script
+
+Panel rendered its shell but every section stayed on "loading…": the
+ops surface inherits the site's CSP (`script-src 'self'`, no
+'unsafe-inline'), so the page's inline `<script>` never executed —
+same failure mode as the media watch page's earlier note. ops/atlas
+panels were unaffected (external `renderer.js`/`web-bridge.js`).
+
+Fix: extracted the script to `web/copilot.js` (+ publish.mjs copies it
+to `ui/copilot/copilot.js`), page now loads it via `<script src>`.
+Deployed 4f647df → verified `/ops/sentinal-copilot/copilot.js` 200 and
+index.html carries zero inline scripts. Lesson repeated: any new
+ops-surface page must use external JS, never inline `<script>`.
