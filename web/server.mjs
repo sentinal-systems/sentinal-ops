@@ -112,6 +112,7 @@ createServer((req, res) => {
   }
   if (path === '/api/state') return sendFile(res, join(DATA, 'data', 'state.json'));
   if (path === '/api/atlas') return sendFile(res, join(DATA, 'data', 'atlas.json'));
+  if (path === '/api/mirror') return sendFile(res, join(DATA, 'data', 'mirror.json'));
 
   // static console assets: /sentinal-ops/<file>, /sentinal-atlas/<file>
   const m = path.match(/^\/(sentinal-ops|sentinal-atlas)\/(.+)$/);

@@ -14,14 +14,16 @@ if (-not $NoScan) {
   Write-Host '== atlas rescan =='
   & powershell -NoProfile -ExecutionPolicy Bypass `
     -File (Join-Path $atlas 'checks\Invoke-AtlasScan.ps1') | Select-Object -Last 3
-  Push-Location $atlas
-  git add -A | Out-Null
-  git diff --cached --quiet; if ($LASTEXITCODE -ne 0) {
-    git commit -m 'Atlas rescan' | Out-Null; Write-Host 'atlas committed'
-  } else { Write-Host 'atlas unchanged' }
-  if (-not $NoPush) { git push | Out-Null }
-  Pop-Location
 }
+# atlas commit+push runs even with -NoScan: "commit the last scan" is a
+# first-class action — scan output sits dirty until this publishes it
+Push-Location $atlas
+git add -A | Out-Null
+git diff --cached --quiet; if ($LASTEXITCODE -ne 0) {
+  git commit -m 'Atlas rescan' | Out-Null; Write-Host 'atlas committed'
+} else { Write-Host 'atlas unchanged' }
+if (-not $NoPush) { git push | Out-Null }
+Pop-Location
 
 Write-Host '== publish dist-ops-web =='
 node (Join-Path $ops 'web\publish.mjs')

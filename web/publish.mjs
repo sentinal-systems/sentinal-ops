@@ -48,6 +48,28 @@ function collectState() {
   };
 }
 
+// Shared cognition mirror: copilot findings snapshot + work journal.
+// Both are committed repo state (mirror/findings.json, journal/*.jsonl)
+// — bundling them here is what makes them servable on the VPS.
+function collectMirror() {
+  const journalDir = join(OPS_REPO, 'journal');
+  const entries = [];
+  if (existsSync(journalDir)) {
+    for (const f of readdirSync(journalDir).filter(n => /^\d{4}-\d{2}\..*\.jsonl$/.test(n))) {
+      for (const line of readFileSync(join(journalDir, f), 'utf8').split('\n')) {
+        const t = line.trim();
+        if (!t) continue;
+        try { entries.push(JSON.parse(t)); } catch { /* skip malformed */ }
+      }
+    }
+  }
+  entries.sort((a, b) => String(a.ts).localeCompare(String(b.ts)));
+  return {
+    findings: loadJson(join(OPS_REPO, 'mirror', 'findings.json'), null),
+    journal: { count: entries.length, entries: entries.slice(-600) },
+  };
+}
+
 function collectAtlas() {
   const snaps = listDir(join(ATLAS_REPO, 'snapshots'));
   return {
@@ -77,6 +99,8 @@ if (REDACT) { state = redact(state); atlas = redact(atlas); }
 
 writeFileSync(join(OUT, 'data', 'state.json'), JSON.stringify(state));
 writeFileSync(join(OUT, 'data', 'atlas.json'), JSON.stringify(atlas));
+const mirror = collectMirror();
+writeFileSync(join(OUT, 'data', 'mirror.json'), JSON.stringify(REDACT ? redact(mirror) : mirror));
 writeFileSync(join(OUT, 'data', 'published_utc.txt'), new Date().toISOString());
 
 for (const [name, dir] of [['ops', join(OPS_REPO, 'console')],
