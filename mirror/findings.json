@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-10T14:00:36.510Z",
+  "build": "b3250f35f6e4f5c26b9062111a69eb5dba1f653b",
+  "host": "HAZACER",
+  "findings": [
+    {
+      "kind": "estate-drift",
+      "signature": "9702d56ff6ff6fe6",
+      "summary": "1 entities diverge from atlas — worst: sentinal-copilot(5%,atlas-stale)",
+      "first_seen": 1796860161862,
+      "last_seen": 1796910662009,
+      "seen_count": 16
+    },
+    {
+      "kind": "github-gaps",
+      "signature": "eb3b00110243ab07",
+      "summary": "github: 0 unregistered repos, 32 remote-only of 61",
+      "first_seen": 1796857661864,
+      "last_seen": 1796910662009,
+      "seen_count": 18
+    },
+    {
+      "kind": "ops-digest",
+      "signature": "472dd220785ef058",
+      "summary": "ops: 0 violations, 12 queue items open, 8 findings",
+      "first_seen": 1796905711737,
+      "last_seen": 1796910662009,
+      "seen_count": 9
+    },
+    {
+      "kind": "proposal-emit",
+      "signature": "d85c22e9e9c026f7",
+      "summary": "emitted 11 local-dir add-entity proposals across 1 inbox file(s)",
+      "first_seen": 1796856283923,
+      "last_seen": 1796856283923,
+      "seen_count": 1
+    }
+  ]
+}
