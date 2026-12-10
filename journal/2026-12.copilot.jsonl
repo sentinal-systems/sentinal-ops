@@ -2,3 +2,4 @@
 {"id":"20261210T141316Z-copilot-60ad","ts":"2026-12-10T14:13:16.784Z","author":"copilot","kind":"event","summary":"approval #21 (ops.sync) approved_executed","refs":["approval:21","ops.sync"],"supersedes":null}
 {"id":"20261210T141441Z-copilot-19de","ts":"2026-12-10T14:14:41.174Z","author":"copilot","kind":"event","summary":"approval #22 (ops.sync) approved_executed","refs":["approval:22","ops.sync"],"supersedes":null}
 {"id":"20261210T145009Z-copilot-3ef7","ts":"2026-12-10T14:50:09.601Z","author":"copilot","kind":"event","summary":"approval #23 (ops.sync) approved_executed","refs":["approval:23","ops.sync"],"supersedes":null}
+{"id":"20261210T204724Z-copilot-9fc8","ts":"2026-12-10T20:47:24.429Z","author":"copilot","kind":"event","summary":"1 new finding(s) first seen: ops-digest: ops: 1 violations, 12 queue items open, 13 findings","refs":["finding:ops:1:12:13"],"supersedes":null}
