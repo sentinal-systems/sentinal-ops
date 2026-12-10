@@ -36,3 +36,13 @@ route dispatch.
 `usage.json` may show "no usage snapshot yet" until the running copilot
 daemon's next hourly tick writes it (daemon predates `f0de4bc`;
 auto-refreshes on shortcut launch or next tick). Expected, not a fault.
+
+## Follow-up (same day): usage snapshot landed
+
+Second pull brought `cf150eb` + `5b5b56b` — the hourly tick wrote
+`usage.json` and a fixup cleared stray merge markers in it. mirror.json
+now carries all three keys: `findings`, `usage` (dispatches_total,
+sessions, messages, top_tools, avg_latency_ms), `journal`. Service
+re-restarted; `/api/mirror` + panel re-verified 200 authed, 401 anon.
+The "no usage snapshot yet" caveat is resolved — the panel is fully
+populated, not just scaffolded.
