@@ -121,6 +121,46 @@ foreach ($q in $queue.queue) {
   }
 }
 
+# ---------- journal schema (shared cognition layer) ----------
+# journal/SCHEMA.md is the contract; this is its enforcement. Malformed
+# lines break copilot ingest idempotency — fail loud, fix cheap.
+$journalDir = Join-Path $RepoRoot 'journal'
+if (Test-Path $journalDir) {
+  $jAuthors = @('harry','devin','copilot')
+  $jKinds   = @('handoff','decision','note','event')
+  $seenIds  = @{}
+  $jFiles = Get-ChildItem $journalDir -Filter '*.jsonl'
+  foreach ($jf in $jFiles) {
+    $ln = 0
+    foreach ($line in (Get-Content $jf.FullName -Encoding UTF8)) {
+      $ln++
+      $t = $line.Trim()
+      if (-not $t) { continue }
+      try { $e = $t | ConvertFrom-Json } catch {
+        Add-Finding 'journal' 'journal-schema' 'fail' "$($jf.Name):$ln malformed JSON"; continue
+      }
+      foreach ($f in @('id','ts','author','kind','summary')) {
+        if (-not $e.PSObject.Properties[$f] -or $null -eq $e.$f -or "$($e.$f)" -eq '') {
+          Add-Finding 'journal' 'journal-schema' 'fail' "$($jf.Name):$ln missing '$f'"
+        }
+      }
+      if ($e.author -and $e.author -notin $jAuthors) {
+        Add-Finding 'journal' 'journal-schema' 'fail' "$($jf.Name):$ln author '$($e.author)' not in harry|devin|copilot"
+      }
+      if ($e.kind -and $e.kind -notin $jKinds) {
+        Add-Finding 'journal' 'journal-schema' 'fail' "$($jf.Name):$ln kind '$($e.kind)' not in handoff|decision|note|event"
+      }
+      if ($e.id -and "$($e.id)" -notmatch '^\d{8}T\d{6}Z-(harry|devin|copilot)-[0-9a-f]{4}$') {
+        Add-Finding 'journal' 'journal-schema' 'fail' "$($jf.Name):$ln id '$($e.id)' violates <ts>-<author>-<nonce> format"
+      }
+      if ($e.id -and $seenIds.ContainsKey($e.id)) {
+        Add-Finding 'journal' 'journal-schema' 'fail' "$($jf.Name):$ln duplicate id $($e.id)"
+      }
+      if ($e.id) { $seenIds[$e.id] = $true }
+    }
+  }
+}
+
 # ---------- status ----------
 $now = (Get-Date).ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ssZ')
 $fails = @($findings | Where-Object level -eq 'fail')

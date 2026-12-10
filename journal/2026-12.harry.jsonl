@@ -1,0 +1,1 @@
+{"id":"20261210T122045Z-harry-86f4","ts":"2026-12-10T12:20:45.397Z","author":"harry","kind":"decision","summary":"Journal contract locked: monthly YYYY-MM.<author>.jsonl shards, deterministic id, per-author streams, curated copilot writes (events/transitions only), kind enum handoff|decision|note|event","refs":["sentinal-ops","sentinal-copilot"],"supersedes":null}

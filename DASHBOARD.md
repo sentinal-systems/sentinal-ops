@@ -1,6 +1,6 @@
 ﻿# SENTINAL SYSTEMS UK — Ops Dashboard
 
-_generated: 2026-12-05T17:13:24Z · 138 entities · 0 violations · 1 unverifiable_
+_generated: 2026-12-10T12:26:13Z · 168 entities · 0 violations · 0 unverifiable_
 
 ## PRODUCT
 
@@ -83,6 +83,14 @@ _generated: 2026-12-05T17:13:24Z · 138 entities · 0 violations · 1 unverifiab
 | (HomeLab) VR Launcher | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
 | (HomeLab) AnyMaker | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
 | storage-manager | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
+| minhook-detours-main | spike | ★ | — | Operator triage: adopt as entity, merge into existing, or ignore (proposal ca... | ok |
+| juce | spike | ★ | — | Operator triage: adopt as entity, merge into existing, or ignore (proposal ca... | ok |
+| tax-sniffer-main | spike | ★ | — | Operator triage: adopt as entity, merge into existing, or ignore (proposal ca... | ok |
+| openxr-sdk-main | spike | ★ | — | Operator triage: adopt as entity, merge into existing, or ignore (proposal ca... | ok |
+| cmake-4-3-0-rc1-windows-x86-64 | spike | ★ | — | Operator triage: adopt as entity, merge into existing, or ignore (proposal ca... | ok |
+| cmake-4-3-0-rc1 | spike | ★ | — | Operator triage: adopt as entity, merge into existing, or ignore (proposal ca... | ok |
+| irnightvision | spike | ★ | — | Operator triage: adopt as entity, merge into existing, or ignore (proposal ca... | ok |
+| intro-to-dx12-master | spike | ★ | — | Operator triage: adopt as entity, merge into existing, or ignore (proposal ca... | ok |
 
 ## PRIVATE-RD
 
@@ -103,36 +111,53 @@ _generated: 2026-12-05T17:13:24Z · 138 entities · 0 violations · 1 unverifiab
 | GameTrainerPro | r-d | ★ | — | none | ok |
 | Defcon-0us-AntiCheat | r-d | ★ | — | none | ok |
 | DeepBasementMod | r-d | ★ | — | none | ok |
+| dx11-HomeLab- | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
+| GoingMedeval | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
+| 256-62-TheBox | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
+| codesurfer-flutter | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
+| mdct2 | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
+| DAYZ-SM | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
+| Sentinal-System-WEBSITE- | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
+| MineCraftServerManager-Testing | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
+| Working-MC-Server-files | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
+| Centriq | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
+| bodbrianben | spike | ★ | — | Operator triage: likely transfer to personal account or archive. | ok |
+| demo-repository | spike | ★ | — | Operator triage: likely archive candidate — confirm contents then set-state a... | ok |
+| Ember Link | spike | ★ | — | Operator triage: adopt, archive, or confirm Ember-Link-Copy is just a mirror ... | ok |
+| Havoc | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
+| Collectiive (sic) | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
+| DataCenterMP | spike | ★ | — | Operator triage: adopt into infra cluster, archive, or link to an existing en... | ok |
+| Storage (sentinal-systems) | spike | ★ | — | Operator triage: check relation to storage-manager entity — may belong there ... | ok |
+| Chaos | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
 
 ## ARCHIVED
 
 | Entity | State | Maturity | Ver | Next gate | Doctrine |
 |---|---|---|---|---|---|
-| mct | archived | ★ | — | none | ok |
 | worldview | archived | ★ | — | none | ok |
 | Cascade (E: root) | archived | ★ | — | none | ok |
-| MyVTOL | archived | ★ | — | none | ok |
+| GMA | archived | ★ | — | none | ok |
 | FileConverter | archived | ★ | — | none | ok |
 | pcview | archived | ★ | — | none | ok |
-| windsurf-project (D:) | archived | ★ | — | none | ok |
+| mct | archived | ★ | — | none | ok |
 | windsurf-project-6 (E:) | archived | ★ | — | none | ok |
 | windsurf-project-5 (E:) | archived | ★ | — | none | ok |
-| GMA | archived | ★ | — | none | ok |
+| windsurf-project-4 (E:) | archived | ★ | — | none | ok |
 | SphereVegas | archived | ★ | — | none | ok |
 | NrS (C: copy) | archived | ★ | — | none | ok |
+| windsurf-project (D:) | archived | ★ | — | none | ok |
 | NEWAudioVisuliser (E:) | archived | ★ | — | none | ok |
 | NEWAudioVisuliser (C:) | archived | ★ | — | none | ok |
 | gpu_audio_visualizer | archived | ★ | — | none | ok |
 | StageSimWASAPI | archived | ★ | — | none | ok |
 | StageSimDecompiled | archived | ★ | — | none | ok |
 | audio visulizer (D:) | archived | ★ | — | none | ok |
-| naudio1.10 | archived | ★ | — | none | ok |
 | I'amTheOne | archived | ★ | — | none | ok |
 | Visentrix website | archived | ★ | — | none | ok |
+| MyVTOL | archived | ★ | — | none | ok |
 | AudioVisualizer (C:) | archived | ★ | — | none | ok |
 | readme | archived | ★ | — | none | ok |
-| build | archived | ★ | — | none | ok |
-| windsurf-project-4 (E:) | archived | ★ | — | none | ok |
+| naudio1.10 | archived | ★ | — | none | ok |
 | windsurf-project-6 | archived | ★ | — | none | ok |
 | windsurf-project-5 | archived | ★ | — | none | ok |
 | windsurf-project-4 | archived | ★ | — | none | ok |
@@ -181,9 +206,11 @@ _generated: 2026-12-05T17:13:24Z · 138 entities · 0 violations · 1 unverifiab
 - **NOTE** `iamtheone` [local-path-exists]: working tree dirty (2 change(s))
 - **NOTE** `audiovisualizer-d` [local-path-exists]: working tree dirty (3 change(s))
 - **NOTE** `homelab-stack` [local-path-exists]: working tree dirty (24 change(s))
+- **NOTE** `sentinal-doctrine` [local-path-exists]: working tree dirty (1 change(s))
 - **NOTE** `world-war-legion` [local-path-exists]: working tree dirty (1 change(s))
 - **NOTE** `hl-dx11` [local-path-exists]: working tree dirty (135 change(s))
-- **UNVERIFIABLE** `sentinal-copilot` [local-path-exists]: local_path not found: C:UsershtsouCascadeProjectssentinal-copilot
+- **NOTE** `sentinal-atlas` [local-path-exists]: working tree dirty (2 change(s))
+- **NOTE** `sentinal-copilot` [local-path-exists]: working tree dirty (8 change(s))
 
 ## LEDGER (latest)
 
