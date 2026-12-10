@@ -60,3 +60,23 @@ to `ui/copilot/copilot.js`), page now loads it via `<script src>`.
 Deployed 4f647df → verified `/ops/sentinal-copilot/copilot.js` 200 and
 index.html carries zero inline scripts. Lesson repeated: any new
 ops-surface page must use external JS, never inline `<script>`.
+
+## Fix round 2 (same day): journal dedupe + race fix pulled through
+
+Companion session fixed the duplicate journal rows at source — the real
+root cause was a check-then-act race in `/approvals/:id/resolve`:
+`resolved_at` was only written *after* `executeTool` finished, so during
+a ~20s `ops.sync` every concurrent/retried resolve passed the
+"already resolved" check (approval #22 ran 4× in 2s). Now an atomic
+`UPDATE ... WHERE resolved_at IS NULL` claims the approval before
+execution — one resolver ever wins.
+
+Also fixed: literal `\n` in summaries collapsed on write
+(journalAppend + journal-append.mjs), epoch `first_seen` rendered as
+MM-DD HH:MM via fmtTs() in copilot.js, plus defense-in-depth dedupe in
+publish.mjs (bundle) and copilot.js (client render).
+
+Pulled edf0396 on the VPS; verified live: journal shows 6 entries,
+approvals #21/#22/#23 exactly once each, fmtTs in deployed bundle.
+Approval-race fix itself is workstation-side (copilot daemon) — no VPS
+surface needed for it.
