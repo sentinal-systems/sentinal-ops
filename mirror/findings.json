@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T06:08:19.147Z",
-  "build": "d0d12d3f0a743eb32439abb16224e97bf308d56b",
+  "generated_at": "2026-12-11T06:17:32.044Z",
+  "build": "2ded305a928ff333e5c5eec296f9bdb404d105c0",
   "host": "HAZACER",
   "findings": [
     {
@@ -8,24 +8,24 @@
       "signature": "aba20a92e813c158",
       "summary": "7 entities diverge from atlas — worst: sh1mtbtw-c(-100%,atlas-overcount) sentinal-copilot(54%,atlas-stale) av-predecessors(-39%,atlas-overcount) windsurf-spikes(-39%,atlas-overcount) game-tooling(-39%,atlas-overcount)",
       "first_seen": 1796966153288,
-      "last_seen": 1796969299072,
-      "seen_count": 4
+      "last_seen": 1796969852034,
+      "seen_count": 5
     },
     {
       "kind": "github-gaps",
-      "signature": "9c86e84b7a2c40e0",
-      "summary": "github: 0 unregistered repos, 29 remote-only of 61",
-      "first_seen": 1796967362493,
-      "last_seen": 1796969299072,
-      "seen_count": 2
+      "signature": "eb3b00110243ab07",
+      "summary": "github: 0 unregistered repos, 32 remote-only of 61",
+      "first_seen": 1796969852034,
+      "last_seen": 1796969852034,
+      "seen_count": 1
     },
     {
       "kind": "ops-digest",
       "signature": "aaefb0da2acd965f",
       "summary": "ops: 1 violations, 12 queue items open, 16 findings",
       "first_seen": 1796967362493,
-      "last_seen": 1796969299072,
-      "seen_count": 2
+      "last_seen": 1796969852034,
+      "seen_count": 3
     },
     {
       "kind": "proposal-emit",
