@@ -1,0 +1,14 @@
+{
+  "schema": "canonical-roots/v1",
+  "generated_from": "STORAGE-STANDARD.md section 1 — machine-readable form, ops owns, consumers ingest",
+  "project_roots": [
+    { "path": "C:\\Users\\htsou\\CascadeProjects", "role": "primary", "rule": "all project working trees, one dir per project" },
+    { "path": "E:\\CascadeProjects", "role": "project-root", "rule": "same rules as C: root" },
+    { "path": "D:\\Home Projects", "role": "project-root", "rule": "same rules; assorted spikes and homelab dirs" }
+  ],
+  "legacy_roots": [
+    { "path": "E:\\Cascade", "rule": "legacy — contents registered, no new dirs" },
+    { "path": "D:\\CascadeProjects", "rule": "near-empty, do not grow" }
+  ],
+  "notes": "big canonical trees at E:\\ root (osint-sentinel-workstation, Sentinel-SDK etc) stay entity-registered rather than root-scanned — too big/official for the projects-root pattern."
+}
