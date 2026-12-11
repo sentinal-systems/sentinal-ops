@@ -30,9 +30,24 @@ node (Join-Path $ops 'web\publish.mjs')
 
 Push-Location $ops
 git add -A | Out-Null
+# two-writer discipline: the VPS cron also commits to this repo. Always
+# integrate ITS tip before pushing or we get non-fast-forward rejections.
+git fetch vps 2>$null
 git diff --cached --quiet; if ($LASTEXITCODE -ne 0) {
   git commit -m 'ops sync: scan + publish bundle refresh' | Out-Null
   Write-Host 'ops committed'
 } else { Write-Host 'ops unchanged' }
-if (-not $NoPush) { git push; Write-Host 'pushed — VPS picks it up on next cron tick' }
+if (-not $NoPush) {
+  $vpsAhead = git rev-list --count HEAD..vps/main 2>$null
+  if ($vpsAhead -and [int]$vpsAhead -gt 0) {
+    Write-Host "vps remote ahead by $vpsAhead — rebasing onto it"
+    git rebase vps/main | Out-Null
+    if ($LASTEXITCODE -ne 0) {
+      Write-Host 'REBASE CONFLICT — resolve manually, then: git rebase --continue; git push vps main; git push origin main'
+      Pop-Location; exit 1
+    }
+  }
+  git push vps main; git push origin main
+  Write-Host 'pushed — VPS picks it up on next cron tick'
+}
 Pop-Location
