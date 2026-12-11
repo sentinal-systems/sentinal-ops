@@ -1,6 +1,6 @@
 ﻿# SENTINAL SYSTEMS UK — Ops Dashboard
 
-_generated: 2026-12-10T12:26:13Z · 168 entities · 0 violations · 0 unverifiable_
+_generated: 2026-12-11T20:09:16Z · 170 entities · 0 violations · 0 unverifiable_
 
 ## PRODUCT
 
@@ -96,14 +96,13 @@ _generated: 2026-12-10T12:26:13Z · 168 entities · 0 violations · 0 unverifiab
 
 | Entity | State | Maturity | Ver | Next gate | Doctrine |
 |---|---|---|---|---|---|
-| sh1mtbtw (C:) | r-d | ★ | — | none | ok |
 | cnc_game | r-d | ★ | — | none | ok |
 | UniversalTrainer | r-d | ★ | — | none | ok |
+| godot-mod-loader-extracted | r-d | ★ | — | none | ok |
 | sh1mtbtw (E:) | r-d | ★ | — | none | ok |
 | World War Legion V1 | r-d | ★ | — | none | ok |
 | DayzTry1 | r-d | ★ | — | none | ok |
 | NuclearsTrainerV1 | r-d | ★ | — | none | ok |
-| godot-mod-loader-extracted | r-d | ★ | — | none | ok |
 | 7dtd-autobot | r-d | ★ | — | none | ok |
 | grandMA2 analysis | r-d | ★★ | — | Keep private — extract control-model lessons into show-control designs only. | ok |
 | Game tooling (private R&D) | r-d | ★ | — | Keep private — memory/overlay techniques may feed HyperForge internals later. | ok |
@@ -120,44 +119,46 @@ _generated: 2026-12-10T12:26:13Z · 168 entities · 0 violations · 0 unverifiab
 | Sentinal-System-WEBSITE- | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
 | MineCraftServerManager-Testing | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
 | Working-MC-Server-files | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
+| DataCenterMP | spike | ★ | — | Operator triage: adopt into infra cluster, archive, or link to an existing en... | ok |
 | Centriq | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
 | bodbrianben | spike | ★ | — | Operator triage: likely transfer to personal account or archive. | ok |
 | demo-repository | spike | ★ | — | Operator triage: likely archive candidate — confirm contents then set-state a... | ok |
 | Ember Link | spike | ★ | — | Operator triage: adopt, archive, or confirm Ember-Link-Copy is just a mirror ... | ok |
-| Havoc | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
-| Collectiive (sic) | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
-| DataCenterMP | spike | ★ | — | Operator triage: adopt into infra cluster, archive, or link to an existing en... | ok |
-| Storage (sentinal-systems) | spike | ★ | — | Operator triage: check relation to storage-manager entity — may belong there ... | ok |
 | Chaos | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
+| Collectiive (sic) | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
+| Havoc | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
+| Storage (sentinal-systems) | spike | ★ | — | Operator triage: check relation to storage-manager entity — may belong there ... | ok |
+| GameOptimizer + Ram clean up suite | r-d | ★★ | — | relocate exe off Desktop path into CascadeProjects; pair with win11-lean debl... | ok |
 
 ## ARCHIVED
 
 | Entity | State | Maturity | Ver | Next gate | Doctrine |
 |---|---|---|---|---|---|
+| mct | archived | ★ | — | none | ok |
 | worldview | archived | ★ | — | none | ok |
 | Cascade (E: root) | archived | ★ | — | none | ok |
-| GMA | archived | ★ | — | none | ok |
+| MyVTOL | archived | ★ | — | none | ok |
 | FileConverter | archived | ★ | — | none | ok |
 | pcview | archived | ★ | — | none | ok |
-| mct | archived | ★ | — | none | ok |
+| windsurf-project (D:) | archived | ★ | — | none | ok |
 | windsurf-project-6 (E:) | archived | ★ | — | none | ok |
 | windsurf-project-5 (E:) | archived | ★ | — | none | ok |
-| windsurf-project-4 (E:) | archived | ★ | — | none | ok |
+| GMA | archived | ★ | — | none | ok |
 | SphereVegas | archived | ★ | — | none | ok |
 | NrS (C: copy) | archived | ★ | — | none | ok |
-| windsurf-project (D:) | archived | ★ | — | none | ok |
+| audio visulizer (D:) | archived | ★ | — | none | ok |
 | NEWAudioVisuliser (E:) | archived | ★ | — | none | ok |
 | NEWAudioVisuliser (C:) | archived | ★ | — | none | ok |
-| gpu_audio_visualizer | archived | ★ | — | none | ok |
+| sh1mtbtw (C:) | archived | ★ | — | none | ok |
 | StageSimWASAPI | archived | ★ | — | none | ok |
 | StageSimDecompiled | archived | ★ | — | none | ok |
-| audio visulizer (D:) | archived | ★ | — | none | ok |
+| naudio1.10 | archived | ★ | — | none | ok |
 | I'amTheOne | archived | ★ | — | none | ok |
 | Visentrix website | archived | ★ | — | none | ok |
-| MyVTOL | archived | ★ | — | none | ok |
+| gpu_audio_visualizer | archived | ★ | — | none | ok |
 | AudioVisualizer (C:) | archived | ★ | — | none | ok |
 | readme | archived | ★ | — | none | ok |
-| naudio1.10 | archived | ★ | — | none | ok |
+| windsurf-project-4 (E:) | archived | ★ | — | none | ok |
 | windsurf-project-6 | archived | ★ | — | none | ok |
 | windsurf-project-5 | archived | ★ | — | none | ok |
 | windsurf-project-4 | archived | ★ | — | none | ok |
@@ -199,22 +200,22 @@ _generated: 2026-12-10T12:26:13Z · 168 entities · 0 violations · 0 unverifiab
 12. **sentinal-hall** — POC: Electron + WebGPU spectrum rendered off /live.wav or ResonateX bridge feed — Deck mode first (SCOPE.md written) — SHIPPED: Deck+Hall+browser lane live (SCOPE.md verified) _[done]_
 12. **sonos-bridge** — POC: WASAPI loopback -> PCM HTTP stream -> AVTransport trigger to one Sonos zone (SCOPE.md written) _[done]_
 13. **homelab-stack** — Admission gate — supervised validation of network-mutating class, single working entry point (portal + rest_api fixes), untrack 8.1GB LFS junk, README reconcile; then adjudicate 14 member dirs vs canonical repo _[open]_
-14. **archive-sentinel** — Scaffold on workstation skeleton + Time Machine Search slice 1: domain/URL → Wayback CDX timeline; then Availability + SPN probe (SCOPE.md written) _[open]_
+14. **archive-sentinel** — Scaffold on workstation skeleton + Time Machine Search slice 1: domain/URL → Wayback CDX timeline; then Availability + SPN probe (SCOPE.md written) — SHIPPED: v0.1.0 live at /product-5 + /archive/, downloads sealed+verified, API proxy + timer active (2026-12-04) _[done]_
+15. **sentinal-systems-website** — Snapshot model for sentinalsystems-web-current: repo should capture the ENTIRE deployed site (nginx configs, systemd units, deploy runbooks, surfaces manifest) not just the React app — decide snapshot cadence/mechanism, then implement. Deferred per operator 2026-12-10. _[open]_
 
 ## FINDINGS
 
 - **NOTE** `iamtheone` [local-path-exists]: working tree dirty (2 change(s))
 - **NOTE** `audiovisualizer-d` [local-path-exists]: working tree dirty (3 change(s))
 - **NOTE** `homelab-stack` [local-path-exists]: working tree dirty (24 change(s))
-- **NOTE** `sentinal-doctrine` [local-path-exists]: working tree dirty (1 change(s))
 - **NOTE** `world-war-legion` [local-path-exists]: working tree dirty (1 change(s))
 - **NOTE** `hl-dx11` [local-path-exists]: working tree dirty (135 change(s))
-- **NOTE** `sentinal-atlas` [local-path-exists]: working tree dirty (2 change(s))
-- **NOTE** `sentinal-copilot` [local-path-exists]: working tree dirty (8 change(s))
+- **NOTE** `resonatex` [local-path-exists]: working tree dirty (1 change(s))
+- **NOTE** `sentinal-copilot` [local-path-exists]: working tree dirty (1 change(s))
 
 ## LEDGER (latest)
 
+- [2026-12-10-copilot-mirror-vps-deploy](ledger/2026-12-10-copilot-mirror-vps-deploy.md)
 - [2026-12-04-archive-sentinal-v010-deploy](ledger/2026-12-04-archive-sentinal-v010-deploy.md)
 - [2026-11-27-media-page-and-media-content-dir](ledger/2026-11-27-media-page-and-media-content-dir.md)
-- [2026-11-27-estate-vcs-coverage-and-drift-metric](ledger/2026-11-27-estate-vcs-coverage-and-drift-metric.md)
 

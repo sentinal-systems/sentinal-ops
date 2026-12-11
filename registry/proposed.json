@@ -1055,7 +1055,7 @@
     "state": "spike",
     "maturity": 1,
     "summary": "Learning-first Unity game project (6000.3.10f1, minimal manifest, no URP/Burst — born of the sh1mtbtw crash lesson). Milestone plan: excavation mesh core, placement, one survival loop, polish.",
-    "local_path": "E:CascadeProjectsBunker Builders",
+    "local_path": "E:\\CascadeProjects\\Bunker Builders",
     "repos": {
       "dev": null,
       "public": null,

@@ -436,13 +436,13 @@
  {
   "id": "sh1mtbtw-c",
   "name": "sh1mtbtw (C:)",
-  "lane": "private-rd",
+  "lane": "archived",
   "cluster": null,
   "parent": "game-tooling",
-  "state": "r-d",
+  "state": "archived",
   "maturity": 1,
-  "summary": "single-player/offline game tooling - never public",
-  "local_path": "C:\\Users\\htsou\\CascadeProjects\\sh1mtbtw",
+  "summary": "C: copy deleted 2026-12-10 cleanup; surviving partial copy tracked as sh1mtbtw-e (E:)",
+  "local_path": null,
   "repos": {
    "dev": null,
    "public": null,
@@ -920,12 +920,12 @@
  {
   "id": "gameoptimizer",
   "name": "GameOptimizer + Ram clean up suite",
-  "lane": "private",
+  "lane": "private-rd",
   "cluster": "infra",
-  "state": "active",
+  "state": "r-d",
   "maturity": 2,
   "summary": "Runtime RAM/CPU/GPU optimization suite in daily use — GameOptimizerCpp tray (C++) plus ~60 Python tools (monitors, cleaners, homelab integration). Rescued from unversioned Desktop state into git 2026-12-10.",
-  "local_path": "C:UsershtsouDesktopRam clean up",
+  "local_path": "C:\\Users\\htsou\\Desktop\\Ram clean up",
   "repos": {
    "dev": null,
    "public": null,
@@ -938,6 +938,8 @@
    "optimization",
    "daily-use"
   ],
-  "next": "Relocate to CascadeProjects proper (exe currently running from Desktop path); pair with win11-lean static debloat layer."
+  "next": "Relocate to CascadeProjects proper (exe currently running from Desktop path); pair with win11-lean static debloat layer.",
+  "next_gate": "relocate exe off Desktop path into CascadeProjects; pair with win11-lean debloat layer",
+  "public": false
  }
 ]
