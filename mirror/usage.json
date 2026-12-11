@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T20:13:03.301Z",
-  "dispatches_total": 67,
+  "generated_at": "2026-12-11T21:08:46.583Z",
+  "dispatches_total": 69,
   "sessions": 8,
-  "messages": 46,
+  "messages": 47,
   "top_tools": [
     {
       "t": "(dispatch)",
@@ -21,24 +21,24 @@
       "c": 6
     },
     {
-      "t": "ops.status",
+      "t": "ops.sync",
       "c": 5
     },
     {
-      "t": "ops.sync",
-      "c": 3
+      "t": "ops.status",
+      "c": 5
     }
   ],
-  "avg_latency_ms": 3248,
+  "avg_latency_ms": 3182,
   "max_latency_ms": 37572,
   "approvals": [
     {
       "decision": "approved_error",
-      "c": 9
+      "c": 10
     },
     {
       "decision": "approved_executed",
-      "c": 12
+      "c": 13
     },
     {
       "decision": "reject",
@@ -46,5 +46,5 @@
     }
   ],
   "first_activity": "2026-12-05 17:05:11",
-  "last_activity": "2026-12-10 14:50:01"
+  "last_activity": "2026-12-11 20:26:41"
 }
