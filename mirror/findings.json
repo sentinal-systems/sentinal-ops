@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T01:57:59.498Z",
+  "generated_at": "2026-12-12T01:58:19.953Z",
   "build": "de9c1a0580f5d9861d89625444712b080311bf85",
   "host": "HAZACER",
   "findings": [
@@ -8,24 +8,24 @@
       "signature": "ca57a5ae8db3a671",
       "summary": "30 entities diverge from atlas — worst: myvtol(-100%,index-stale) homelab-ecosystem-c(-100%,index-stale) hl-flightsim-vr(-100%,index-stale) sandbox3d(-99%,index-stale) irnightvision(-97%,index-stale)",
       "first_seen": 1797040679490,
-      "last_seen": 1797040679490,
-      "seen_count": 1
+      "last_seen": 1797040699893,
+      "seen_count": 2
     },
     {
       "kind": "github-gaps",
       "signature": "9c86e84b7a2c40e0",
       "summary": "github: 0 unregistered repos, 29 remote-only of 61",
       "first_seen": 1797023325947,
-      "last_seen": 1797040679490,
-      "seen_count": 16
+      "last_seen": 1797040699893,
+      "seen_count": 17
     },
     {
       "kind": "ops-digest",
       "signature": "52b76923ee71d14b",
       "summary": "ops: 1 violations, 12 queue items open, 12 findings",
       "first_seen": 1797019983282,
-      "last_seen": 1797040679490,
-      "seen_count": 17
+      "last_seen": 1797040699893,
+      "seen_count": 18
     },
     {
       "kind": "proposal-emit",
