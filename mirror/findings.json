@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T02:22:07.894Z",
-  "build": "06650afb634bcab942ccf134a9e0739dcc9a922f",
+  "generated_at": "2026-12-12T02:25:44.408Z",
+  "build": "a99893793dc76c8d598081101eb9edead9a6498e",
   "host": "HAZACER",
   "findings": [
     {
@@ -8,24 +8,24 @@
       "signature": "c2db9732d65e6f35",
       "summary": "9 entities diverge from atlas [9 index-missing-files] — worst: irnightvision(-97%,index-missing-files: atlas saw newer content (2026-03-04T22:18:42.0000000Z) than ) thermalio(-96%,index-missing-files: atlas saw newer content (2026-12-11T22:06:30.2978352Z) than ) gametrainerpro(-31%,index-missing-files: atlas saw newer content (2026-12-12T01:33:35.8391888Z) than ) hyperforge(-22%,index-missing-files: atlas saw newer content (2026-12-12T01:31:16.2628292Z) than ) av-predecessors(-12%,index-missing-files: atlas saw newer content (2026-12-12T01:46:54.3698415Z) than )",
       "first_seen": 1797040745308,
-      "last_seen": 1797042127891,
-      "seen_count": 10
+      "last_seen": 1797042344404,
+      "seen_count": 11
     },
     {
       "kind": "github-gaps",
       "signature": "9c86e84b7a2c40e0",
       "summary": "github: 0 unregistered repos, 29 remote-only of 61",
       "first_seen": 1797023325947,
-      "last_seen": 1797042127891,
-      "seen_count": 27
+      "last_seen": 1797042344404,
+      "seen_count": 28
     },
     {
       "kind": "ops-digest",
       "signature": "52b76923ee71d14b",
       "summary": "ops: 1 violations, 12 queue items open, 12 findings",
       "first_seen": 1797019983282,
-      "last_seen": 1797042127891,
-      "seen_count": 28
+      "last_seen": 1797042344404,
+      "seen_count": 29
     },
     {
       "kind": "proposal-emit",
