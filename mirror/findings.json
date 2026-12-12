@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-12T01:45:24.285Z",
+  "generated_at": "2026-12-12T01:46:15.029Z",
   "build": "de9c1a0580f5d9861d89625444712b080311bf85",
   "host": "HAZACER",
   "findings": [
     {
       "kind": "estate-drift",
-      "signature": "866bc03c357107e4",
-      "summary": "30 entities diverge from atlas — worst: myvtol(-100%,scope-diff) homelab-ecosystem-c(-100%,scope-diff) hl-flightsim-vr(-100%,scope-diff) sandbox3d(-99%,scope-diff) irnightvision(-97%,index-missing-files)",
-      "first_seen": 1797039924128,
-      "last_seen": 1797039924128,
+      "signature": "2448e7e5b99955d2",
+      "summary": "2 entities diverge from atlas — worst: irnightvision(-97%,index-missing-files) thermalio(-96%,index-missing-files)",
+      "first_seen": 1797039974902,
+      "last_seen": 1797039974902,
       "seen_count": 1
     },
     {
@@ -16,16 +16,16 @@
       "signature": "9c86e84b7a2c40e0",
       "summary": "github: 0 unregistered repos, 29 remote-only of 61",
       "first_seen": 1797023325947,
-      "last_seen": 1797039924128,
-      "seen_count": 13
+      "last_seen": 1797039974902,
+      "seen_count": 14
     },
     {
       "kind": "ops-digest",
       "signature": "52b76923ee71d14b",
       "summary": "ops: 1 violations, 12 queue items open, 12 findings",
       "first_seen": 1797019983282,
-      "last_seen": 1797039924128,
-      "seen_count": 14
+      "last_seen": 1797039974902,
+      "seen_count": 15
     },
     {
       "kind": "proposal-emit",
