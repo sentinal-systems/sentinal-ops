@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-12T01:20:35.040Z",
-  "build": "ad8921be4ec0256f16857265f2365f0c6588c3e7",
+  "generated_at": "2026-12-12T01:40:29.292Z",
+  "build": "1ffefdbe5ca58f25e6c10d3f0004e13fb75b51f9",
   "host": "HAZACER",
   "findings": [
     {
       "kind": "estate-drift",
-      "signature": "8cebc5f51e0a5092",
-      "summary": "3 entities diverge from atlas — worst: bunker-builders(-100%,index-stale) gameoptimizer(-100%,index-stale) sentinal-copilot(-8%,index-stale)",
-      "first_seen": 1797023325947,
-      "last_seen": 1797038435029,
-      "seen_count": 11
+      "signature": "f306f041c05a171a",
+      "summary": "30 entities diverge from atlas — worst: myvtol(-100%,atlas-overcount) homelab-ecosystem-c(-100%,atlas-overcount) hl-flightsim-vr(-100%,atlas-overcount) sandbox3d(-99%,atlas-overcount) irnightvision(-97%,index-missing-files)",
+      "first_seen": 1797039629284,
+      "last_seen": 1797039629284,
+      "seen_count": 1
     },
     {
       "kind": "github-gaps",
       "signature": "9c86e84b7a2c40e0",
       "summary": "github: 0 unregistered repos, 29 remote-only of 61",
       "first_seen": 1797023325947,
-      "last_seen": 1797038435029,
-      "seen_count": 11
+      "last_seen": 1797039629284,
+      "seen_count": 12
     },
     {
       "kind": "ops-digest",
       "signature": "52b76923ee71d14b",
       "summary": "ops: 1 violations, 12 queue items open, 12 findings",
       "first_seen": 1797019983282,
-      "last_seen": 1797038435029,
-      "seen_count": 12
+      "last_seen": 1797039629284,
+      "seen_count": 13
     },
     {
       "kind": "proposal-emit",
