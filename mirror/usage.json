@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T02:11:05.125Z",
-  "dispatches_total": 69,
-  "sessions": 8,
-  "messages": 52,
+  "generated_at": "2026-12-12T02:18:39.529Z",
+  "dispatches_total": 70,
+  "sessions": 9,
+  "messages": 54,
   "top_tools": [
     {
       "t": "(dispatch)",
-      "c": 44
+      "c": 46
     },
     {
       "t": "estate.move_file",
@@ -29,8 +29,8 @@
       "c": 5
     }
   ],
-  "avg_latency_ms": 3182,
-  "max_latency_ms": 37572,
+  "avg_latency_ms": 4071,
+  "max_latency_ms": 87586,
   "approvals": [
     {
       "decision": "approved_error",
@@ -46,5 +46,5 @@
     }
   ],
   "first_activity": "2026-12-05 17:05:11",
-  "last_activity": "2026-12-11 20:26:41"
+  "last_activity": "2026-12-12 02:15:33"
 }
