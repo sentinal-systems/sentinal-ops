@@ -5,9 +5,9 @@
     {
       "rank": 1,
       "entity": "rtx-audio-visualizer",
-      "item": "Flagship adjudication — modes 72-79 batch + 12 OK modes need eyes",
+      "item": "ARTISTIC RETRY (replaces/supersedes mode-list rework): engine+brain+RDMA proven — the gap is purely the art layer. RTXAV has ~no users/downloads so breaking changes are free. Direction: proven GPU techniques (volumetric raymarch, SDF world, particle flow fields, feedback evolution) as standalone mode shaders, iterate edit→F5→look per AGENTS.md discipline; NOT per-mode HLSL research projects. Flagship-first: one scene at full 8ms budget to reference quality, then mass-produce. Brain bindings trivial vs look-dev. Dogfood note: operator runs RTXAV daily + sentinal-hall (web/lite sibling) — retry principles should stay portable to the web surface.",
       "state": "open",
-      "queued_utc": null,
+      "queued_utc": "2026-12-12T02:38:35.723Z",
       "last_action_utc": null
     },
     {
@@ -97,14 +97,6 @@
       "state": "open",
       "queued_utc": "2026-12-10",
       "last_action_utc": null
-    },
-    {
-      "rank": 13,
-      "entity": "rtx-audio-visualizer",
-      "item": "ARTISTIC RETRY (replaces/supersedes mode-list rework): engine+brain+RDMA proven — the gap is purely the art layer. RTXAV has ~no users/downloads so breaking changes are free. Direction: proven GPU techniques (volumetric raymarch, SDF world, particle flow fields, feedback evolution) as standalone mode shaders, iterate edit→F5→look per AGENTS.md discipline; NOT per-mode HLSL research projects. Flagship-first: one scene at full 8ms budget to reference quality, then mass-produce. Brain bindings trivial vs look-dev.",
-      "state": "open",
-      "queued_utc": "2026-12-12T02:38:35.723Z",
-      "last_action_utc": null
     }
   ],
   "done": [
@@ -143,6 +135,15 @@
       "queued_utc": "2026-12-04",
       "last_action_utc": "2026-12-04",
       "archived_rank": 14
+    },
+    {
+      "rank": 2,
+      "entity": "rtx-audio-visualizer",
+      "item": "Flagship adjudication — modes 72-79 batch + 12 OK modes need eyes — SUPERSEDED by artistic retry (rank below); adjudication folded into retry scope",
+      "state": "done",
+      "queued_utc": null,
+      "last_action_utc": "2026-12-12T02:39:57.863Z",
+      "archived_rank": 2
     }
   ]
 }
