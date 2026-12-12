@@ -97,6 +97,14 @@
       "state": "open",
       "queued_utc": "2026-12-10",
       "last_action_utc": null
+    },
+    {
+      "rank": 13,
+      "entity": "rtx-audio-visualizer",
+      "item": "ARTISTIC RETRY (replaces/supersedes mode-list rework): engine+brain+RDMA proven — the gap is purely the art layer. RTXAV has ~no users/downloads so breaking changes are free. Direction: proven GPU techniques (volumetric raymarch, SDF world, particle flow fields, feedback evolution) as standalone mode shaders, iterate edit→F5→look per AGENTS.md discipline; NOT per-mode HLSL research projects. Flagship-first: one scene at full 8ms budget to reference quality, then mass-produce. Brain bindings trivial vs look-dev.",
+      "state": "open",
+      "queued_utc": "2026-12-12T02:38:35.723Z",
+      "last_action_utc": null
     }
   ],
   "done": [
