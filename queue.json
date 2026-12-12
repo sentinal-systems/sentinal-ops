@@ -1,102 +1,140 @@
-﻿{
-    "version": "0.1",
-    "note": "Operator-owned pull-list. Rank = pull order (lower first). Reorder = operator edit or validated proposal.",
-    "queue": [
-        {
-            "rank": 1,
-            "entity": "sentinal-hall",
-            "item": "Web audio-visualizer shipped: sentinal-systems.uk/hall live + verified across desktop/browser/mobile surfaces",
-            "state": "done"
-        },
-        {
-            "rank": 2,
-            "entity": "rtx-audio-visualizer",
-            "item": "Flagship adjudication — modes 72-79 batch + 12 OK modes need eyes",
-            "state": "open"
-        },
-        {
-            "rank": 3,
-            "entity": "patch-bay",
-            "item": "Headless entry — file inbox/CLI into ValidateDef→SaveDefFile→RegisterRuntimeMode",
-            "state": "open"
-        },
-        {
-            "rank": 4,
-            "entity": "showcontrol-engine",
-            "item": "Write matrix/analyzer contract doc (the show-control SEAM)",
-            "state": "open"
-        },
-        {
-            "rank": 5,
-            "entity": "rtx-audio-visualizer",
-            "item": "generative — DX12U work-graph showcase pass (deferred infra job)",
-            "state": "open"
-        },
-        {
-            "rank": 6,
-            "entity": "monitoring-siblings",
-            "item": "Consolidation plan — fold dashboard swarm behind weather-radar hub",
-            "state": "open"
-        },
-        {
-            "rank": 7,
-            "entity": "resonatex",
-            "item": "Grow feed to L3-L6; promote seam contract to v1.0 at next gate",
-            "state": "open"
-        },
-        {
-            "rank": 8,
-            "entity": "nameguard",
-            "item": "Record shipped version + release evidence (tag/asset) — source home now declared at E:\\CascadeProjects\\NameGuard",
-            "state": "open"
-        },
-        {
-            "rank": 9,
-            "entity": "sentinal-atlas",
-            "item": "Prototype ecosystem mapper — scan declared roots, snapshot footprints, treemap + contract-graph view, diff over time",
-            "state": "open"
-        },
-        {
-            "rank": 10,
-            "entity": "sentinal-doctrine",
-            "item": "Reconcile RULES.json + registry against Desktop canon (DOCTRINE.md, PRODUCTS.md, BIBLE) — ops layer derives from canon",
-            "state": "open"
-        },
-        {
-            "rank": 11,
-            "entity": "windsurf-spikes",
-            "item": "Adjudicate leftover dirs (worldview, mct, pcview, FileConverter, MyVTOL, SphereVegas, GMA) — keep vs archive",
-            "state": "open"
-        },
-        {
-            "rank": 12,
-            "entity": "sonos-bridge",
-            "item": "POC: WASAPI loopback -> PCM HTTP stream -> AVTransport trigger to one Sonos zone (SCOPE.md written)",
-            "state": "done"
-        },
-        {
-            "rank": 12,
-            "entity": "sentinal-hall",
-            "item": "POC: Electron + WebGPU spectrum rendered off /live.wav or ResonateX bridge feed — Deck mode first (SCOPE.md written) — SHIPPED: Deck+Hall+browser lane live (SCOPE.md verified)",
-            "state": "done"
-        },
-        {
-            "rank": 13,
-            "entity": "homelab-stack",
-            "item": "Admission gate — supervised validation of network-mutating class, single working entry point (portal + rest_api fixes), untrack 8.1GB LFS junk, README reconcile; then adjudicate 14 member dirs vs canonical repo",
-            "state": "open"
-        },
-        {
-            "rank": 14,
-            "entity": "archive-sentinel",
-            "item": "Scaffold on workstation skeleton + Time Machine Search slice 1: domain/URL → Wayback CDX timeline; then Availability + SPN probe (SCOPE.md written) — SHIPPED: v0.1.0 live at /product-5 + /archive/, downloads sealed+verified, API proxy + timer active (2026-12-04)",
-            "state": "done"
-        },
-        {
-            "rank": 15,
-            "entity": "sentinal-systems-website",
-            "item": "Snapshot model for sentinalsystems-web-current: repo should capture the ENTIRE deployed site (nginx configs, systemd units, deploy runbooks, surfaces manifest) not just the React app — decide snapshot cadence/mechanism, then implement. Deferred per operator 2026-12-10.",
-            "state": "open"
-        }
-    ]
+{
+  "version": "0.1",
+  "note": "rank = pull order over OPEN items, dense 1..N (queue-normalize.mjs). done[] = archive. queued_utc null = unknown age.",
+  "queue": [
+    {
+      "rank": 1,
+      "entity": "rtx-audio-visualizer",
+      "item": "Flagship adjudication — modes 72-79 batch + 12 OK modes need eyes",
+      "state": "open",
+      "queued_utc": null,
+      "last_action_utc": null
+    },
+    {
+      "rank": 2,
+      "entity": "patch-bay",
+      "item": "Headless entry — file inbox/CLI into ValidateDef→SaveDefFile→RegisterRuntimeMode",
+      "state": "open",
+      "queued_utc": null,
+      "last_action_utc": null
+    },
+    {
+      "rank": 3,
+      "entity": "showcontrol-engine",
+      "item": "Write matrix/analyzer contract doc (the show-control SEAM)",
+      "state": "open",
+      "queued_utc": null,
+      "last_action_utc": null
+    },
+    {
+      "rank": 4,
+      "entity": "rtx-audio-visualizer",
+      "item": "generative — DX12U work-graph showcase pass (deferred infra job)",
+      "state": "open",
+      "queued_utc": null,
+      "last_action_utc": null
+    },
+    {
+      "rank": 5,
+      "entity": "monitoring-siblings",
+      "item": "Consolidation plan — fold dashboard swarm behind weather-radar hub",
+      "state": "open",
+      "queued_utc": null,
+      "last_action_utc": null
+    },
+    {
+      "rank": 6,
+      "entity": "resonatex",
+      "item": "Grow feed to L3-L6; promote seam contract to v1.0 at next gate",
+      "state": "open",
+      "queued_utc": null,
+      "last_action_utc": null
+    },
+    {
+      "rank": 7,
+      "entity": "nameguard",
+      "item": "Record shipped version + release evidence (tag/asset) — source home now declared at E:\\CascadeProjects\\NameGuard",
+      "state": "open",
+      "queued_utc": null,
+      "last_action_utc": null
+    },
+    {
+      "rank": 8,
+      "entity": "sentinal-atlas",
+      "item": "Prototype ecosystem mapper — scan declared roots, snapshot footprints, treemap + contract-graph view, diff over time",
+      "state": "open",
+      "queued_utc": null,
+      "last_action_utc": null
+    },
+    {
+      "rank": 9,
+      "entity": "sentinal-doctrine",
+      "item": "Reconcile RULES.json + registry against Desktop canon (DOCTRINE.md, PRODUCTS.md, BIBLE) — ops layer derives from canon",
+      "state": "open",
+      "queued_utc": null,
+      "last_action_utc": null
+    },
+    {
+      "rank": 10,
+      "entity": "windsurf-spikes",
+      "item": "Adjudicate leftover dirs (worldview, mct, pcview, FileConverter, MyVTOL, SphereVegas, GMA) — keep vs archive",
+      "state": "open",
+      "queued_utc": null,
+      "last_action_utc": null
+    },
+    {
+      "rank": 11,
+      "entity": "homelab-stack",
+      "item": "Admission gate — supervised validation of network-mutating class, single working entry point (portal + rest_api fixes), untrack 8.1GB LFS junk, README reconcile; then adjudicate 14 member dirs vs canonical repo",
+      "state": "open",
+      "queued_utc": null,
+      "last_action_utc": null
+    },
+    {
+      "rank": 12,
+      "entity": "sentinal-systems-website",
+      "item": "Snapshot model for sentinalsystems-web-current: repo should capture the ENTIRE deployed site (nginx configs, systemd units, deploy runbooks, surfaces manifest) not just the React app — decide snapshot cadence/mechanism, then implement. Deferred per operator 2026-12-10.",
+      "state": "open",
+      "queued_utc": "2026-12-10",
+      "last_action_utc": null
+    }
+  ],
+  "done": [
+    {
+      "rank": 1,
+      "entity": "sentinal-hall",
+      "item": "Web audio-visualizer shipped: sentinal-systems.uk/hall live + verified across desktop/browser/mobile surfaces",
+      "state": "done",
+      "queued_utc": null,
+      "last_action_utc": null,
+      "archived_rank": 1
+    },
+    {
+      "rank": 12,
+      "entity": "sonos-bridge",
+      "item": "POC: WASAPI loopback -> PCM HTTP stream -> AVTransport trigger to one Sonos zone (SCOPE.md written)",
+      "state": "done",
+      "queued_utc": "2026-12-04",
+      "last_action_utc": "2026-12-04",
+      "archived_rank": 12
+    },
+    {
+      "rank": 12,
+      "entity": "sentinal-hall",
+      "item": "POC: Electron + WebGPU spectrum rendered off /live.wav or ResonateX bridge feed — Deck mode first (SCOPE.md written) — SHIPPED: Deck+Hall+browser lane live (SCOPE.md verified)",
+      "state": "done",
+      "queued_utc": null,
+      "last_action_utc": null,
+      "archived_rank": 12
+    },
+    {
+      "rank": 14,
+      "entity": "archive-sentinel",
+      "item": "Scaffold on workstation skeleton + Time Machine Search slice 1: domain/URL → Wayback CDX timeline; then Availability + SPN probe (SCOPE.md written) — SHIPPED: v0.1.0 live at /product-5 + /archive/, downloads sealed+verified, API proxy + timer active (2026-12-04)",
+      "state": "done",
+      "queued_utc": "2026-12-04",
+      "last_action_utc": "2026-12-04",
+      "archived_rank": 14
+    }
+  ]
 }

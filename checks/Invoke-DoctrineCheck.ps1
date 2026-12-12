@@ -121,6 +121,25 @@ foreach ($q in $queue.queue) {
   }
 }
 
+# ---------- queue staleness ----------
+# queued_utc stamps when work entered the board; last_action_utc when it last
+# moved. Open items that never move surface as findings every check run —
+# repeated surfacing IS the alert. null queued_utc = unknown age, reported once.
+$now = Get-Date
+$unstamped = @()
+foreach ($q in ($queue.queue | Where-Object state -eq 'open')) {
+  if (-not $q.queued_utc) { $unstamped += $q.entity; continue }
+  $ageDays = [math]::Round(($now - [datetime]$q.queued_utc).TotalDays, 1)
+  if ($ageDays -gt 45) {
+    Add-Finding $q.entity 'queue-stale' 'note' "open $ageDays days — no action recorded; consider actioning, re-ranking, or archiving"
+  } elseif ($ageDays -gt 14) {
+    Add-Finding $q.entity 'queue-stale' 'note' "open $ageDays days — aging on the board"
+  }
+}
+if ($unstamped.Count -gt 0) {
+  Add-Finding 'queue' 'queue-unstamped' 'note' "$($unstamped.Count) open items lack queued_utc (unknown age): $($unstamped -join ', ')"
+}
+
 # ---------- journal schema (shared cognition layer) ----------
 # journal/SCHEMA.md is the contract; this is its enforcement. Malformed
 # lines break copilot ingest idempotency — fail loud, fix cheap.
