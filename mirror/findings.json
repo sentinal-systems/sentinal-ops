@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T23:12:05.016Z",
-  "build": "95ffe116802af4529924b947737eb3f764f38cc7",
+  "generated_at": "2026-12-12T00:09:19.381Z",
+  "build": "ad8921be4ec0256f16857265f2365f0c6588c3e7",
   "host": "HAZACER",
   "findings": [
     {
@@ -8,24 +8,24 @@
       "signature": "8cebc5f51e0a5092",
       "summary": "3 entities diverge from atlas — worst: bunker-builders(-100%,index-stale) gameoptimizer(-100%,index-stale) sentinal-copilot(-8%,index-stale)",
       "first_seen": 1797023325947,
-      "last_seen": 1797030725013,
-      "seen_count": 6
+      "last_seen": 1797034159189,
+      "seen_count": 7
     },
     {
       "kind": "github-gaps",
       "signature": "9c86e84b7a2c40e0",
       "summary": "github: 0 unregistered repos, 29 remote-only of 61",
       "first_seen": 1797023325947,
-      "last_seen": 1797030725013,
-      "seen_count": 6
+      "last_seen": 1797034159189,
+      "seen_count": 7
     },
     {
       "kind": "ops-digest",
       "signature": "52b76923ee71d14b",
       "summary": "ops: 1 violations, 12 queue items open, 12 findings",
       "first_seen": 1797019983282,
-      "last_seen": 1797030725013,
-      "seen_count": 7
+      "last_seen": 1797034159189,
+      "seen_count": 8
     },
     {
       "kind": "proposal-emit",
