@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T01:59:05.327Z",
+  "generated_at": "2026-12-12T01:59:13.478Z",
   "build": "de9c1a0580f5d9861d89625444712b080311bf85",
   "host": "HAZACER",
   "findings": [
@@ -8,24 +8,24 @@
       "signature": "c2db9732d65e6f35",
       "summary": "9 entities diverge from atlas — worst: irnightvision(-97%,index-missing-files) thermalio(-96%,index-missing-files) gametrainerpro(-31%,index-missing-files) hyperforge(-22%,index-missing-files) av-predecessors(-12%,index-missing-files)",
       "first_seen": 1797040745308,
-      "last_seen": 1797040745308,
-      "seen_count": 1
+      "last_seen": 1797040753428,
+      "seen_count": 2
     },
     {
       "kind": "github-gaps",
       "signature": "9c86e84b7a2c40e0",
       "summary": "github: 0 unregistered repos, 29 remote-only of 61",
       "first_seen": 1797023325947,
-      "last_seen": 1797040745308,
-      "seen_count": 18
+      "last_seen": 1797040753428,
+      "seen_count": 19
     },
     {
       "kind": "ops-digest",
       "signature": "52b76923ee71d14b",
       "summary": "ops: 1 violations, 12 queue items open, 12 findings",
       "first_seen": 1797019983282,
-      "last_seen": 1797040745308,
-      "seen_count": 19
+      "last_seen": 1797040753428,
+      "seen_count": 20
     },
     {
       "kind": "proposal-emit",
