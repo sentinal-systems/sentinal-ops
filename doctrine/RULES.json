@@ -15,7 +15,8 @@
       "params": {
         "lane": ["product", "pipeline", "r-d", "infra", "private-rd", "archived"],
         "state": ["spike", "r-d", "pipeline", "product", "released", "archived"],
-        "cluster": ["show-control", "local-ai", "world-engine", "monitoring", "infra", "game-tooling"]
+        "cluster": ["show-control", "local-ai", "world-engine", "monitoring", "infra", "game-tooling"],
+        "delivery": ["local-first", "self-hosted", "saas"]
       },
       "desc": "Enum fields carry only declared values."
     },
@@ -30,8 +31,8 @@
       "id": "product-has-home",
       "scope": "entity",
       "type": "state-requires-any",
-      "params": { "state": "product", "requiresAny": ["repos.dev", "local_path"] },
-      "desc": "state=product requires a declared dev repo or local path."
+      "params": { "state": "product", "requiresAny": ["repos.dev", "local_path", "deployments"] },
+      "desc": "state=product requires a declared dev repo, local path, or deployment surface."
     },
     {
       "id": "private-rd-never-public",
@@ -67,6 +68,27 @@
       "type": "claims-field-in",
       "params": { "field": "claims.endpoints", "allowed_pattern": "^localhost|^127\\.0\\.0\\.1" },
       "desc": "Declared endpoints may only be local — sovereignty check."
+    },
+    {
+      "id": "deployments-shape",
+      "scope": "entity",
+      "type": "array-shape",
+      "params": { "field": "deployments", "required": ["kind", "ref"], "kind_enum": ["vps-service", "static-site", "domain", "app-store", "remote-repo"], "no_raw_ip": true },
+      "desc": "deployments[] entries need kind+ref; kind in enum; refs are hostnames/identifiers, never raw IPs."
+    },
+    {
+      "id": "deps-shape",
+      "scope": "entity",
+      "type": "array-shape",
+      "params": { "field": "deps_external", "required": ["name", "required", "degrades"] },
+      "desc": "deps_external[] entries declare name + required + degrades — third-party consumption is explicit, never silent."
+    },
+    {
+      "id": "external-deps-degrade",
+      "scope": "entity",
+      "type": "custom",
+      "params": { "rule": "deps_external entry with required:true must carry rail:'commercial' (billing/payments only); everything else must degrade" },
+      "desc": "Core function must survive third-party absence. required:true allowed only for non-core commercial rails."
     },
     {
       "id": "queue-refs-valid",

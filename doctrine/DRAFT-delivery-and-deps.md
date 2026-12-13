@@ -1,7 +1,7 @@
 # DRAFT — delivery model & external-dependency declaration
 
-**Status:** draft for operator sign-off — NOT enacted
-**Date:** 2026-12-13
+**Status:** RATIFIED 2026-12-13 — operator answers incorporated, enacting
+**Date:** 2026-12-13 → ratified 2026-12-13
 **Touches:** registry/SCHEMA.md, doctrine/RULES.json, checks/Invoke-DoctrineCheck.ps1,
 copilot handlers (github-gaps, estateDrift), Sentinal-Doctrine (canon amendment)
 
@@ -118,12 +118,19 @@ degrades honestly (the §9.6 maturity rule applied to business deps).
 - No auto-violation for missing `delivery` — undeclared is honest
   "not yet classified," same as `cluster: null`
 
-## Open questions for operator
+## Operator rulings (2026-12-13)
 
-1. Should `delivery` feed maturity scoring, or stay purely descriptive?
-2. `deps_external.required: true` on a `saas` product — allowed, or
-   does doctrine want SaaS core function to also degrade? ("does not
-   assume the cloud" suggests degrade; billing is the obvious exception)
-3. Canon amendment wording: doctrine needs one line — *"Hosting is a
-   delivery choice; dependency is a sovereignty question. We host our
-   own SaaS; we do not silently consume others'."*
+1. **`delivery` is purely descriptive** — axis/filter in the portal,
+   never a maturity gate. A local-first CLI and a SaaS web product can
+   both be 100% mature.
+2. **`deps_external.required: true` allowed for non-core commercial
+   rails** (billing/payments — nobody self-hosts card processing), while
+   **core product function must degrade gracefully** without third-party
+   APIs. Commercial viability without compromising operational
+   independence.
+3. **Canon line approved verbatim:** *"Hosting is a delivery choice;
+   dependency is a sovereignty question. We host our own SaaS; we do not
+   silently consume others'."* — fits DOCTRINE.md.
+4. **Security hygiene:** never raw IPv4 in registry/deployments — use
+   hostnames (e.g. `sentinal-systems.uk`). Mirrored/public registry
+   files must not expose server IPs.

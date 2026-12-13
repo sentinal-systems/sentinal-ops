@@ -61,13 +61,39 @@ foreach ($e in $entities) {
       Add-Finding $e.id 'released-has-evidence' 'fail' "state=released but no release with tag"
     }
   }
-  # product => repos.dev or local_path
-  if ($e.state -eq 'product' -and -not $e.repos.dev -and -not $e.local_path) {
-    Add-Finding $e.id 'product-has-home' 'fail' "product with no repo or path declared"
+  # product => repos.dev or local_path or deployments[]
+  $hasDeployments = $null -ne $e.deployments -and @($e.deployments | Where-Object { $_ }).Count -gt 0
+  if ($e.state -eq 'product' -and -not $e.repos.dev -and -not $e.local_path -and -not $hasDeployments) {
+    Add-Finding $e.id 'product-has-home' 'fail' "product with no repo, path, or deployment declared"
   }
   # private-rd => public:false
   if ($e.lane -eq 'private-rd' -and $e.public -ne $false) {
     Add-Finding $e.id 'private-rd-never-public' 'fail' "private-rd without public:false"
+  }
+  # deployments[] shape — kind+ref required, kind enum, NO raw IPs
+  # (mirrored/public registry must not expose server addresses)
+  $depKinds = @('vps-service','static-site','domain','app-store','remote-repo')
+  foreach ($d in @($e.deployments | Where-Object { $_ })) {
+    if (-not $d.kind -or -not $d.ref) {
+      Add-Finding $e.id 'deployments-shape' 'fail' "deployment missing kind/ref: $($d | ConvertTo-Json -Compress)"
+    } else {
+      if ($d.kind -notin $depKinds) { Add-Finding $e.id 'deployments-shape' 'fail' "deployment kind '$($d.kind)' not in enum" }
+      $blob = "$($d.ref) $($d.evidence)"
+      if ($blob -match '\b\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}\b') {
+        Add-Finding $e.id 'deployments-shape' 'fail' "deployment exposes raw IP — use hostname: $($d.ref)"
+      }
+    }
+  }
+  # deps_external[] shape + degrade rule — third-party consumption is
+  # declared honestly; required:true only survives on commercial rails
+  # (billing/payments). Everything else must degrade without the dep.
+  foreach ($dep in @($e.deps_external | Where-Object { $_ })) {
+    if (-not $dep.name -or $null -eq $dep.required -or -not $dep.degrades) {
+      Add-Finding $e.id 'deps-shape' 'fail' "deps_external entry missing name/required/degrades: $($dep | ConvertTo-Json -Compress)"
+    }
+    if ($dep.required -eq $true -and $dep.rail -ne 'commercial') {
+      Add-Finding $e.id 'external-deps-degrade' 'fail' "required third-party dep '$($dep.name)' — core must degrade or mark rail:commercial"
+    }
   }
   # declared paths exist
   if ($e.local_path) {

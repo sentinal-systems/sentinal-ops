@@ -33,10 +33,13 @@ objects. The checker (`checks/Invoke-DoctrineCheck.ps1`) enforces this.
 | `parent` | string\|null | id of owning entity (e.g. a feature inside a product) |
 | `public` | bool | default true for products; `private-rd` must be false |
 | `doctrine_notes` | string[] | open doctrine findings |
+| `delivery` | enum\|null | `local-first` \| `self-hosted` \| `saas` — descriptive only, never a maturity gate (DRAFT-delivery-and-deps, ratified 2026-12-13) |
+| `deployments` | array | `{kind, ref, evidence}` — declared operational surfaces; `kind`: `vps-service` \| `static-site` \| `domain` \| `app-store` \| `remote-repo`. **Never raw IPs — hostnames only.** Non-empty deployments + `local_path: null` = `remote-declared` entity (coverage is remote, not missing) |
+| `deps_external` | array | `{name, required, rail?, degrades}` — declared third-party service consumption. `required: true` forbidden unless `rail: "commercial"` (billing/payments — nobody self-hosts card processing); everything else must degrade honestly |
 
 ## State-transition evidence
 
 - `released` requires non-empty `releases[]` with a tag.
-- `product` requires `repos.dev` or `local_path`.
+- `product` requires `repos.dev` or `local_path` or non-empty `deployments[]`.
 - `private-rd` entities must set `public: false` — never projected
   to public surfaces.

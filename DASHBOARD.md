@@ -1,6 +1,6 @@
 ﻿# SENTINAL SYSTEMS UK — Ops Dashboard
 
-_generated: 2026-12-12T01:39:29Z · 170 entities · 0 violations · 0 unverifiable_
+_generated: 2026-12-13T15:32:50Z · 170 entities · 0 violations · 0 unverifiable_
 
 ## PRODUCT
 
@@ -8,8 +8,8 @@ _generated: 2026-12-12T01:39:29Z · 170 entities · 0 violations · 0 unverifiab
 |---|---|---|---|---|---|
 | Semi to Stage | released | ★★ | 0.2.0 | v0.3 iteration — XR horizon, live telemetry, venue-spec ingestion lanes | ok |
 | RTX Audio Visualizer | released | ★★★ | 1.1.0 | Flagship adjudication (modes 72-79 + OK batch); generative showcase pass; hea... | ok |
-| Sentinal Web (hosted globe) | product | ★★★ | — | Record deploy details (VPS service/paths) as evidence; declare version. | ok |
-| Sentinal Systems website | product | ★★★ | — | Record deploy target (VPS path/service) as evidence; note auto-propagation co... | ok |
+| Sentinal Web (hosted globe) | product | ★★★ | — | Declare version + release evidence; keep deployment refs current. | ok |
+| Sentinal Systems website | product | ★★★ | — | Record exact VPS unit/path at next deploy audit; note auto-propagation contra... | ok |
 | OSINT Sentinal Workstation | product | ★★★ | — | Keep canonical contract healthy; port budget/residency lessons back from prod... | ok |
 | NameGuard | product | ★★★ | — | Record shipped version + release evidence (tag/asset) so the release claim is... | ok |
 | Sentinel SDK | product | ★★★ | — | Record version + confirm consumption contract with HyperForge. | ok |
@@ -186,22 +186,18 @@ _generated: 2026-12-12T01:39:29Z · 170 entities · 0 violations · 0 unverifiab
 
 ## QUEUE
 
-1. **sentinal-hall** — Web audio-visualizer shipped: sentinal-systems.uk/hall live + verified across desktop/browser/mobile surfaces _[done]_
-2. **rtx-audio-visualizer** — Flagship adjudication — modes 72-79 batch + 12 OK modes need eyes _[open]_
-3. **patch-bay** — Headless entry — file inbox/CLI into ValidateDef→SaveDefFile→RegisterRuntimeMode _[open]_
-4. **showcontrol-engine** — Write matrix/analyzer contract doc (the show-control SEAM) _[open]_
-5. **rtx-audio-visualizer** — generative — DX12U work-graph showcase pass (deferred infra job) _[open]_
-6. **monitoring-siblings** — Consolidation plan — fold dashboard swarm behind weather-radar hub _[open]_
-7. **resonatex** — Grow feed to L3-L6; promote seam contract to v1.0 at next gate _[open]_
-8. **nameguard** — Record shipped version + release evidence (tag/asset) — source home now declared at E:\CascadeProjects\NameGuard _[open]_
-9. **sentinal-atlas** — Prototype ecosystem mapper — scan declared roots, snapshot footprints, treemap + contract-graph view, diff over time _[open]_
-10. **sentinal-doctrine** — Reconcile RULES.json + registry against Desktop canon (DOCTRINE.md, PRODUCTS.md, BIBLE) — ops layer derives from canon _[open]_
-11. **windsurf-spikes** — Adjudicate leftover dirs (worldview, mct, pcview, FileConverter, MyVTOL, SphereVegas, GMA) — keep vs archive _[open]_
-12. **sentinal-hall** — POC: Electron + WebGPU spectrum rendered off /live.wav or ResonateX bridge feed — Deck mode first (SCOPE.md written) — SHIPPED: Deck+Hall+browser lane live (SCOPE.md verified) _[done]_
-12. **sonos-bridge** — POC: WASAPI loopback -> PCM HTTP stream -> AVTransport trigger to one Sonos zone (SCOPE.md written) _[done]_
-13. **homelab-stack** — Admission gate — supervised validation of network-mutating class, single working entry point (portal + rest_api fixes), untrack 8.1GB LFS junk, README reconcile; then adjudicate 14 member dirs vs canonical repo _[open]_
-14. **archive-sentinel** — Scaffold on workstation skeleton + Time Machine Search slice 1: domain/URL → Wayback CDX timeline; then Availability + SPN probe (SCOPE.md written) — SHIPPED: v0.1.0 live at /product-5 + /archive/, downloads sealed+verified, API proxy + timer active (2026-12-04) _[done]_
-15. **sentinal-systems-website** — Snapshot model for sentinalsystems-web-current: repo should capture the ENTIRE deployed site (nginx configs, systemd units, deploy runbooks, surfaces manifest) not just the React app — decide snapshot cadence/mechanism, then implement. Deferred per operator 2026-12-10. _[open]_
+1. **rtx-audio-visualizer** — ARTISTIC RETRY (replaces/supersedes mode-list rework): engine+brain+RDMA proven — the gap is purely the art layer. RTXAV has ~no users/downloads so breaking changes are free. Direction: proven GPU techniques (volumetric raymarch, SDF world, particle flow fields, feedback evolution) as standalone mode shaders, iterate edit→F5→look per AGENTS.md discipline; NOT per-mode HLSL research projects. Flagship-first: one scene at full 8ms budget to reference quality, then mass-produce. Brain bindings trivial vs look-dev. Dogfood note: operator runs RTXAV daily + sentinal-hall (web/lite sibling) — retry principles should stay portable to the web surface. _[open]_
+2. **patch-bay** — Headless entry — file inbox/CLI into ValidateDef→SaveDefFile→RegisterRuntimeMode _[open]_
+3. **showcontrol-engine** — Write matrix/analyzer contract doc (the show-control SEAM) _[open]_
+4. **rtx-audio-visualizer** — generative — DX12U work-graph showcase pass (deferred infra job) _[open]_
+5. **monitoring-siblings** — Consolidation plan — fold dashboard swarm behind weather-radar hub _[open]_
+6. **resonatex** — Grow feed to L3-L6; promote seam contract to v1.0 at next gate _[open]_
+7. **nameguard** — Record shipped version + release evidence (tag/asset) — source home now declared at E:\CascadeProjects\NameGuard _[open]_
+8. **sentinal-atlas** — Prototype ecosystem mapper — scan declared roots, snapshot footprints, treemap + contract-graph view, diff over time _[open]_
+9. **sentinal-doctrine** — Reconcile RULES.json + registry against Desktop canon (DOCTRINE.md, PRODUCTS.md, BIBLE) — ops layer derives from canon _[open]_
+10. **windsurf-spikes** — Adjudicate leftover dirs (worldview, mct, pcview, FileConverter, MyVTOL, SphereVegas, GMA) — keep vs archive _[open]_
+11. **homelab-stack** — Admission gate — supervised validation of network-mutating class, single working entry point (portal + rest_api fixes), untrack 8.1GB LFS junk, README reconcile; then adjudicate 14 member dirs vs canonical repo _[open]_
+12. **sentinal-systems-website** — Snapshot model for sentinalsystems-web-current: repo should capture the ENTIRE deployed site (nginx configs, systemd units, deploy runbooks, surfaces manifest) not just the React app — decide snapshot cadence/mechanism, then implement. Deferred per operator 2026-12-10. _[open]_
 
 ## FINDINGS
 
@@ -211,7 +207,8 @@ _generated: 2026-12-12T01:39:29Z · 170 entities · 0 violations · 0 unverifiab
 - **NOTE** `world-war-legion` [local-path-exists]: working tree dirty (1 change(s))
 - **NOTE** `hl-dx11` [local-path-exists]: working tree dirty (135 change(s))
 - **NOTE** `resonatex` [local-path-exists]: working tree dirty (1 change(s))
-- **NOTE** `queue` [queue-unstamped]: 11 open items lack queued_utc (unknown age): rtx-audio-visualizer, patch-bay, showcontrol-engine, rtx-audio-visualizer, monitoring-siblings, resonatex, nameguard, sentinal-atlas, sentinal-doctrine, windsurf-spikes, homelab-stack
+- **NOTE** `sentinal-copilot` [local-path-exists]: working tree dirty (4 change(s))
+- **NOTE** `queue` [queue-unstamped]: 10 open items lack queued_utc (unknown age): patch-bay, showcontrol-engine, rtx-audio-visualizer, monitoring-siblings, resonatex, nameguard, sentinal-atlas, sentinal-doctrine, windsurf-spikes, homelab-stack
 
 ## LEDGER (latest)
 
