@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T01:26:00.911Z",
+  "generated_at": "2026-12-13T01:30:14.926Z",
   "build": "20fb6a953baa77c10af00c3b9f3f100e3fa1b853",
   "host": "HAZACER",
   "findings": [
@@ -8,24 +8,24 @@
       "signature": "2448e7e5b99955d2",
       "summary": "2 entities diverge from atlas [2 index-missing-files] — worst: irnightvision(-97%,index-missing-files: atlas saw newer content (2026-03-04T22:18:42.0000000Z) than ) thermalio(-96%,index-missing-files: atlas saw newer content (2026-12-11T22:06:30.2978352Z) than )",
       "first_seen": 1797124675344,
-      "last_seen": 1797125160904,
-      "seen_count": 3
+      "last_seen": 1797125414920,
+      "seen_count": 4
     },
     {
       "kind": "github-gaps",
       "signature": "9c86e84b7a2c40e0",
       "summary": "github: 0 unregistered repos, 29 remote-only of 61",
       "first_seen": 1797023325947,
-      "last_seen": 1797125160904,
-      "seen_count": 40
+      "last_seen": 1797125414920,
+      "seen_count": 41
     },
     {
       "kind": "ops-digest",
       "signature": "52b76923ee71d14b",
       "summary": "ops: 1 violations, 12 queue items open, 12 findings",
       "first_seen": 1797019983282,
-      "last_seen": 1797125160904,
-      "seen_count": 41
+      "last_seen": 1797125414920,
+      "seen_count": 42
     },
     {
       "kind": "proposal-emit",
