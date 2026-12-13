@@ -31,6 +31,7 @@ objects. The checker (`checks/Invoke-DoctrineCheck.ps1`) enforces this.
 | `priority` | int | 0–3; 0 = actively being pulled |
 | `artifacts` | array | `{kind, path, sha256?}` — shipped files/datasets' declared homes |
 | `parent` | string\|null | id of owning entity (e.g. a feature inside a product) |
+| `class` | enum\|null | `engine` \| `surface` \| `contract` \| `module` \| `consumer` — DOCTRINE §6 product class; **required when `state` is `product` or `released`** — ambiguity about class means the product isn't designed yet |
 | `public` | bool | default true for products; `private-rd` must be false |
 | `doctrine_notes` | string[] | open doctrine findings |
 | `delivery` | enum\|null | `local-first` \| `self-hosted` \| `saas` — descriptive only, never a maturity gate (DRAFT-delivery-and-deps, ratified 2026-12-13) |
@@ -41,5 +42,6 @@ objects. The checker (`checks/Invoke-DoctrineCheck.ps1`) enforces this.
 
 - `released` requires non-empty `releases[]` with a tag.
 - `product` requires `repos.dev` or `local_path` or non-empty `deployments[]`.
+- `product`/`released` require `class` — the §6 architectural class is part of being a product.
 - `private-rd` entities must set `public: false` — never projected
   to public surfaces.

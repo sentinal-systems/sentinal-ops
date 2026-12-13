@@ -66,6 +66,11 @@ foreach ($e in $entities) {
   if ($e.state -eq 'product' -and -not $e.repos.dev -and -not $e.local_path -and -not $hasDeployments) {
     Add-Finding $e.id 'product-has-home' 'fail' "product with no repo, path, or deployment declared"
   }
+  # product/released => §6 class declared (doctrine: ambiguity about class
+  # means the product isn't designed yet)
+  if ($e.state -in @('product','released') -and -not $e.class) {
+    Add-Finding $e.id 'product-class-declared' 'fail' "state=$($e.state) with no class — declare engine|surface|contract|module|consumer"
+  }
   # private-rd => public:false
   if ($e.lane -eq 'private-rd' -and $e.public -ne $false) {
     Add-Finding $e.id 'private-rd-never-public' 'fail' "private-rd without public:false"

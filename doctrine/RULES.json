@@ -16,7 +16,8 @@
         "lane": ["product", "pipeline", "r-d", "infra", "private-rd", "archived"],
         "state": ["spike", "r-d", "pipeline", "product", "released", "archived"],
         "cluster": ["show-control", "local-ai", "world-engine", "monitoring", "infra", "game-tooling"],
-        "delivery": ["local-first", "self-hosted", "saas"]
+        "delivery": ["local-first", "self-hosted", "saas"],
+        "class": ["engine", "surface", "contract", "module", "consumer"]
       },
       "desc": "Enum fields carry only declared values."
     },
@@ -89,6 +90,13 @@
       "type": "custom",
       "params": { "rule": "deps_external entry with required:true must carry rail:'commercial' (billing/payments only); everything else must degrade" },
       "desc": "Core function must survive third-party absence. required:true allowed only for non-core commercial rails."
+    },
+    {
+      "id": "product-class-declared",
+      "scope": "entity",
+      "type": "custom",
+      "params": { "rule": "state product|released requires class (DOCTRINE §6 — a product's class is stated in its registry entry)" },
+      "desc": "Product-class entities must declare their §6 class — engine|surface|contract|module|consumer."
     },
     {
       "id": "queue-refs-valid",

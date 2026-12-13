@@ -1,6 +1,6 @@
 ﻿# SENTINAL SYSTEMS UK — Ops Dashboard
 
-_generated: 2026-12-13T15:32:50Z · 170 entities · 0 violations · 0 unverifiable_
+_generated: 2026-12-13T15:59:37Z · 170 entities · 0 violations · 0 unverifiable_
 
 ## PRODUCT
 
@@ -207,7 +207,6 @@ _generated: 2026-12-13T15:32:50Z · 170 entities · 0 violations · 0 unverifiab
 - **NOTE** `world-war-legion` [local-path-exists]: working tree dirty (1 change(s))
 - **NOTE** `hl-dx11` [local-path-exists]: working tree dirty (135 change(s))
 - **NOTE** `resonatex` [local-path-exists]: working tree dirty (1 change(s))
-- **NOTE** `sentinal-copilot` [local-path-exists]: working tree dirty (4 change(s))
 - **NOTE** `queue` [queue-unstamped]: 10 open items lack queued_utc (unknown age): patch-bay, showcontrol-engine, rtx-audio-visualizer, monitoring-siblings, resonatex, nameguard, sentinal-atlas, sentinal-doctrine, windsurf-spikes, homelab-stack
 
 ## LEDGER (latest)

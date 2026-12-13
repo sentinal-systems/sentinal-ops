@@ -68,14 +68,6 @@
     },
     {
       "rank": 9,
-      "entity": "sentinal-doctrine",
-      "item": "Reconcile RULES.json + registry against Desktop canon (DOCTRINE.md, PRODUCTS.md, BIBLE) — ops layer derives from canon",
-      "state": "open",
-      "queued_utc": null,
-      "last_action_utc": null
-    },
-    {
-      "rank": 10,
       "entity": "windsurf-spikes",
       "item": "Adjudicate leftover dirs (worldview, mct, pcview, FileConverter, MyVTOL, SphereVegas, GMA) — keep vs archive",
       "state": "open",
@@ -83,7 +75,7 @@
       "last_action_utc": null
     },
     {
-      "rank": 11,
+      "rank": 10,
       "entity": "homelab-stack",
       "item": "Admission gate — supervised validation of network-mutating class, single working entry point (portal + rest_api fixes), untrack 8.1GB LFS junk, README reconcile; then adjudicate 14 member dirs vs canonical repo",
       "state": "open",
@@ -91,7 +83,7 @@
       "last_action_utc": null
     },
     {
-      "rank": 12,
+      "rank": 11,
       "entity": "sentinal-systems-website",
       "item": "Snapshot model for sentinalsystems-web-current: repo should capture the ENTIRE deployed site (nginx configs, systemd units, deploy runbooks, surfaces manifest) not just the React app — decide snapshot cadence/mechanism, then implement. Deferred per operator 2026-12-10.",
       "state": "open",
@@ -144,6 +136,15 @@
       "queued_utc": null,
       "last_action_utc": "2026-12-12T02:39:57.863Z",
       "archived_rank": 2
+    },
+    {
+      "rank": 9,
+      "entity": "sentinal-doctrine",
+      "item": "Reconcile RULES.json + registry against Desktop canon (DOCTRINE.md, PRODUCTS.md, BIBLE) — ops layer derives from canon — DONE 2026-12-13: canon reconcile found `class` gap (DOCTRINE §6 requires it in registry entry; schema/rules/checker/19 entities now carry it, product-class-declared rule live). Remaining known gaps journaled: multi-host hosts[] unimplemented (remotesync = interim), BIBLE OPS-tier vs repos.sdk naming friction, FAIR-BILLING not registry-representable.",
+      "state": "done",
+      "queued_utc": null,
+      "last_action_utc": "2026-12-13T16:00:22.811Z",
+      "archived_rank": 9
     }
   ]
 }
