@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T12:13:56.002Z",
-  "dispatches_total": 70,
+  "generated_at": "2026-12-14T13:08:38.473Z",
+  "dispatches_total": 71,
   "sessions": 9,
   "messages": 60,
   "top_tools": [
@@ -17,19 +17,19 @@
       "c": 7
     },
     {
-      "t": "github.repos",
+      "t": "ops.sync",
       "c": 6
     },
     {
-      "t": "ops.sync",
-      "c": 5
+      "t": "github.repos",
+      "c": 6
     },
     {
       "t": "ops.status",
       "c": 5
     }
   ],
-  "avg_latency_ms": 4071,
+  "avg_latency_ms": 4031,
   "max_latency_ms": 87586,
   "approvals": [
     {
@@ -38,7 +38,7 @@
     },
     {
       "decision": "approved_executed",
-      "c": 13
+      "c": 14
     },
     {
       "decision": "reject",
@@ -46,5 +46,5 @@
     }
   ],
   "first_activity": "2026-12-05 17:05:11",
-  "last_activity": "2026-12-12 02:15:33"
+  "last_activity": "2026-12-14 13:00:44"
 }
