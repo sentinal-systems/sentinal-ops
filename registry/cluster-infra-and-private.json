@@ -52,7 +52,9 @@
       "candidate in PRODUCTS.md — admission pending, four planes documented",
       "honest-state doc: HOMELAB.md in-repo (verified-vs-claimed audit)",
       "onboarded via BIBLE ONBOARDING.md — first product through the procedure",
-      "LAN-only verified: no telemetry/phone-home; aligns with local-power doctrine"
+      "LAN-only verified: no telemetry/phone-home; aligns with local-power doctrine",
+      "Operator verdict 2026-12-21: works as a base but never correctly unified or made coherent. Evidence: Core Services Phase-1 backbone exists (event bus, unified config, auth, persistence, monitoring — documented in Core_Services_Architecture_Guide.md) but the ~176 tools never adopted it. The estate repeat-offender pattern: consolidation layer built, migration never executed, layer becomes clutter.",
+      "Admission reframed 2026-12-21: not just validation+LFS — the real question is coherence completion: either adopt the backbone properly with contract discipline, or honestly assess whether Phase-1 was over-engineered (SSO/RBAC for a single-operator homelab?) and unify simpler: one portal, shared config, uniform independent tools."
     ],
     "parent": null,
     "class": "surface"
