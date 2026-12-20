@@ -1,6 +1,6 @@
 ﻿# SENTINAL SYSTEMS UK — Ops Dashboard
 
-_generated: 2026-12-20T18:29:59Z · 173 entities · 0 violations · 0 unverifiable_
+_generated: 2026-12-20T18:37:37Z · 174 entities · 0 violations · 0 unverifiable_
 
 ## PRODUCT
 
@@ -196,6 +196,7 @@ _generated: 2026-12-20T18:29:59Z · 173 entities · 0 violations · 0 unverifiab
 7. **resonatex** — Grow feed to L3-L6; promote seam contract to v1.0 at next gate _[open]_
 8. **rtx-audio-visualizer** — ARTISTIC RETRY (replaces/supersedes mode-list rework): engine+brain+RDMA proven — the gap is purely the art layer. RTXAV has ~no users/downloads so breaking changes are free. Direction: proven GPU techniques (volumetric raymarch, SDF world, particle flow fields, feedback evolution) as standalone mode shaders, iterate edit→F5→look per AGENTS.md discipline; NOT per-mode HLSL research projects. Flagship-first: one scene at full 8ms budget to reference quality, then mass-produce. Brain bindings trivial vs look-dev. Dogfood note: operator runs RTXAV daily + sentinal-hall (web/lite sibling) — retry principles should stay portable to the web surface. _[open]_
 9. **rtx-audio-visualizer** — generative — DX12U work-graph showcase pass (deferred infra job) _[open]_
+10. **av-predecessors** — AV re-analysis pass (operator directive 2026-12-10): ALL audiovisualizer pipelines including earliest ones re-analyzed BEFORE any archival/deletion — estate has repeatedly created visualizer work then lost the lessons. Covers AudioVisualizer/NEWAudioVisuliser/gpu_audio_visualizer lineage + dx12-rtx spike zip _[open]_
 
 ## FINDINGS
 
@@ -207,6 +208,7 @@ _generated: 2026-12-20T18:29:59Z · 173 entities · 0 violations · 0 unverifiab
 - **NOTE** `osint-global-os` [local-path-exists]: working tree dirty (13 change(s))
 - **NOTE** `resonatex` [local-path-exists]: working tree dirty (1 change(s))
 - **NOTE** `stormlink` [local-path-exists]: working tree dirty (1 change(s))
+- **NOTE** `win11-lean` [local-path-exists]: working tree dirty (10 change(s))
 - **NOTE** `queue` [queue-unstamped]: 7 open items lack queued_utc (unknown age): sentinal-atlas, monitoring-siblings, homelab-stack, patch-bay, showcontrol-engine, resonatex, rtx-audio-visualizer
 
 ## LEDGER (latest)

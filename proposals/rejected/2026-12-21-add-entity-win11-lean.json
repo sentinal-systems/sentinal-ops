@@ -1,0 +1,38 @@
+{
+  "proposer": "agent:devin",
+  "date": "2026-12-21",
+  "target": "win11-lean",
+  "rationale": "Operator request: win11-lean is a ledgered long-arc research lane with real work on disk but no registry entity — invisible to the queue/scan machinery. Registering so the estate can see it.",
+  "actions": [
+    {
+      "type": "add-entity",
+      "entity": {
+        "id": "win11-lean",
+        "name": "Win11 Lean",
+        "lane": "r-d",
+        "state": "r-d",
+        "maturity": 1,
+        "summary": "Rigorous measured Windows 11 debloat — beyond folklore/Reddit cargo-cult. Per-toggle A/B evidence, tiers ordered by measured cost, everything versioned and journalable. Elevated to long-arc research lane by operator decision 2026-12-10.",
+        "local_path": "C:\Users\htsou\CascadeProjects\win11-lean",
+        "repos": {"dev": null, "public": null, "sdk": null},
+        "contracts_out": [],
+        "contracts_in": [],
+        "claims": {
+          "seams": ["gameoptimizer — the estate's daily-use optimization suite; win11-lean borrows the ambition but demands measured evidence per toggle", "win11-lean RAM arc feeds the cross-machine inference story"],
+          "limits": ["protected shell keys (TrustedInstaller) cannot be naively targeted — operator-found punch list 2026-12-11", "measure-first: nothing is claimed without A/B numbers on THIS machine"]
+        },
+        "version": null,
+        "releases": [],
+        "priority": 2,
+        "artifacts": [],
+        "next_gate": "Cold-boot floor verification vs pre-tweak 6.9-7.0GB baseline + T1/brain soak test with explicit fail criteria (proving protocol per journal 2026-12-10)",
+        "doctrine_notes": [
+          "Operator assessment 2026-12-21: works as a base — not yet as good as its inspiration (game optimizer) but good. The benchmark gap is the lane's target: close it with evidence, not folklore.",
+          "Proving protocol agreed before trusting real workloads: cold-boot floor verification, then 2-3h soak under real load with explicit fail criteria."
+        ],
+        "parent": null,
+        "public": false
+      }
+    }
+  ]
+}

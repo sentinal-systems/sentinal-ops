@@ -73,6 +73,14 @@
                       "state":  "open",
                       "queued_utc":  null,
                       "last_action_utc":  null
+                  },
+                  {
+                      "rank":  10,
+                      "entity":  "av-predecessors",
+                      "item":  "AV re-analysis pass (operator directive 2026-12-10): ALL audiovisualizer pipelines including earliest ones re-analyzed BEFORE any archival/deletion — estate has repeatedly created visualizer work then lost the lessons. Covers AudioVisualizer/NEWAudioVisuliser/gpu_audio_visualizer lineage + dx12-rtx spike zip",
+                      "state":  "open",
+                      "queued_utc":  "2026-12-20T18:33:11.510Z",
+                      "last_action_utc":  "2026-12-20T18:33:11.510Z"
                   }
               ],
     "done":  [
