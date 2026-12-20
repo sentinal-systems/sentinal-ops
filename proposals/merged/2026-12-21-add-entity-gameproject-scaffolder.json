@@ -1,0 +1,46 @@
+{
+  "proposer": "agent:devin",
+  "date": "2026-12-21",
+  "target": "gameproject-scaffolder",
+  "rationale": "Journal decision 2026-12-11 set this as next-session goal — it DID land (tools/New-GameProject.ps1, 197 lines, per spec) but was never registered, so the estate could not see its own tooling. Registering reality.",
+  "actions": [
+    {
+      "type": "add-entity",
+      "entity": {
+        "id": "gameproject-scaffolder",
+        "name": "New-GameProject Scaffolder",
+        "lane": "infra",
+        "state": "spike",
+        "maturity": 1,
+        "summary": "New-GameProject.ps1 — stamps disciplined Unity game skeletons (minimal manifest, validator harness, folder spine, git init). BUILT and in sentinal-ops/tools — proven by the Bunker Builders spike. Copies patterns, not demo code.",
+        "local_path": "C:UsershtsouCascadeProjectssentinal-ops\tools",
+        "repos": {
+          "dev": null,
+          "public": null,
+          "sdk": null
+        },
+        "contracts_out": [],
+        "contracts_in": [],
+        "claims": {
+          "seams": [
+            "bunker-builders is the proving ground — workflow decisions there feed this",
+            "estate pattern: tooling that captures proven practice"
+          ],
+          "limits": [
+            "only as good as what Bunker Builders has actually proven — premature scaffolding freezes unproven guesses"
+          ]
+        },
+        "version": null,
+        "releases": [],
+        "priority": 2,
+        "artifacts": [],
+        "next_gate": "Prove twice: use it for a real second project, absorb what breaks — per its own header, RAM-preflight/build wrapping only graduate after being proven twice",
+        "doctrine_notes": [
+          "found already-built during admission check 2026-12-21 — the journal goal silently landed and nobody registered it; near-miss evidence for registration discipline"
+        ],
+        "parent": null,
+        "public": false
+      }
+    }
+  ]
+}

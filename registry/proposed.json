@@ -1487,5 +1487,134 @@
                          ],
         "next_gate":  "milestone 1: excavation mesh core (batchmode-only validation, job-worker-count 2, RAM pre-flight per 16GB discipline)",
         "priority":  1
+    },
+    {
+        "id":  "gameproject-scaffolder",
+        "name":  "New-GameProject Scaffolder",
+        "lane":  "infra",
+        "state":  "spike",
+        "maturity":  1,
+        "summary":  "New-GameProject.ps1 — stamps disciplined Unity game skeletons (minimal manifest, validator harness, folder spine, git init). BUILT and in sentinal-ops/tools — proven by the Bunker Builders spike. Copies patterns, not demo code.",
+        "local_path":  "C:UsershtsouCascadeProjectssentinal-ops\tools",
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+                       "seams":  [
+                                     "bunker-builders is the proving ground — workflow decisions there feed this",
+                                     "estate pattern: tooling that captures proven practice"
+                                 ],
+                       "limits":  [
+                                      "only as good as what Bunker Builders has actually proven — premature scaffolding freezes unproven guesses"
+                                  ]
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  2,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "Prove twice: use it for a real second project, absorb what breaks — per its own header, RAM-preflight/build wrapping only graduate after being proven twice",
+        "doctrine_notes":  [
+                               "found already-built during admission check 2026-12-21 — the journal goal silently landed and nobody registered it; near-miss evidence for registration discipline"
+                           ],
+        "parent":  null,
+        "public":  false
+    },
+    {
+        "id":  "glass-box-recommender",
+        "name":  "Glass-Box Recommender",
+        "lane":  "r-d",
+        "state":  "spike",
+        "maturity":  1,
+        "summary":  "Transparent miniature YouTube — ~200 synthetic videos, ~50 simulated users, hand-built candidate generation + ranker + feedback loop. Watch filter bubbles / outrage-drift emerge and measure them. Educational glass box, not a black box. From RESEARCH-PARKING.md; pairs with veritas.",
+        "local_path":  null,
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+                       "seams":  [
+                                     "veritas — same fascination pointing at the real platform",
+                                     "measure-don\u0027t-assume doctrine applied to algorithms themselves"
+                                 ],
+                       "limits":  [
+                                      "synthetic users are not people — emergent effects are illustrative, not proof about real platforms"
+                                  ]
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  2,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "Stage 1 spike: synthetic world + candidate generation by hand (embeddings/nearest-neighbor) — evening-sized, pure Python+numpy, CPU-only per parking-lot constraints",
+        "doctrine_notes":  [
+                               "theorize-first discipline: write down predictions per stage before building — the gap is where the learning is"
+                           ],
+        "parent":  null,
+        "public":  true
+    },
+    {
+        "id":  "ops-governance-loop",
+        "name":  "Ops Governance Loop (productization vision)",
+        "lane":  "r-d",
+        "state":  "spike",
+        "maturity":  1,
+        "summary":  "VISION pinned by operator 2026-12-11: productize the ops/atlas/copilot governance loop for other companies on sovereign hardware. The product is the loop itself — capture lessons frictionlessly, inject pre-flight, audit retroactively, surface honestly, remember everything — NOT the tooling.",
+        "local_path":  null,
+        "repos":  {
+                      "dev":  null,
+                      "public":  null,
+                      "sdk":  null
+                  },
+        "contracts_out":  [
+
+                          ],
+        "contracts_in":  [
+
+                         ],
+        "claims":  {
+                       "seams":  [
+                                     "sentinal-ops + sentinal-atlas + sentinal-copilot are the living dogfood instance",
+                                     "every estate lesson banked is product content"
+                                 ],
+                       "limits":  [
+                                      "vision-stage only — no customer discovery, no packaging work, no evidence anyone else wants it yet"
+                                  ]
+                   },
+        "version":  null,
+        "releases":  [
+
+                     ],
+        "priority":  1,
+        "artifacts":  [
+
+                      ],
+        "next_gate":  "Nothing until estate cleanup class clears — vision entity, deliberately ungated. First real gate when pulled: what is the smallest sellable slice of the loop?",
+        "doctrine_notes":  [
+                               "pinned as VISION in journal 2026-12-11 — this entity exists so the north star survives scans and resyncs rather than living only in journal text"
+                           ],
+        "parent":  null,
+        "public":  false
     }
 ]

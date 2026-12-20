@@ -1,0 +1,35 @@
+{
+  "proposer": "agent:devin",
+  "date": "2026-12-21",
+  "target": "ops-governance-loop",
+  "rationale": "Operator-pinned vision 2026-12-11: productize ops/atlas/copilot for other companies on sovereign hardware — the estate endgame has no entity; giving it one so the north star is visible in every scan",
+  "actions": [
+    {
+      "type": "add-entity",
+      "entity": {
+        "id": "ops-governance-loop",
+        "name": "Ops Governance Loop (productization vision)",
+        "lane": "r-d",
+        "state": "spike",
+        "maturity": 1,
+        "summary": "VISION pinned by operator 2026-12-11: productize the ops/atlas/copilot governance loop for other companies on sovereign hardware. The product is the loop itself — capture lessons frictionlessly, inject pre-flight, audit retroactively, surface honestly, remember everything — NOT the tooling.",
+        "local_path": null,
+        "repos": {"dev": null, "public": null, "sdk": null},
+        "contracts_out": [],
+        "contracts_in": [],
+        "claims": {
+          "seams": ["sentinal-ops + sentinal-atlas + sentinal-copilot are the living dogfood instance", "every estate lesson banked is product content"],
+          "limits": ["vision-stage only — no customer discovery, no packaging work, no evidence anyone else wants it yet"]
+        },
+        "version": null,
+        "releases": [],
+        "priority": 1,
+        "artifacts": [],
+        "next_gate": "Nothing until estate cleanup class clears — vision entity, deliberately ungated. First real gate when pulled: what is the smallest sellable slice of the loop?",
+        "doctrine_notes": ["pinned as VISION in journal 2026-12-11 — this entity exists so the north star survives scans and resyncs rather than living only in journal text"],
+        "parent": null,
+        "public": false
+      }
+    }
+  ]
+}

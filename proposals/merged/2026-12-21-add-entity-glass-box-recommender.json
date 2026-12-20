@@ -1,0 +1,35 @@
+{
+  "proposer": "agent:devin",
+  "date": "2026-12-21",
+  "target": "glass-box-recommender",
+  "rationale": "Parked research idea (RESEARCH-PARKING.md #1) never entered the registry — admitting so it is visible, governed, and pullable",
+  "actions": [
+    {
+      "type": "add-entity",
+      "entity": {
+        "id": "glass-box-recommender",
+        "name": "Glass-Box Recommender",
+        "lane": "r-d",
+        "state": "spike",
+        "maturity": 1,
+        "summary": "Transparent miniature YouTube — ~200 synthetic videos, ~50 simulated users, hand-built candidate generation + ranker + feedback loop. Watch filter bubbles / outrage-drift emerge and measure them. Educational glass box, not a black box. From RESEARCH-PARKING.md; pairs with veritas.",
+        "local_path": null,
+        "repos": {"dev": null, "public": null, "sdk": null},
+        "contracts_out": [],
+        "contracts_in": [],
+        "claims": {
+          "seams": ["veritas — same fascination pointing at the real platform", "measure-don't-assume doctrine applied to algorithms themselves"],
+          "limits": ["synthetic users are not people — emergent effects are illustrative, not proof about real platforms"]
+        },
+        "version": null,
+        "releases": [],
+        "priority": 2,
+        "artifacts": [],
+        "next_gate": "Stage 1 spike: synthetic world + candidate generation by hand (embeddings/nearest-neighbor) — evening-sized, pure Python+numpy, CPU-only per parking-lot constraints",
+        "doctrine_notes": ["theorize-first discipline: write down predictions per stage before building — the gap is where the learning is"],
+        "parent": null,
+        "public": true
+      }
+    }
+  ]
+}
