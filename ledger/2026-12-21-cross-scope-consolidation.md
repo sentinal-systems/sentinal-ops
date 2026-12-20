@@ -47,3 +47,20 @@ Splits along the **dev / public-OP / SDK** axis are EXPECTED and correct — the
 - `Semi-Stage-OP` / `Semi-Stage-SDK`, `RTX-Audio-Visualizer-OP` / `-SDK`, `Sentinel-SDK` — same pattern
 
 **The dedupe rule refined:** a tangle is only sprawl when two copies share the SAME ROLE. dev+OP+SDK triplets are the estate's intended shape — indeed products missing their OP/SDK surfaces are incomplete, not clean. Cleanup targets are same-role duplicates only: two dev copies, stale clones, typo'd husks, mass-copy ghosts.
+
+## Execution log — stage 1 reaping COMPLETE (2026-12-21)
+
+Reaped after verification (zero unpushed commits, zero dirty, history contained in canonical):
+
+| reaped | preservation |
+|---|---|
+| /e/sentinal-ops (stale Oct 26 clone) | git bundle — complete verified history, E:\CascadeProjects-archive\reaped-sentinal-ops-git-2026-12-21.bundle |
+| /e/CascadeProjects/NrS | git bundle — verified; history also already inside C: canonical |
+| /e/sentinal-ops-ATLAS (stale Oct 25 clone) | git bundle — verified |
+| windsurf-project ×6 (empty husks) | zero-content — registry archival is the record |
+
+**Tooling lesson**: Compress-Archive silently drops .git internals (55 of 99 files) — never use it for repo archival; `git bundle --all` + verify-in-scratch-repo is the correct git preservation. tar -acf produced corrupt zips on this machine. Banked.
+
+**Reclassified during execution**: osint-worksation is NOT a husk — it contains a packaged Electron build (OSINT Global OS.exe + electron/chromium licenses). Built artifacts are rebuildable IF source is canonical (it is: osint-sentinel-workstation) — reap candidate at lower priority, operator-informed.
+
+**Still pending**: Bunker Builders Assets diff before any verdict; homelab fold into rank-6 admission; AV lineage strictly after the re-analysis gate; the ~40 untouched-spike archaeology pass.
