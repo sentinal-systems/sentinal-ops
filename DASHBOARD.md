@@ -1,6 +1,6 @@
 ﻿# SENTINAL SYSTEMS UK — Ops Dashboard
 
-_generated: 2026-12-13T15:59:37Z · 170 entities · 0 violations · 0 unverifiable_
+_generated: 2026-12-20T18:17:15Z · 170 entities · 0 violations · 0 unverifiable_
 
 ## PRODUCT
 
@@ -166,7 +166,7 @@ _generated: 2026-12-13T15:59:37Z · 170 entities · 0 violations · 0 unverifiab
 | windsurf-project-8 | archived | ★ | — | none | ok |
 | windsurf-project-7 | archived | ★ | — | none | ok |
 | AudioVisualizer (E:) | archived | ★ | — | none | ok |
-| Assorted spikes | archived | ★ | — | Adjudicate leftovers — worldview, mct, pcview, FileConverter, MyVTOL, SphereV... | ok |
+| Assorted spikes | archived | ★ | — | none — adjudicated 2026-12-21 (see ledger/2026-12-21-windsurf-spikes-adjudica... | ok |
 | Audio visualizer predecessors | archived | ★ | — | none | ok |
 | windsurf-project-3 | archived | ★ | — | none | ok |
 | windsurf-project-2 | archived | ★ | — | none | ok |
@@ -186,18 +186,16 @@ _generated: 2026-12-13T15:59:37Z · 170 entities · 0 violations · 0 unverifiab
 
 ## QUEUE
 
-1. **rtx-audio-visualizer** — ARTISTIC RETRY (replaces/supersedes mode-list rework): engine+brain+RDMA proven — the gap is purely the art layer. RTXAV has ~no users/downloads so breaking changes are free. Direction: proven GPU techniques (volumetric raymarch, SDF world, particle flow fields, feedback evolution) as standalone mode shaders, iterate edit→F5→look per AGENTS.md discipline; NOT per-mode HLSL research projects. Flagship-first: one scene at full 8ms budget to reference quality, then mass-produce. Brain bindings trivial vs look-dev. Dogfood note: operator runs RTXAV daily + sentinal-hall (web/lite sibling) — retry principles should stay portable to the web surface. _[open]_
-2. **patch-bay** — Headless entry — file inbox/CLI into ValidateDef→SaveDefFile→RegisterRuntimeMode _[open]_
-3. **showcontrol-engine** — Write matrix/analyzer contract doc (the show-control SEAM) _[open]_
-4. **rtx-audio-visualizer** — generative — DX12U work-graph showcase pass (deferred infra job) _[open]_
-5. **monitoring-siblings** — Consolidation plan — fold dashboard swarm behind weather-radar hub _[open]_
-6. **resonatex** — Grow feed to L3-L6; promote seam contract to v1.0 at next gate _[open]_
-7. **nameguard** — Record shipped version + release evidence (tag/asset) — source home now declared at E:\CascadeProjects\NameGuard _[open]_
-8. **sentinal-atlas** — Prototype ecosystem mapper — scan declared roots, snapshot footprints, treemap + contract-graph view, diff over time _[open]_
-9. **sentinal-doctrine** — Reconcile RULES.json + registry against Desktop canon (DOCTRINE.md, PRODUCTS.md, BIBLE) — ops layer derives from canon _[open]_
-10. **windsurf-spikes** — Adjudicate leftover dirs (worldview, mct, pcview, FileConverter, MyVTOL, SphereVegas, GMA) — keep vs archive _[open]_
-11. **homelab-stack** — Admission gate — supervised validation of network-mutating class, single working entry point (portal + rest_api fixes), untrack 8.1GB LFS junk, README reconcile; then adjudicate 14 member dirs vs canonical repo _[open]_
-12. **sentinal-systems-website** — Snapshot model for sentinalsystems-web-current: repo should capture the ENTIRE deployed site (nginx configs, systemd units, deploy runbooks, surfaces manifest) not just the React app — decide snapshot cadence/mechanism, then implement. Deferred per operator 2026-12-10. _[open]_
+1. **nameguard** — Record shipped version + release evidence (tag/asset) — source home now declared at E:\CascadeProjects\NameGuard _[open]_
+2. **sentinal-systems-website** — Snapshot model for sentinalsystems-web-current: repo should capture the ENTIRE deployed site (nginx configs, systemd units, deploy runbooks, surfaces manifest) not just the React app — decide snapshot cadence/mechanism, then implement. Deferred per operator 2026-12-10. _[open]_
+3. **sentinal-atlas** — Prototype ecosystem mapper — scan declared roots, snapshot footprints, treemap + contract-graph view, diff over time _[open]_
+4. **monitoring-siblings** — Consolidation plan — fold dashboard swarm behind weather-radar hub _[open]_
+5. **homelab-stack** — Admission gate — supervised validation of network-mutating class, single working entry point (portal + rest_api fixes), untrack 8.1GB LFS junk, README reconcile; then adjudicate 14 member dirs vs canonical repo _[open]_
+6. **patch-bay** — Headless entry — file inbox/CLI into ValidateDef→SaveDefFile→RegisterRuntimeMode _[open]_
+7. **showcontrol-engine** — Write matrix/analyzer contract doc (the show-control SEAM) _[open]_
+8. **resonatex** — Grow feed to L3-L6; promote seam contract to v1.0 at next gate _[open]_
+9. **rtx-audio-visualizer** — ARTISTIC RETRY (replaces/supersedes mode-list rework): engine+brain+RDMA proven — the gap is purely the art layer. RTXAV has ~no users/downloads so breaking changes are free. Direction: proven GPU techniques (volumetric raymarch, SDF world, particle flow fields, feedback evolution) as standalone mode shaders, iterate edit→F5→look per AGENTS.md discipline; NOT per-mode HLSL research projects. Flagship-first: one scene at full 8ms budget to reference quality, then mass-produce. Brain bindings trivial vs look-dev. Dogfood note: operator runs RTXAV daily + sentinal-hall (web/lite sibling) — retry principles should stay portable to the web surface. _[open]_
+10. **rtx-audio-visualizer** — generative — DX12U work-graph showcase pass (deferred infra job) _[open]_
 
 ## FINDINGS
 
@@ -206,12 +204,14 @@ _generated: 2026-12-13T15:59:37Z · 170 entities · 0 violations · 0 unverifiab
 - **NOTE** `homelab-stack` [local-path-exists]: working tree dirty (24 change(s))
 - **NOTE** `world-war-legion` [local-path-exists]: working tree dirty (1 change(s))
 - **NOTE** `hl-dx11` [local-path-exists]: working tree dirty (135 change(s))
+- **NOTE** `osint-global-os` [local-path-exists]: working tree dirty (13 change(s))
 - **NOTE** `resonatex` [local-path-exists]: working tree dirty (1 change(s))
-- **NOTE** `queue` [queue-unstamped]: 10 open items lack queued_utc (unknown age): patch-bay, showcontrol-engine, rtx-audio-visualizer, monitoring-siblings, resonatex, nameguard, sentinal-atlas, sentinal-doctrine, windsurf-spikes, homelab-stack
+- **NOTE** `stormlink` [local-path-exists]: working tree dirty (1 change(s))
+- **NOTE** `queue` [queue-unstamped]: 8 open items lack queued_utc (unknown age): nameguard, sentinal-atlas, monitoring-siblings, homelab-stack, patch-bay, showcontrol-engine, resonatex, rtx-audio-visualizer
 
 ## LEDGER (latest)
 
-- [2026-12-10-copilot-mirror-vps-deploy](ledger/2026-12-10-copilot-mirror-vps-deploy.md)
-- [2026-12-04-archive-sentinal-v010-deploy](ledger/2026-12-04-archive-sentinal-v010-deploy.md)
-- [2026-11-27-media-page-and-media-content-dir](ledger/2026-11-27-media-page-and-media-content-dir.md)
+- [2026-12-21-windsurf-spikes-adjudication](ledger/2026-12-21-windsurf-spikes-adjudication.md)
+- [2026-12-21-estate-cleanup-before-rtxav-retry](ledger/2026-12-21-estate-cleanup-before-rtxav-retry.md)
+- [2026-12-20-stormlink-spike-ai-loop-proven-out-of-hours](ledger/2026-12-20-stormlink-spike-ai-loop-proven-out-of-hours.md)
 
