@@ -1,0 +1,53 @@
+{
+  "proposer": "agent:devin",
+  "date": "2026-12-21",
+  "target": "sentinal-ops",
+  "rationale": "queue mixes project gates with bookkeeping chores and self-declared deferred work; dense ranking should reflect true pull order. operator adjudicates — this is the groundwork",
+  "actions": [
+    {
+      "type": "queue-reorder",
+      "queue": [
+        {
+          "entity": "rtx-audio-visualizer",
+          "rank": 1
+        },
+        {
+          "entity": "patch-bay",
+          "rank": 2
+        },
+        {
+          "entity": "showcontrol-engine",
+          "rank": 3
+        },
+        {
+          "entity": "monitoring-siblings",
+          "rank": 4
+        },
+        {
+          "entity": "resonatex",
+          "rank": 5
+        },
+        {
+          "entity": "sentinal-atlas",
+          "rank": 6
+        },
+        {
+          "entity": "homelab-stack",
+          "rank": 7
+        },
+        {
+          "entity": "sentinal-systems-website",
+          "rank": 8
+        },
+        {
+          "entity": "nameguard",
+          "rank": 9
+        },
+        {
+          "entity": "windsurf-spikes",
+          "rank": 10
+        }
+      ]
+    }
+  ]
+}
