@@ -47,14 +47,15 @@
     "releases": [],
     "priority": 3,
     "artifacts": [],
-    "next_gate": "Admission candidate (PRODUCTS.md) — supervised validation of the network-mutating tool class, then: single working entry point (homelab_portal + rest_api fixes), untrack 8.1GB LFS runtime junk, README reconcile to HOMELAB.md truth.",
+    "next_gate": "Unified dashboard/UI shell + win10/11 compatibility pass + stability hardening. Then LFS fresh-start repo (option B) as part of the coherence rebuild. Supervised network-mutating validation when tools are touched.",
     "doctrine_notes": [
       "candidate in PRODUCTS.md — admission pending, four planes documented",
       "honest-state doc: HOMELAB.md in-repo (verified-vs-claimed audit)",
       "onboarded via BIBLE ONBOARDING.md — first product through the procedure",
       "LAN-only verified: no telemetry/phone-home; aligns with local-power doctrine",
       "Operator verdict 2026-12-21: works as a base but never correctly unified or made coherent. Evidence: Core Services Phase-1 backbone exists (event bus, unified config, auth, persistence, monitoring — documented in Core_Services_Architecture_Guide.md) but the ~176 tools never adopted it. The estate repeat-offender pattern: consolidation layer built, migration never executed, layer becomes clutter.",
-      "Admission reframed 2026-12-21: not just validation+LFS — the real question is coherence completion: either adopt the backbone properly with contract discipline, or honestly assess whether Phase-1 was over-engineered (SSO/RBAC for a single-operator homelab?) and unify simpler: one portal, shared config, uniform independent tools."
+      "Admission reframed 2026-12-21: not just validation+LFS — the real question is coherence completion: either adopt the backbone properly with contract discipline, or honestly assess whether Phase-1 was over-engineered (SSO/RBAC for a single-operator homelab?) and unify simpler: one portal, shared config, uniform independent tools.",
+      "OPERATOR DECISION 2026-12-21 — the coherence shape: (1) STABILITY first — tools work, make them dependable; (2) cross Windows 10/11 compatibility — driven by real hardware (old Win10 box joining the estate); (3) unified dashboard/UI — coherence at the PRESENTATION layer, not integration. No event-bus migration, no enterprise backbone. Tools stay independent; one UI fronts them."
     ],
     "parent": null,
     "class": "surface"
