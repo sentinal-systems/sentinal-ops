@@ -39,3 +39,11 @@ Registry already bucketed as av-predecessors — physical dedupe never executed.
 
 - The ~40 authored-but-untouched spikes in C:\CascadeProjects not covered by any registry verdict (art-app, garden-companion, hydro-tycoon, canal-sim, crane-sim…). Each needs the same archaeology pass. That is the next cleanup-class work — this doc establishes the method on the worst offenders first.
 - Physical execution. Order of operations when approved: (a) confirm no unique commits, (b) diff Bunker Assets, (c) reap husks+stale clones, (d) fold homelab, (e) AV re-analysis gate before its lineage.
+
+## Amendment — the dev/OP/SDK axis is architecture, not sprawl (operator correction)
+
+Splits along the **dev / public-OP / SDK** axis are EXPECTED and correct — they are role-separated surfaces of one product, not duplication:
+- `NameGuard` (dev) / `NameGuard-OP` (public docs) / `NameGuard-SDK` (integration surface)
+- `Semi-Stage-OP` / `Semi-Stage-SDK`, `RTX-Audio-Visualizer-OP` / `-SDK`, `Sentinel-SDK` — same pattern
+
+**The dedupe rule refined:** a tangle is only sprawl when two copies share the SAME ROLE. dev+OP+SDK triplets are the estate's intended shape — indeed products missing their OP/SDK surfaces are incomplete, not clean. Cleanup targets are same-role duplicates only: two dev copies, stale clones, typo'd husks, mass-copy ghosts.
