@@ -174,7 +174,7 @@
     "name": "NameGuard",
     "lane": "product",
     "cluster": null,
-    "state": "product",
+    "state": "released",
     "maturity": 3,
     "summary": "Identity intelligence engine (canon class: Engine) — deterministic scoring pipeline for naming/brand-guard; standalone product AND workstation module. Same dev/OP/SDK three-repo pattern as RTX AV.",
     "local_path": "E:\\CascadeProjects\\NameGuard",
@@ -188,8 +188,15 @@
     "claims": {
       "public_release": "live on sentinal site"
     },
-    "version": null,
-    "releases": [],
+    "version": "0.1.0",
+    "releases": [
+      {
+        "tag": "v0.1.0",
+        "date": "2026-12-21",
+        "zip_sha256": "240969fa38bb3269110aa9e3656d2e8acef02f19981870a8e87827af8bb5660b",
+        "evidence": "installer dist/NameGuard-Setup-0.1.0.exe + website copy v0.1.0-is-the-stable-release (visentrix-app commit fdc47a1)"
+      }
+    ],
     "priority": 1,
     "artifacts": [
       {
@@ -203,7 +210,7 @@
         "sha256": "5bbbe9b860b69866830527d589d3aadcc35005b1afbf5b0692a8984682b88eea"
       }
     ],
-    "next_gate": "Record shipped version + release evidence (tag/asset) so the release claim is verifiable.",
+    "next_gate": "none — release evidence recorded; further versions need tags at build time",
     "doctrine_notes": [
       "brand-guard machinery also lives in Desktop\\Sentinal-Doctrine\\bridge — declare which tree is canonical"
     ],
