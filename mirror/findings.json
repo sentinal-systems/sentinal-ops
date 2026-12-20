@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-20T18:11:45.240Z",
+  "generated_at": "2026-12-20T19:09:28.220Z",
   "build": "82751b87433815231d04bf5a80a8c9c542ca9076",
   "host": "HAZACER",
   "findings": [
     {
       "kind": "estate-drift",
-      "signature": "b81a34c0d21011a6",
-      "summary": "8 entities diverge from atlas [8 index-missing-files] — worst: resonatex(-55%,index-missing-files: atlas saw newer content (2026-12-20T14:54:08.1803891Z) than ) av-predecessors(-45%,index-missing-files: atlas saw newer content (2026-12-20T17:56:22.5796988Z) than ) windsurf-spikes(-45%,index-missing-files: atlas saw newer content (2026-12-20T17:56:22.5796988Z) than ) game-tooling(-45%,index-missing-files: atlas saw newer content (2026-12-20T17:56:22.5796988Z) than ) monitoring-siblings(-45%,index-missing-files: atlas saw newer content (2026-12-20T17:56:22.5796988Z) than )",
-      "first_seen": 1797790304725,
-      "last_seen": 1797790304725,
+      "signature": "90d68fd1c12fe14f",
+      "summary": "10 entities diverge from atlas [10 index-missing-files] — worst: resonatex(-55%,index-missing-files: atlas saw newer content (2026-12-20T14:54:08.1803891Z) than ) av-predecessors(-45%,index-missing-files: atlas saw newer content (2026-12-20T18:56:40.0198974Z) than ) windsurf-spikes(-45%,index-missing-files: atlas saw newer content (2026-12-20T18:56:40.0198974Z) than ) game-tooling(-45%,index-missing-files: atlas saw newer content (2026-12-20T18:56:40.0198974Z) than ) monitoring-siblings(-45%,index-missing-files: atlas saw newer content (2026-12-20T18:56:40.0198974Z) than )",
+      "first_seen": 1797793767911,
+      "last_seen": 1797793767911,
       "seen_count": 1
     },
     {
@@ -16,16 +16,16 @@
       "signature": "9c86e84b7a2c40e0",
       "summary": "github: 0 unregistered repos, 29 undeclared-remote of 62",
       "first_seen": 1797023325947,
-      "last_seen": 1797790304725,
-      "seen_count": 169
+      "last_seen": 1797793767911,
+      "seen_count": 170
     },
     {
       "kind": "ops-digest",
-      "signature": "52b76923ee71d14b",
-      "summary": "ops: 1 violations, 12 queue items open, 12 findings",
-      "first_seen": 1797177891209,
-      "last_seen": 1797790304725,
-      "seen_count": 118
+      "signature": "2a5aef3f359f5b80",
+      "summary": "ops: 1 violations, 10 queue items open, 16 findings",
+      "first_seen": 1797793767911,
+      "last_seen": 1797793767911,
+      "seen_count": 1
     },
     {
       "kind": "proposal-emit",
