@@ -84,3 +84,7 @@ crane-sim (Unity, never versioned), blender-pipeline, rdma-audio (Rust, RDMA lin
 1. Root-bucket local_paths (5 entities declare C:\CascadeProjects itself) make everything look covered — exact-path xref is the only honest measure.
 2. dev/OP/SDK surfaces (NameGuard-OP/SDK, RTXAV-OP/SDK, Semi-Stage-OP/SDK, OSINT-Workstation-OP) ARE tracked via repos fields but lack exact local_path entries — registry-visible but scan-invisible. Schema-level gap worth closing someday.
 3. sentinal-ops ITSELF had no exact local_path registration — the estate's own machinery was scan-invisible to itself. Noted; the doctrine file covers it conceptually but not spatially.
+
+## Bunker Builders resolved (2026-12-21)
+
+Stray E:\ root copy diffed against canonical: 33 of 34 stray-only files are stock Unity URP template assets; the only C# present is Unity's own TutorialInfo readme scripts. Zero authored content — a template instantiation false-start, never a project. REAPED without bundle (re-creatable-by-definition content; the template is one click in Unity Hub). Canonical E:\CascadeProjects\Bunker Builders (git, journal milestones) untouched. The dangerous-looking one turned out to be the safest reap of all — which is why you diff before you judge.
