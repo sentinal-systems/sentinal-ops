@@ -5,10 +5,10 @@
     {
       "rank": 1,
       "entity": "sentinal-atlas",
-      "item": "Prototype ecosystem mapper — scan declared roots, snapshot footprints, treemap + contract-graph view, diff over time",
+      "item": "EXTERNAL VISIBILITY DECISION (supersedes mapper prototype — that exists and runs): atlas/ops/copilot machinery is internal-only today — scans, snapshots, operator panel. The unmade decision: does any estate visibility become outward-facing (public or gated showcase on sentinal-systems.uk — e.g. live estate map as company proof-of-craft)? If yes: what subset is safe+useful to expose, and through what surface. If no: close this line entirely and the mapper stays internal tooling.",
       "state": "open",
       "queued_utc": null,
-      "last_action_utc": null
+      "last_action_utc": "2026-12-20T19:09:04.819Z"
     },
     {
       "rank": 2,
