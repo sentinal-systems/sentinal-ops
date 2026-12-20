@@ -1,0 +1,41 @@
+# 2026-12-21 — Cross-scope consolidation map (operator mandate: pull back the sprawl)
+
+Mandate: everything not yet touched gets cleaned; scope has crossed needlessly; pull back where overextended. This doc is the verified evidence + verdicts. **No physical moves executed — reap/moves are staged and operator-gated.**
+
+## Verified duplication verdicts
+
+### 1. sentinal-ops dual-home — RESOLVED on evidence
+- **C:\CascadeProjects\sentinal-ops = canonical** (active to Dec 20, all remotes, the machinery)
+- **E:\sentinal-ops = stale clone, frozen at Oct 26** — two months dead. Not part of the VPS mirror chain (that chain pushes from C: to a bare remote). VERDICT: reap candidate, zero risk after confirming no local-only branches.
+
+### 2. NrS dual-home — RESOLVED
+- **C:\CascadeProjects\NrS ahead** — same-day divergent commits (May 14), C: carries "Add True RAM C…" 40 minutes beyond E:'s last commit. VERDICT: C: canonical; E: copy redundant. Confirm no E:-only commits then reap.
+
+### 3. osint "triple" copy — NOT actually a triple
+- osint-sentinel-workstation (E:) — the live workstation, 41 files, Nov 27. CANONICAL.
+- OSINT-Sentinal-Workstation-OP — the **public docs surface** (same -OP pattern as NameGuard-OP). NOT a duplicate — different role, correctly registered.
+- osint-worksation (note typo) — 1-file husk. VERDICT: reap candidate, near-zero risk.
+
+### 4. Bunker Builders — the dangerous one, needs diff before anything
+- E:\CascadeProjects\Bunker Builders — git-canonical (Dec 11, journal milestones committed), docs+Builds present
+- E:\Bunker Builders (root) — 138 files, NO git, IDE working-tree shape (.csproj/.slnx). VERDICT: stray working-tree duplicate, but **diff Assets/ against canonical before reaping** — uncommitted work may live only there. This is exactly the class of mistake the re-analysis directive exists to prevent.
+
+### 5. Homelab four-way — structure resolved
+- E:\Cascade\homelab_ecosystem — the real content tree (assistant/automation/backup/config/core/gaming/integration). CANONICAL candidate.
+- E:\HomelabEcosystem — a thin wrapper (launch bat + path-updater) containing a nested copy. VERDICT: fold into canonical.
+- D:\HomeLabOrchstrator + D:\dx11(homelab) — mass-copy timestamp artifacts (Nov 27 17:13-17:14 cluster = copy operation, not activity). dx11(homelab) genuinely stale (May). VERDICT: all fold into the rank-6 homelab admission gate — one canonical home, evidence first.
+
+### 6. Audio-visualizer lineage (7+ copies across C/D/E)
+Registry already bucketed as av-predecessors — physical dedupe never executed. Now queue-backed: the AV re-analysis chore (rank 10) covers re-analysis BEFORE any reaping, per operator directive. No exception.
+
+## Pullback recommendations (scope consolidation)
+
+1. **One root rule going forward**: authored work lives in C:\CascadeProjects (active) or E:\CascadeProjects (large/binary-heavy) — pick per project once, record in registry local_path, never both. The dual-root habit is the original sin of every duplication above.
+2. **Downloaded-in material gets its own quarantine zone** — a single `_inbound/` per drive. Vendor installers, GitHub zips, SDKs never mix with authored work again. Re-downloadable means zero-hesitation reaping.
+3. **The -OP public-surface pattern is GOOD scope discipline** — canonize it: product repo + -OP docs surface. It is the opposite of cross-scope.
+4. **Game installs off the estate drives entirely** — SteamLibrary/Xbox have their own machinery; they don't belong in scan roots.
+
+## What is NOT in this doc yet
+
+- The ~40 authored-but-untouched spikes in C:\CascadeProjects not covered by any registry verdict (art-app, garden-companion, hydro-tycoon, canal-sim, crane-sim…). Each needs the same archaeology pass. That is the next cleanup-class work — this doc establishes the method on the worst offenders first.
+- Physical execution. Order of operations when approved: (a) confirm no unique commits, (b) diff Bunker Assets, (c) reap husks+stale clones, (d) fold homelab, (e) AV re-analysis gate before its lineage.
