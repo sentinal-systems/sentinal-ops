@@ -35,3 +35,22 @@ Not research — engineering. The proof pieces exist scattered: roots.json
 (AI-safe change machine), doctrine checker (verification). What's missing is
 the unified shape: one machine, config-injected, with an inherit-mode entry
 point. Sizable but not speculative.
+
+## Operator refinement — the anatomy of INHERIT (2026-12-21)
+
+"Inheritance is basically archaeology mixed with authored estate reading
+or directed roots."
+
+Decomposed into three proven ingredients:
+1. **Archaeology** — per-directory dig: what is this, when touched, what is
+   inside vs what the name claims. Proven today on the windsurf-spikes pass.
+2. **Authored-estate reading** — provenance classification: system-authored
+   vs downloaded-in, mechanically detectable (-main/-master zips, vendor
+   installers, SDKs). The sort key that makes bulk adjudication safe.
+3. **Directed roots** — the foreign operator declares where the estate
+   lives; roots are configuration, not discovery. The machine never crawls
+   blindly. roots.json is already exactly this shape.
+
+Corollary: INHERIT is not a scan, it is an INTERVIEW — the machine asks
+"where are your roots" and then reads what it is pointed at, classifying
+by provenance. The operator of the foreign estate is the first oracle.
