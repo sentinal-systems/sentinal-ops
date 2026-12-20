@@ -1,6 +1,6 @@
 ﻿# SENTINAL SYSTEMS UK — Ops Dashboard
 
-_generated: 2026-12-20T18:17:15Z · 170 entities · 0 violations · 0 unverifiable_
+_generated: 2026-12-20T18:29:59Z · 173 entities · 0 violations · 0 unverifiable_
 
 ## PRODUCT
 
@@ -11,7 +11,7 @@ _generated: 2026-12-20T18:17:15Z · 170 entities · 0 violations · 0 unverifiab
 | Sentinal Web (hosted globe) | product | ★★★ | — | Declare version + release evidence; keep deployment refs current. | ok |
 | Sentinal Systems website | product | ★★★ | — | Record exact VPS unit/path at next deploy audit; note auto-propagation contra... | ok |
 | OSINT Sentinal Workstation | product | ★★★ | — | Keep canonical contract healthy; port budget/residency lessons back from prod... | ok |
-| NameGuard | product | ★★★ | — | Record shipped version + release evidence (tag/asset) so the release claim is... | ok |
+| NameGuard | released | ★★★ | 0.1.0 | none — release evidence recorded; further versions need tags at build time | ok |
 | Sentinel SDK | product | ★★★ | — | Record version + confirm consumption contract with HyperForge. | ok |
 | Sentinal Hall (working title) | released | ★★ | 0.1.0 | Post-launch: resolve gallery-black on WebGL2-denied hosts (lane reports canva... | ok |
 | Archive Sentinel | released | ★★★ | 0.1.0 | P3: entity graph + AI correlation + multi-source reconstruction (north-star s... | ok |
@@ -68,29 +68,30 @@ _generated: 2026-12-20T18:17:15Z · 170 entities · 0 violations · 0 unverifiab
 | Entity | State | Maturity | Ver | Next gate | Doctrine |
 |---|---|---|---|---|---|
 | Sentinal Doctrine + BIBLE (the canon) | product | ★★★ | — | Reconcile sentinal-ops doctrine/RULES.json + registry against DOCTRINE.md, PR... | ok |
+| New-GameProject Scaffolder | spike | ★ | — | Prove twice: use it for a real second project, absorb what breaks — per its o... | ok |
+| homelab flightsim vr | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
 | dx11(homelab) | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
 | HomeLabOrchstrator | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
-| (HomeLab)LLM | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
-| homelab flightsim vr | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
+| DIY | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
+| Homelab stack | r-d | ★ | — | Admission candidate (PRODUCTS.md) — supervised validation of the network-muta... | ok |
 | module-launcher | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
 | launch_control | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
-| DIY | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
-| (HomeLab) VrLauncer mk2 | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
+| (HomeLab)LLM | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
+| homelab_ecosystem (E:\Cascade) | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
 | HomelabEcosystem (E:) | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
 | HomelabEcosystem (C:) | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
-| Homelab stack | r-d | ★ | — | Admission candidate (PRODUCTS.md) — supervised validation of the network-muta... | ok |
-| homelab_ecosystem (E:\Cascade) | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
+| storage-manager | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
+| (HomeLab) VrLauncer mk2 | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
 | (HomeLab) VR Launcher | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
 | (HomeLab) AnyMaker | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
-| storage-manager | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
-| minhook-detours-main | spike | ★ | — | Operator triage: adopt as entity, merge into existing, or ignore (proposal ca... | ok |
-| juce | spike | ★ | — | Operator triage: adopt as entity, merge into existing, or ignore (proposal ca... | ok |
-| tax-sniffer-main | spike | ★ | — | Operator triage: adopt as entity, merge into existing, or ignore (proposal ca... | ok |
 | openxr-sdk-main | spike | ★ | — | Operator triage: adopt as entity, merge into existing, or ignore (proposal ca... | ok |
+| minhook-detours-main | spike | ★ | — | Operator triage: adopt as entity, merge into existing, or ignore (proposal ca... | ok |
 | cmake-4-3-0-rc1-windows-x86-64 | spike | ★ | — | Operator triage: adopt as entity, merge into existing, or ignore (proposal ca... | ok |
-| cmake-4-3-0-rc1 | spike | ★ | — | Operator triage: adopt as entity, merge into existing, or ignore (proposal ca... | ok |
-| irnightvision | spike | ★ | — | Operator triage: adopt as entity, merge into existing, or ignore (proposal ca... | ok |
+| tax-sniffer-main | spike | ★ | — | Operator triage: adopt as entity, merge into existing, or ignore (proposal ca... | ok |
 | intro-to-dx12-master | spike | ★ | — | Operator triage: adopt as entity, merge into existing, or ignore (proposal ca... | ok |
+| cmake-4-3-0-rc1 | spike | ★ | — | Operator triage: adopt as entity, merge into existing, or ignore (proposal ca... | ok |
+| juce | spike | ★ | — | Operator triage: adopt as entity, merge into existing, or ignore (proposal ca... | ok |
+| irnightvision | spike | ★ | — | Operator triage: adopt as entity, merge into existing, or ignore (proposal ca... | ok |
 
 ## PRIVATE-RD
 
@@ -186,16 +187,15 @@ _generated: 2026-12-20T18:17:15Z · 170 entities · 0 violations · 0 unverifiab
 
 ## QUEUE
 
-1. **nameguard** — Record shipped version + release evidence (tag/asset) — source home now declared at E:\CascadeProjects\NameGuard _[open]_
-2. **sentinal-systems-website** — Snapshot model for sentinalsystems-web-current: repo should capture the ENTIRE deployed site (nginx configs, systemd units, deploy runbooks, surfaces manifest) not just the React app — decide snapshot cadence/mechanism, then implement. Deferred per operator 2026-12-10. _[open]_
-3. **sentinal-atlas** — Prototype ecosystem mapper — scan declared roots, snapshot footprints, treemap + contract-graph view, diff over time _[open]_
-4. **monitoring-siblings** — Consolidation plan — fold dashboard swarm behind weather-radar hub _[open]_
-5. **homelab-stack** — Admission gate — supervised validation of network-mutating class, single working entry point (portal + rest_api fixes), untrack 8.1GB LFS junk, README reconcile; then adjudicate 14 member dirs vs canonical repo _[open]_
-6. **patch-bay** — Headless entry — file inbox/CLI into ValidateDef→SaveDefFile→RegisterRuntimeMode _[open]_
-7. **showcontrol-engine** — Write matrix/analyzer contract doc (the show-control SEAM) _[open]_
-8. **resonatex** — Grow feed to L3-L6; promote seam contract to v1.0 at next gate _[open]_
-9. **rtx-audio-visualizer** — ARTISTIC RETRY (replaces/supersedes mode-list rework): engine+brain+RDMA proven — the gap is purely the art layer. RTXAV has ~no users/downloads so breaking changes are free. Direction: proven GPU techniques (volumetric raymarch, SDF world, particle flow fields, feedback evolution) as standalone mode shaders, iterate edit→F5→look per AGENTS.md discipline; NOT per-mode HLSL research projects. Flagship-first: one scene at full 8ms budget to reference quality, then mass-produce. Brain bindings trivial vs look-dev. Dogfood note: operator runs RTXAV daily + sentinal-hall (web/lite sibling) — retry principles should stay portable to the web surface. _[open]_
-10. **rtx-audio-visualizer** — generative — DX12U work-graph showcase pass (deferred infra job) _[open]_
+1. **sentinal-systems-website** — Snapshot model for sentinalsystems-web-current: repo should capture the ENTIRE deployed site (nginx configs, systemd units, deploy runbooks, surfaces manifest) not just the React app — decide snapshot cadence/mechanism, then implement. Deferred per operator 2026-12-10. _[open]_
+2. **sentinal-atlas** — Prototype ecosystem mapper — scan declared roots, snapshot footprints, treemap + contract-graph view, diff over time _[open]_
+3. **monitoring-siblings** — Consolidation plan — fold dashboard swarm behind weather-radar hub _[open]_
+4. **homelab-stack** — Admission gate — supervised validation of network-mutating class, single working entry point (portal + rest_api fixes), untrack 8.1GB LFS junk, README reconcile; then adjudicate 14 member dirs vs canonical repo _[open]_
+5. **patch-bay** — Headless entry — file inbox/CLI into ValidateDef→SaveDefFile→RegisterRuntimeMode _[open]_
+6. **showcontrol-engine** — Write matrix/analyzer contract doc (the show-control SEAM) _[open]_
+7. **resonatex** — Grow feed to L3-L6; promote seam contract to v1.0 at next gate _[open]_
+8. **rtx-audio-visualizer** — ARTISTIC RETRY (replaces/supersedes mode-list rework): engine+brain+RDMA proven — the gap is purely the art layer. RTXAV has ~no users/downloads so breaking changes are free. Direction: proven GPU techniques (volumetric raymarch, SDF world, particle flow fields, feedback evolution) as standalone mode shaders, iterate edit→F5→look per AGENTS.md discipline; NOT per-mode HLSL research projects. Flagship-first: one scene at full 8ms budget to reference quality, then mass-produce. Brain bindings trivial vs look-dev. Dogfood note: operator runs RTXAV daily + sentinal-hall (web/lite sibling) — retry principles should stay portable to the web surface. _[open]_
+9. **rtx-audio-visualizer** — generative — DX12U work-graph showcase pass (deferred infra job) _[open]_
 
 ## FINDINGS
 
@@ -207,7 +207,7 @@ _generated: 2026-12-20T18:17:15Z · 170 entities · 0 violations · 0 unverifiab
 - **NOTE** `osint-global-os` [local-path-exists]: working tree dirty (13 change(s))
 - **NOTE** `resonatex` [local-path-exists]: working tree dirty (1 change(s))
 - **NOTE** `stormlink` [local-path-exists]: working tree dirty (1 change(s))
-- **NOTE** `queue` [queue-unstamped]: 8 open items lack queued_utc (unknown age): nameguard, sentinal-atlas, monitoring-siblings, homelab-stack, patch-bay, showcontrol-engine, resonatex, rtx-audio-visualizer
+- **NOTE** `queue` [queue-unstamped]: 7 open items lack queued_utc (unknown age): sentinal-atlas, monitoring-siblings, homelab-stack, patch-bay, showcontrol-engine, resonatex, rtx-audio-visualizer
 
 ## LEDGER (latest)
 
