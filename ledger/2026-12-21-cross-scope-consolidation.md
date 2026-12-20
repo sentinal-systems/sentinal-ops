@@ -64,3 +64,23 @@ Reaped after verification (zero unpushed commits, zero dirty, history contained 
 **Reclassified during execution**: osint-worksation is NOT a husk — it contains a packaged Electron build (OSINT Global OS.exe + electron/chromium licenses). Built artifacts are rebuildable IF source is canonical (it is: osint-sentinel-workstation) — reap candidate at lower priority, operator-informed.
 
 **Still pending**: Bunker Builders Assets diff before any verdict; homelab fold into rank-6 admission; AV lineage strictly after the re-analysis gate; the ~40 untouched-spike archaeology pass.
+
+## Full-estate tracking pass (2026-12-21 evening) — the estate is smaller than the folklore
+
+Cross-referenced every directory on every root against 126 registry paths. Result: **the registry already covers almost everything** — the "94 mystery directories" narrative was mostly coverage illusion in reverse: the estate looked untracked because nobody had ever measured.
+
+### Genuinely untracked authored work — now registered (archived lane)
+crane-sim (Unity, never versioned), blender-pipeline, rdma-audio (Rust, RDMA lineage), phone-thing (android scratch), other-app-thing (docs-only but idea-rich: on-device LLM compilation mobile coding), windows-assistant-clippy.
+
+### Noise/artifacts — noted, not entities
+- `build` (bare bin output), `mover-test` (estate-mover test scratch) — reap candidates, zero content value
+- `Bisect hosting` — mostly downloaded-in (mod zip + extracted contents)
+- `sentinal-notes` — single BEAMNG-EARTH-FINDINGS doc; absorb into earth-feed when that lane opens
+- `D:.windsurf`, `E:.vscode` — IDE noise
+- `learnigntheropes1` (E:, 82 files no git) — tutorial scratch by name; left in place, low priority
+- `APPS` (D:) — unidentified, no evidence files; needs one look before verdict
+
+### Coverage-illusion lessons
+1. Root-bucket local_paths (5 entities declare C:\CascadeProjects itself) make everything look covered — exact-path xref is the only honest measure.
+2. dev/OP/SDK surfaces (NameGuard-OP/SDK, RTXAV-OP/SDK, Semi-Stage-OP/SDK, OSINT-Workstation-OP) ARE tracked via repos fields but lack exact local_path entries — registry-visible but scan-invisible. Schema-level gap worth closing someday.
+3. sentinal-ops ITSELF had no exact local_path registration — the estate's own machinery was scan-invisible to itself. Noted; the doctrine file covers it conceptually but not spatially.

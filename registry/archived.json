@@ -1192,5 +1192,159 @@
     "artifacts": [],
     "next_gate": "none",
     "doctrine_notes": []
+  },
+  {
+    "id": "crane-sim",
+    "name": "Crane Sim",
+    "lane": "archived",
+    "cluster": null,
+    "state": "archived",
+    "maturity": 1,
+    "summary": "Unity crane simulation scratch project — 120 entries, never versioned (no git). Untracked authored work found in full-estate xref 2026-12-21.",
+    "local_path": "C:/Users/htsou/CascadeProjects/crane-sim",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
+    },
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "none",
+    "doctrine_notes": [
+      "unversioned work — if ever pulled, git-init before touching"
+    ],
+    "parent": null
+  },
+  {
+    "id": "blender-pipeline",
+    "name": "Blender Pipeline",
+    "lane": "archived",
+    "cluster": null,
+    "state": "archived",
+    "maturity": 1,
+    "summary": "Blender job pipeline tooling (bpipe/jobs/out structure). Estate xref 2026-12-21; lineage relates to the blender-cli skill.",
+    "local_path": "C:/Users/htsou/CascadeProjects/blender-pipeline",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
+    },
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "none",
+    "doctrine_notes": [],
+    "parent": null
+  },
+  {
+    "id": "rdma-audio",
+    "name": "RDMA Audio",
+    "lane": "archived",
+    "cluster": null,
+    "state": "archived",
+    "maturity": 1,
+    "summary": "Rust RDMA audio experiment (Cargo project with benches) — part of the estate RDMA lore that later proved out in RTXAV. Estate xref 2026-12-21.",
+    "local_path": "C:/Users/htsou/CascadeProjects/RDMA AUDIO",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
+    },
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "none",
+    "doctrine_notes": [],
+    "parent": null
+  },
+  {
+    "id": "phone-thing",
+    "name": "Phone Thing",
+    "lane": "archived",
+    "cluster": null,
+    "state": "archived",
+    "maturity": 1,
+    "summary": "Android gradle app scratch, no git, never named properly. Estate xref 2026-12-21.",
+    "local_path": "C:/Users/htsou/CascadeProjects/Phone thing",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
+    },
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "none",
+    "doctrine_notes": [],
+    "parent": null
+  },
+  {
+    "id": "other-app-thing",
+    "name": "Other App Thing (design docs)",
+    "lane": "archived",
+    "cluster": null,
+    "state": "archived",
+    "maturity": 1,
+    "summary": "Design-docs-only spike: hybrid-llm-system-design, mobile-coding-app-architecture, on-device-compilation-design. No code — but the IDEAS are the artifact: on-device LLM compilation mobile coding environment. Estate xref 2026-12-21.",
+    "local_path": "C:/Users/htsou/CascadeProjects/other app thing",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
+    },
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "none",
+    "doctrine_notes": [
+      "docs-only but idea-rich — if the mobile-coding concept ever returns, start here"
+    ],
+    "parent": null
+  },
+  {
+    "id": "windows-assistant-clippy",
+    "name": "Windows Assistant (Modern Clippy)",
+    "lane": "archived",
+    "cluster": null,
+    "state": "archived",
+    "maturity": 1,
+    "summary": "Python modern-Clippy desktop assistant for Win10/11. Estate xref 2026-12-21.",
+    "local_path": "C:/Users/htsou/CascadeProjects/Windows Assistant - A Modern Clippy",
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
+    },
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "none",
+    "doctrine_notes": [],
+    "parent": null
   }
 ]

@@ -1,6 +1,6 @@
 ﻿# SENTINAL SYSTEMS UK — Ops Dashboard
 
-_generated: 2026-12-20T18:37:37Z · 174 entities · 0 violations · 0 unverifiable_
+_generated: 2026-12-20T18:48:08Z · 180 entities · 0 violations · 1 unverifiable_
 
 ## PRODUCT
 
@@ -43,7 +43,7 @@ _generated: 2026-12-20T18:37:37Z · 174 entities · 0 violations · 0 unverifiab
 | Terrain Scout | pipeline | ★★ | — | Likely superseded by osint-global-os — confirm and archive. | ok |
 | 256-62-TheBox-main | r-d | ★ | — | none | ok |
 | 256-62-thebox-clarity box | r-d | ★ | — | none | ok |
-| NrS | r-d | ★★ | — | Adjudicate purpose and lane. | ok |
+| NrS | r-d | ★★ | — | Adjudicate purpose and lane. | unverifiable |
 | SecureStream | r-d | ★★ | — | Adjudicate: pipeline product or homelab tooling. | ok |
 | DIY Dropbox | r-d | ★★ | — | Adjudicate: utility product or homelab infra. | ok |
 | vessel-tracker | r-d | ★ | — | none | ok |
@@ -135,55 +135,61 @@ _generated: 2026-12-20T18:37:37Z · 174 entities · 0 violations · 0 unverifiab
 
 | Entity | State | Maturity | Ver | Next gate | Doctrine |
 |---|---|---|---|---|---|
-| mct | archived | ★ | — | none | ok |
-| worldview | archived | ★ | — | none | ok |
-| Cascade (E: root) | archived | ★ | — | none | ok |
+| Visentrix website | archived | ★ | — | none | ok |
 | MyVTOL | archived | ★ | — | none | ok |
 | FileConverter | archived | ★ | — | none | ok |
+| readme | archived | ★ | — | none | ok |
+| naudio1.10 | archived | ★ | — | none | ok |
+| I'amTheOne | archived | ★ | — | none | ok |
 | pcview | archived | ★ | — | none | ok |
-| windsurf-project (D:) | archived | ★ | — | none | ok |
-| windsurf-project-6 (E:) | archived | ★ | — | none | ok |
-| windsurf-project-5 (E:) | archived | ★ | — | none | ok |
 | GMA | archived | ★ | — | none | ok |
 | SphereVegas | archived | ★ | — | none | ok |
 | NrS (C: copy) | archived | ★ | — | none | ok |
-| audio visulizer (D:) | archived | ★ | — | none | ok |
+| mct | archived | ★ | — | none | ok |
+| worldview | archived | ★ | — | none | ok |
+| Cascade (E: root) | archived | ★ | — | none | ok |
+| AudioVisualizer (C:) | archived | ★ | — | none | ok |
+| Phone Thing | archived | ★ | — | none | ok |
+| RDMA Audio | archived | ★ | — | none | ok |
+| Blender Pipeline | archived | ★ | — | none | ok |
+| sh1mtbtw (C:) | archived | ★ | — | none | ok |
+| Windows Assistant (Modern Clippy) | archived | ★ | — | none | ok |
+| Other App Thing (design docs) | archived | ★ | — | none | ok |
+| Crane Sim | archived | ★ | — | none | ok |
 | NEWAudioVisuliser (E:) | archived | ★ | — | none | ok |
 | NEWAudioVisuliser (C:) | archived | ★ | — | none | ok |
-| sh1mtbtw (C:) | archived | ★ | — | none | ok |
+| gpu_audio_visualizer | archived | ★ | — | none | ok |
 | StageSimWASAPI | archived | ★ | — | none | ok |
 | StageSimDecompiled | archived | ★ | — | none | ok |
-| naudio1.10 | archived | ★ | — | none | ok |
-| I'amTheOne | archived | ★ | — | none | ok |
-| Visentrix website | archived | ★ | — | none | ok |
-| gpu_audio_visualizer | archived | ★ | — | none | ok |
-| AudioVisualizer (C:) | archived | ★ | — | none | ok |
-| readme | archived | ★ | — | none | ok |
-| windsurf-project-4 (E:) | archived | ★ | — | none | ok |
+| audio visulizer (D:) | archived | ★ | — | none | ok |
+| windsurf-project (D:) | archived | ★ | — | none | ok |
+| windsurf-project-7 | archived | ★ | — | none | ok |
 | windsurf-project-6 | archived | ★ | — | none | ok |
 | windsurf-project-5 | archived | ★ | — | none | ok |
-| windsurf-project-4 | archived | ★ | — | none | ok |
+| garden-companion | archived | ★ | — | none | ok |
 | art-app | archived | ★ | — | none | ok |
 | windsurf-project-8 | archived | ★ | — | none | ok |
-| windsurf-project-7 | archived | ★ | — | none | ok |
+| windsurf-project-4 | archived | ★ | — | none | ok |
 | AudioVisualizer (E:) | archived | ★ | — | none | ok |
 | Assorted spikes | archived | ★ | — | none — adjudicated 2026-12-21 (see ledger/2026-12-21-windsurf-spikes-adjudica... | ok |
 | Audio visualizer predecessors | archived | ★ | — | none | ok |
 | windsurf-project-3 | archived | ★ | — | none | ok |
 | windsurf-project-2 | archived | ★ | — | none | ok |
 | windsurf-project | archived | ★ | — | none | ok |
-| cornish-coast | archived | ★ | — | none | ok |
-| age-estimation-prototype | archived | ★ | — | none | ok |
-| vegas-sphere-experience | archived | ★ | — | none | ok |
+| hydro-tycoon | archived | ★ | — | none | ok |
 | windsurf-project-3 (E:) | archived | ★ | — | none | ok |
 | windsurf-project-2 (E:) | archived | ★ | — | none | ok |
 | windsurf-project (E:) | archived | ★ | — | none | ok |
-| MedievalToModern | archived | ★ | — | none | ok |
-| hydro-tycoon | archived | ★ | — | none | ok |
-| garden-companion | archived | ★ | — | none | ok |
-| ai-portal | archived | ★ | — | none | ok |
+| windsurf-project-6 (E:) | archived | ★ | — | none | ok |
+| windsurf-project-5 (E:) | archived | ★ | — | none | ok |
+| windsurf-project-4 (E:) | archived | ★ | — | none | ok |
+| cornish-coast | archived | ★ | — | none | ok |
 | skull-kid-modern | archived | ★ | — | none | ok |
 | SettlementBuilder | archived | ★ | — | none | ok |
+| MedievalToModern | archived | ★ | — | none | ok |
+| age-estimation-prototype | archived | ★ | — | none | ok |
+| vegas-sphere-experience | archived | ★ | — | none | ok |
+| ai-portal | archived | ★ | — | none | ok |
 
 ## QUEUE
 
@@ -202,7 +208,9 @@ _generated: 2026-12-20T18:37:37Z · 174 entities · 0 violations · 0 unverifiab
 
 - **NOTE** `iamtheone` [local-path-exists]: working tree dirty (2 change(s))
 - **NOTE** `audiovisualizer-d` [local-path-exists]: working tree dirty (3 change(s))
+- **NOTE** `blender-pipeline` [local-path-exists]: working tree dirty (3 change(s))
 - **NOTE** `homelab-stack` [local-path-exists]: working tree dirty (24 change(s))
+- **UNVERIFIABLE** `nrs` [local-path-exists]: local_path not found: E:\CascadeProjects\NrS
 - **NOTE** `world-war-legion` [local-path-exists]: working tree dirty (1 change(s))
 - **NOTE** `hl-dx11` [local-path-exists]: working tree dirty (135 change(s))
 - **NOTE** `osint-global-os` [local-path-exists]: working tree dirty (13 change(s))
@@ -215,5 +223,5 @@ _generated: 2026-12-20T18:37:37Z · 174 entities · 0 violations · 0 unverifiab
 
 - [2026-12-21-windsurf-spikes-adjudication](ledger/2026-12-21-windsurf-spikes-adjudication.md)
 - [2026-12-21-estate-cleanup-before-rtxav-retry](ledger/2026-12-21-estate-cleanup-before-rtxav-retry.md)
-- [2026-12-20-stormlink-spike-ai-loop-proven-out-of-hours](ledger/2026-12-20-stormlink-spike-ai-loop-proven-out-of-hours.md)
+- [2026-12-21-cross-scope-consolidation](ledger/2026-12-21-cross-scope-consolidation.md)
 
