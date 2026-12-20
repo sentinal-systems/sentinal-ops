@@ -54,3 +54,11 @@ Decomposed into three proven ingredients:
 Corollary: INHERIT is not a scan, it is an INTERVIEW — the machine asks
 "where are your roots" and then reads what it is pointed at, classifying
 by provenance. The operator of the foreign estate is the first oracle.
+
+## Operator decision — visibility sequencing (2026-12-21)
+
+Atlas does NOT get external visibility as a standalone step. External
+visibility arrives only with the fully integrated ops+atlas+copilot external
+product. The ordering is deliberate: visibility is a consequence of
+productization, not a precursor — no half-integrated public surface that
+would then constrain the product's shape by accidental commitment.
