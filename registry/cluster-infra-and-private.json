@@ -146,7 +146,7 @@
     "state": "r-d",
     "maturity": 2,
     "summary": "NrS — protocols/GUI project with EXAMPLES/PROTOCOLS docs, pushed to harrythebear18-lab/NrS.",
-    "local_path": "E:\\CascadeProjects\\NrS",
+    "local_path": "C:/Users/htsou/CascadeProjects/NrS",
     "repos": {
       "dev": "NrS",
       "public": null,
@@ -160,7 +160,9 @@
     "priority": 3,
     "artifacts": [],
     "next_gate": "Adjudicate purpose and lane.",
-    "doctrine_notes": [],
+    "doctrine_notes": [
+      "local_path corrected to C: canonical 2026-12-21 after E: duplicate reaped (bundle-verified) — registry now matches physical reality"
+    ],
     "parent": null
   },
   {

@@ -1,6 +1,6 @@
 ﻿# SENTINAL SYSTEMS UK — Ops Dashboard
 
-_generated: 2026-12-20T18:48:08Z · 180 entities · 0 violations · 1 unverifiable_
+_generated: 2026-12-20T18:49:23Z · 180 entities · 0 violations · 0 unverifiable_
 
 ## PRODUCT
 
@@ -43,7 +43,7 @@ _generated: 2026-12-20T18:48:08Z · 180 entities · 0 violations · 1 unverifiab
 | Terrain Scout | pipeline | ★★ | — | Likely superseded by osint-global-os — confirm and archive. | ok |
 | 256-62-TheBox-main | r-d | ★ | — | none | ok |
 | 256-62-thebox-clarity box | r-d | ★ | — | none | ok |
-| NrS | r-d | ★★ | — | Adjudicate purpose and lane. | unverifiable |
+| NrS | r-d | ★★ | — | Adjudicate purpose and lane. | ok |
 | SecureStream | r-d | ★★ | — | Adjudicate: pipeline product or homelab tooling. | ok |
 | DIY Dropbox | r-d | ★★ | — | Adjudicate: utility product or homelab infra. | ok |
 | vessel-tracker | r-d | ★ | — | none | ok |
@@ -210,7 +210,6 @@ _generated: 2026-12-20T18:48:08Z · 180 entities · 0 violations · 1 unverifiab
 - **NOTE** `audiovisualizer-d` [local-path-exists]: working tree dirty (3 change(s))
 - **NOTE** `blender-pipeline` [local-path-exists]: working tree dirty (3 change(s))
 - **NOTE** `homelab-stack` [local-path-exists]: working tree dirty (24 change(s))
-- **UNVERIFIABLE** `nrs` [local-path-exists]: local_path not found: E:\CascadeProjects\NrS
 - **NOTE** `world-war-legion` [local-path-exists]: working tree dirty (1 change(s))
 - **NOTE** `hl-dx11` [local-path-exists]: working tree dirty (135 change(s))
 - **NOTE** `osint-global-os` [local-path-exists]: working tree dirty (13 change(s))
