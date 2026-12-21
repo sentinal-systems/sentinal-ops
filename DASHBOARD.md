@@ -1,6 +1,6 @@
 ﻿# SENTINAL SYSTEMS UK — Ops Dashboard
 
-_generated: 2026-12-21T03:52:31Z · 182 entities · 1 violations · 0 unverifiable_
+_generated: 2026-12-21T03:53:45Z · 182 entities · 0 violations · 0 unverifiable_
 
 ## PRODUCT
 
@@ -214,7 +214,6 @@ _generated: 2026-12-21T03:52:31Z · 182 entities · 1 violations · 0 unverifiab
 - **NOTE** `stormlink` [local-path-exists]: working tree dirty (1 change(s))
 - **NOTE** `win11-lean` [local-path-exists]: working tree dirty (10 change(s))
 - **NOTE** `queue` [queue-unstamped]: 5 open items lack queued_utc (unknown age): homelab-stack, patch-bay, showcontrol-engine, resonatex, rtx-audio-visualizer
-- **FAIL** `journal` [journal-schema]: 2026-12.devin.jsonl:24 id '20261221T190500Z-devin-h9k2' violates <ts>-<author>-<nonce> format
 
 ## LEDGER (latest)
 
