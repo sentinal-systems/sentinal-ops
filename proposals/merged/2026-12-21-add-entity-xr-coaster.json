@@ -1,0 +1,47 @@
+{
+  "proposer": "agent:devin",
+  "date": "2026-12-21",
+  "target": "xr-coaster",
+  "rationale": "Operator-conceived project — registering immediately per estate lesson (ideas evaporate when unregistered)",
+  "actions": [
+    {
+      "type": "add-entity",
+      "entity": {
+        "id": "xr-coaster",
+        "name": "XR Coaster Works",
+        "lane": "r-d",
+        "state": "spike",
+        "maturity": 1,
+        "summary": "OpenXR roller coaster builder/experience — native app (not WebXR — direct control), Quest 3S + PCVR. 1D arc-length energy physics on Bishop/parallel-transport frames (no Rigidbody jitter, no gimbal snap), real G-force telemetry baked on spline nodes, mechanical momentum systems as real engineering: chain lifts with anti-rollback clack, LSM/LIM launch fins, drive-tire kickers, eddy-current brakes. Prefab-coasters-first strategy: 3 benchmark layouts stress-test all systems before any editor UX exists.",
+        "local_path": null,
+        "repos": {"dev": null, "public": null, "sdk": null},
+        "contracts_out": [],
+        "contracts_in": [],
+        "claims": {
+          "seams": [
+            "gameproject-scaffolder — the prove-twice second project it was designed for",
+            "blender-pipeline + blender-cli — headless track/support mesh sweeping, AO bake, LOD generation",
+            "estate DSP/audio lineage — velocity-driven wheel-roar, chain-ratchet, wind-rush audio",
+            "operator already ships consumer-grade Quest 3S OpenXR — comfort engineering paid for"
+          ],
+          "limits": [
+            "editor UX is explicitly deferred — prefabs first, custom pieces after",
+            "VR comfort is the hard constraint — horizon anchoring, peripheral car reference, or users vomit"
+          ]
+        },
+        "version": null,
+        "releases": [],
+        "priority": 2,
+        "artifacts": [],
+        "next_gate": "Scaffold via gameproject-scaffolder (its prove-twice moment), then Prefab 1: classic lift-hill coaster — station drive tires, chain lift, first drop, airtime hills, brake run. Validates gravity/drag integration + VR comfort before anything else.",
+        "doctrine_notes": [
+          "Educational by design: real Newtonian physics, G-force budgets, structural stress — same family as steeplejack/living-earth learning-through-engineering lane",
+          "3-prefab progression planned: (1) lift-hill benchmark, (2) LSM multi-launch + inversions stress test, (3) underground mine coaster — ties to estate terrain/subsurface aesthetic",
+          "sibling-not-merge with xr-screen-viewer: shared OpenXR shell + Blender assets only, different products"
+        ],
+        "parent": null,
+        "public": true
+      }
+    }
+  ]
+}

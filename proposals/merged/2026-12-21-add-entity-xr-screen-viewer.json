@@ -1,0 +1,45 @@
+{
+  "proposer": "agent:devin",
+  "date": "2026-12-21",
+  "target": "xr-screen-viewer",
+  "rationale": "Operator-conceived project — sibling of xr-coaster, deliberately registered separate: different product, different tech, shared only the OpenXR shell and Blender assets",
+  "actions": [
+    {
+      "type": "add-entity",
+      "entity": {
+        "id": "xr-screen-viewer",
+        "name": "XR Screen Viewer",
+        "lane": "r-d",
+        "state": "spike",
+        "maturity": 1,
+        "summary": "Spatial cockpit/virtual theater for flat content in OpenXR — watch YouTube or play non-VR games (MSFS etc) on curved wrap-around screens inside a reactive 3D environment. Hybrid client architecture: one OpenXR core, three swappable video lanes — (1) standalone Quest WebView/ExoPlayer, (2) PC-streamed via WGC+NVENC/WebRTC to Quest MediaCodec, (3) native PCVR direct WGC shared texture. Ambient bias lighting, passthrough desk cutouts, optional telemetry overlays (SimConnect etc) and head-tracked camera injection for mostly-VR feel in flat games.",
+        "local_path": null,
+        "repos": {"dev": null, "public": null, "sdk": null},
+        "contracts_out": [],
+        "contracts_in": [],
+        "claims": {
+          "seams": [
+            "xr-coaster sibling — shared OpenXR shell + Blender environmental assets only",
+            "cross-machine estate arc — PC-as-inference-and-capture-box + Quest client mirrors the SSH-spine/LAN-streaming infrastructure",
+            "win11-lean/win10 compatibility lane — capture daemon must run across the estate's Windows versions"
+          ],
+          "limits": [
+            "depth-injection stereo for flat games is experimental territory — comfort unproven",
+            "streaming lane latency budget is tight — LAN-only, no WAN promise"
+          ]
+        },
+        "version": null,
+        "releases": [],
+        "priority": 2,
+        "artifacts": [],
+        "next_gate": "Weekend-sized proof: WGC capture of a window bound onto a curved mesh in native PCVR OpenXR — validate capture latency + comfort before any streaming or standalone lanes",
+        "doctrine_notes": [
+          "potentially the faster win vs xr-coaster — daily-useful utility rather than entertainment, smaller proof surface",
+          "two-products-not-one doctrine applied at registration: capture/streaming product vs physics/spline product, never one project"
+        ],
+        "parent": null,
+        "public": true
+      }
+    }
+  ]
+}
