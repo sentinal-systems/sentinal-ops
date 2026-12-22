@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:26:13.685Z",
+  "generated_at": "2026-12-22T12:11:58.879Z",
   "build": "82751b87433815231d04bf5a80a8c9c542ca9076",
   "host": "HAZACER",
   "findings": [
@@ -8,16 +8,16 @@
       "signature": "9c86e84b7a2c40e0",
       "summary": "github: 0 unregistered repos, 29 undeclared-remote of 62",
       "first_seen": 1797023325947,
-      "last_seen": 1797938773537,
-      "seen_count": 187
+      "last_seen": 1797941518645,
+      "seen_count": 188
     },
     {
       "kind": "ops-digest",
       "signature": "d7b9fdb00ba8525b",
       "summary": "ops: 1 violations, 7 queue items open, 17 findings",
       "first_seen": 1797837108151,
-      "last_seen": 1797938773537,
-      "seen_count": 13
+      "last_seen": 1797941518645,
+      "seen_count": 14
     },
     {
       "kind": "proposal-emit",
