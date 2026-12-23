@@ -1,31 +1,39 @@
 {
-  "generated_at": "2026-12-23T00:09:31.302Z",
+  "generated_at": "2026-12-23T18:44:09.133Z",
   "build": "82751b87433815231d04bf5a80a8c9c542ca9076",
   "host": "HAZACER",
   "findings": [
+    {
+      "kind": "estate-drift",
+      "signature": "d8eb87e36e89382c",
+      "summary": "6 entities diverge from atlas [6 atlas-stale] — worst: av-predecessors(157%,atlas-stale: 194850 indexed file(s) modified after the atlas scan — resca) windsurf-spikes(157%,atlas-stale: 194850 indexed file(s) modified after the atlas scan — resca) game-tooling(157%,atlas-stale: 194850 indexed file(s) modified after the atlas scan — resca) monitoring-siblings(157%,atlas-stale: 194850 indexed file(s) modified after the atlas scan — resca) osint-dashboards(157%,atlas-stale: 194850 indexed file(s) modified after the atlas scan — resca)",
+      "first_seen": 1798051448523,
+      "last_seen": 1798051448523,
+      "seen_count": 1
+    },
     {
       "kind": "github-gaps",
       "signature": "9c86e84b7a2c40e0",
       "summary": "github: 0 unregistered repos, 29 undeclared-remote of 63",
       "first_seen": 1797023325947,
-      "last_seen": 1797984570006,
-      "seen_count": 193
+      "last_seen": 1798051448523,
+      "seen_count": 194
     },
     {
       "kind": "ollama-down",
       "signature": "2f704b2d9b5fadff",
       "summary": "ollama unreachable — recall degraded to FTS-only, dispatch/embeddings impaired. start the service or accept degraded cognition",
       "first_seen": 1797984570006,
-      "last_seen": 1797984570006,
-      "seen_count": 1
+      "last_seen": 1798051448523,
+      "seen_count": 2
     },
     {
       "kind": "ops-digest",
       "signature": "d7b9fdb00ba8525b",
       "summary": "ops: 1 violations, 7 queue items open, 17 findings",
       "first_seen": 1797837108151,
-      "last_seen": 1797984570006,
-      "seen_count": 19
+      "last_seen": 1798051448523,
+      "seen_count": 20
     },
     {
       "kind": "proposal-emit",
