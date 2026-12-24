@@ -211,6 +211,31 @@ if (Test-Path $journalDir) {
   }
 }
 
+# ---------- estate-reconcile: physical truth vs registry claims ----------
+# the alignment sensor runs as part of doctrine-check or it will be forgotten
+# (wired-by-default doctrine). its exit code is 1 when findings exist - that
+# is normal output, not failure. findings ingest as 'note' level: they are
+# for operator adjudication, never auto-corrected.
+$reconcileTool = Join-Path $RepoRoot 'tools\estate-reconcile.mjs'
+if (Test-Path $reconcileTool) {
+  $nodeExe = Get-Command node -ErrorAction SilentlyContinue
+  if ($nodeExe) {
+    try {
+      & node $reconcileTool 2>$null | Out-Null
+      $reportPath = Join-Path $RepoRoot ('registry\audit\reconcile-' + (Get-Date).ToUniversalTime().ToString('yyyy-MM-dd') + '.jsonl')
+      if (Test-Path $reportPath) {
+        foreach ($line in (Get-Content $reportPath -Encoding UTF8)) {
+          if (-not $line.Trim()) { continue }
+          try {
+            $rf = $line | ConvertFrom-Json
+            Add-Finding $rf.subject 'estate-reconcile' 'note' "$($rf.kind): $($rf.detail)"
+          } catch { }
+        }
+      }
+    } catch { Write-Warning "estate-reconcile invoke failed: $_" }
+  }
+}
+
 # ---------- status ----------
 $now = (Get-Date).ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ssZ')
 $fails = @($findings | Where-Object level -eq 'fail')

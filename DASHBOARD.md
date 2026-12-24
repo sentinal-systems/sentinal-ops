@@ -1,6 +1,6 @@
 ﻿# SENTINAL SYSTEMS UK — Ops Dashboard
 
-_generated: 2026-12-21T08:49:35Z · 185 entities · 0 violations · 0 unverifiable_
+_generated: 2026-12-24T04:02:49Z · 209 entities · 53 violations · 0 unverifiable_
 
 ## PRODUCT
 
@@ -8,14 +8,18 @@ _generated: 2026-12-21T08:49:35Z · 185 entities · 0 violations · 0 unverifiab
 |---|---|---|---|---|---|
 | Semi to Stage | released | ★★ | 0.2.0 | v0.3 iteration — XR horizon, live telemetry, venue-spec ingestion lanes | ok |
 | RTX Audio Visualizer | released | ★★★ | 1.1.0 | Flagship adjudication (modes 72-79 + OK batch); generative showcase pass; hea... | ok |
+| OSINT Sentinal Workstation | product | ★★★ | — | Keep canonical contract healthy; port budget/residency lessons back from prod... | ok |
 | Sentinal Web (hosted globe) | product | ★★★ | — | Declare version + release evidence; keep deployment refs current. | ok |
 | Sentinal Systems website | product | ★★★ | — | Record exact VPS unit/path at next deploy audit; note auto-propagation contra... | ok |
-| OSINT Sentinal Workstation | product | ★★★ | — | Keep canonical contract healthy; port budget/residency lessons back from prod... | ok |
 | NameGuard | released | ★★★ | 0.1.0 | none — release evidence recorded; further versions need tags at build time | ok |
 | Sentinel SDK | product | ★★★ | — | Record version + confirm consumption contract with HyperForge. | ok |
-| Sentinal Hall (working title) | released | ★★ | 0.1.0 | Post-launch: resolve gallery-black on WebGL2-denied hosts (lane reports canva... | ok |
 | Archive Sentinel | released | ★★★ | 0.1.0 | P3: entity graph + AI correlation + multi-source reconstruction (north-star s... | ok |
+| Sentinal Hall (working title) | released | ★★ | 0.1.0 | Post-launch: resolve gallery-black on WebGL2-denied hosts (lane reports canva... | ok |
 | Sentinal-Sound (Product Line #4) | product | ★ | — | none | ok |
+| XR Coaster Realer (certification-plan import) | concept | ★ | — |  | FAIL (2) |
+| VR Data Center | concept | ★ | — |  | FAIL (2) |
+| XR Production Console (full-program stage sim) | concept | ★ | — |  | FAIL (2) |
+| Sentinal World (north star) | vision | ★ | — |  | FAIL (2) |
 
 ## PIPELINE
 
@@ -113,18 +117,19 @@ _generated: 2026-12-21T08:49:35Z · 185 entities · 0 violations · 0 unverifiab
 | DeepBasementMod | r-d | ★ | — | none | ok |
 | dx11-HomeLab- | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
 | GoingMedeval | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
-| 256-62-TheBox | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
 | codesurfer-flutter | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
-| mdct2 | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
+| DataCenterMP | spike | ★ | — | Operator triage: adopt into infra cluster, archive, or link to an existing en... | ok |
+| 256-62-TheBox | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
 | DAYZ-SM | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
 | Sentinal-System-WEBSITE- | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
-| MineCraftServerManager-Testing | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
 | Working-MC-Server-files | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
-| DataCenterMP | spike | ★ | — | Operator triage: adopt into infra cluster, archive, or link to an existing en... | ok |
-| Centriq | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
-| bodbrianben | spike | ★ | — | Operator triage: likely transfer to personal account or archive. | ok |
-| demo-repository | spike | ★ | — | Operator triage: likely archive candidate — confirm contents then set-state a... | ok |
+| mdct2 | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
+| MineCraftServerManager-Testing | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
 | Ember Link | spike | ★ | — | Operator triage: adopt, archive, or confirm Ember-Link-Copy is just a mirror ... | ok |
+| Centriq | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
+| Sentinel Phone OS (Samsung S24/A53) | spike | ★ | — | feasibility scan: bootloader unlock + chipset variant split (exynos/snapdrago... | ok |
+| demo-repository | spike | ★ | — | Operator triage: likely archive candidate — confirm contents then set-state a... | ok |
+| bodbrianben | spike | ★ | — | Operator triage: likely transfer to personal account or archive. | ok |
 | Chaos | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
 | Collectiive (sic) | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
 | Havoc | spike | ★ | — | Operator triage: adopt, archive, or link to an existing entity. | ok |
@@ -204,21 +209,102 @@ _generated: 2026-12-21T08:49:35Z · 185 entities · 0 violations · 0 unverifiab
 ## FINDINGS
 
 - **NOTE** `iamtheone` [local-path-exists]: working tree dirty (2 change(s))
-- **NOTE** `audiovisualizer-d` [local-path-exists]: working tree dirty (3 change(s))
+- **NOTE** `audiovisualizer-d` [local-path-exists]: working tree dirty (4 change(s))
 - **NOTE** `blender-pipeline` [local-path-exists]: working tree dirty (3 change(s))
 - **NOTE** `homelab-stack` [local-path-exists]: working tree dirty (24 change(s))
 - **NOTE** `world-war-legion` [local-path-exists]: working tree dirty (1 change(s))
 - **NOTE** `hl-dx11` [local-path-exists]: working tree dirty (135 change(s))
+- **FAIL** `house-vitals` [schema-required]: field 'maturity' is null/empty
+- **FAIL** `house-vitals` [enum-valid]: 'lane'='spike' not in enum
+- **FAIL** `house-vitals` [enum-valid]: 'state'='registered' not in enum
+- **FAIL** `house-vitals` [enum-valid]: 'class'='dashboard' not in enum
 - **NOTE** `osint-global-os` [local-path-exists]: working tree dirty (13 change(s))
+- **FAIL** `planet-copilot` [schema-required]: field 'maturity' is null/empty
+- **FAIL** `planet-copilot` [enum-valid]: 'lane'='spike' not in enum
+- **FAIL** `planet-copilot` [enum-valid]: 'state'='registered' not in enum
+- **FAIL** `planet-copilot` [enum-valid]: 'class'='copilot' not in enum
+- **FAIL** `geo-anchored-software` [schema-required]: field 'maturity' is null/empty
+- **FAIL** `geo-anchored-software` [enum-valid]: 'lane'='spike' not in enum
+- **FAIL** `geo-anchored-software` [enum-valid]: 'state'='registered' not in enum
+- **FAIL** `geo-anchored-software` [enum-valid]: 'class'='ar-concept' not in enum
+- **FAIL** `render-context-profiles` [schema-required]: missing field 'name'
+- **FAIL** `render-context-profiles` [schema-required]: missing field 'lane'
+- **FAIL** `render-context-profiles` [schema-required]: missing field 'state'
+- **FAIL** `render-context-profiles` [schema-required]: missing field 'maturity'
+- **FAIL** `render-context-profiles` [schema-required]: missing field 'summary'
+- **FAIL** `beamng-earth-convergence` [schema-required]: missing field 'name'
+- **FAIL** `beamng-earth-convergence` [schema-required]: missing field 'lane'
+- **FAIL** `beamng-earth-convergence` [schema-required]: missing field 'state'
+- **FAIL** `beamng-earth-convergence` [schema-required]: missing field 'maturity'
+- **FAIL** `beamng-earth-convergence` [schema-required]: missing field 'summary'
+- **FAIL** `dirt-town-research` [schema-required]: missing field 'name'
+- **FAIL** `dirt-town-research` [schema-required]: missing field 'lane'
+- **FAIL** `dirt-town-research` [schema-required]: missing field 'state'
+- **FAIL** `dirt-town-research` [schema-required]: missing field 'maturity'
+- **FAIL** `dirt-town-research` [schema-required]: missing field 'summary'
 - **NOTE** `resonatex` [local-path-exists]: working tree dirty (1 change(s))
 - **NOTE** `stormlink` [local-path-exists]: working tree dirty (1 change(s))
-- **NOTE** `win11-lean` [local-path-exists]: working tree dirty (10 change(s))
-- **NOTE** `xr-screen-viewer` [local-path-exists]: working tree dirty (88 change(s))
+- **NOTE** `win11-lean` [local-path-exists]: working tree dirty (12 change(s))
+- **NOTE** `xr-screen-viewer` [local-path-exists]: working tree dirty (1 change(s))
+- **FAIL** `xr-submarine-sim` [schema-required]: field 'maturity' is null/empty
+- **FAIL** `xr-carrier-command` [schema-required]: field 'maturity' is null/empty
+- **FAIL** `xr-logistics-sim` [schema-required]: field 'maturity' is null/empty
+- **FAIL** `xr-local-ai` [schema-required]: field 'maturity' is null/empty
+- **FAIL** `xr-tasking-panel` [schema-required]: field 'maturity' is null/empty
+- **FAIL** `xr-av-visualizer` [schema-required]: field 'maturity' is null/empty
+- **NOTE** `xr-flight-sim` [local-path-exists]: working tree dirty (1 change(s))
+- **FAIL** `vr-drum-room` [schema-required]: field 'maturity' is null/empty
+- **FAIL** `vr-drum-room` [enum-valid]: 'state'='idea' not in enum
+- **FAIL** `xr-production-venue` [schema-required]: field 'maturity' is null/empty
+- **FAIL** `xr-production-venue` [enum-valid]: 'state'='idea' not in enum
+- **FAIL** `xr-earthworks` [schema-required]: field 'maturity' is null/empty
+- **FAIL** `xr-earthworks` [enum-valid]: 'state'='idea' not in enum
+- **FAIL** `living-world-sim` [schema-required]: missing field 'next_gate'
+- **FAIL** `living-world-sim` [enum-valid]: 'state'='concept' not in enum
+- **FAIL** `mixed-logistics-fabric` [schema-required]: missing field 'next_gate'
+- **FAIL** `mixed-logistics-fabric` [enum-valid]: 'state'='concept' not in enum
+- **FAIL** `xr-production-console` [schema-required]: missing field 'next_gate'
+- **FAIL** `xr-production-console` [enum-valid]: 'state'='concept' not in enum
+- **FAIL** `xr-datacenter` [schema-required]: missing field 'next_gate'
+- **FAIL** `xr-datacenter` [enum-valid]: 'state'='concept' not in enum
+- **FAIL** `sentinal-world` [schema-required]: missing field 'next_gate'
+- **FAIL** `sentinal-world` [enum-valid]: 'state'='vision' not in enum
+- **FAIL** `xr-coaster-realer` [schema-required]: missing field 'next_gate'
+- **FAIL** `xr-coaster-realer` [enum-valid]: 'state'='concept' not in enum
+- **FAIL** `analogue-dsp-faithful` [schema-required]: missing field 'next_gate'
+- **FAIL** `analogue-dsp-faithful` [enum-valid]: 'state'='concept' not in enum
 - **NOTE** `queue` [queue-unstamped]: 5 open items lack queued_utc (unknown age): homelab-stack, patch-bay, showcontrol-engine, resonatex, rtx-audio-visualizer
+- **NOTE** `c:/users/htsou/cascadeprojects/beamng-earth` [estate-reconcile]: untracked-project: project-shaped on disk, absent from registry
+- **NOTE** `c:/users/htsou/cascadeprojects/beamng-earth-src` [estate-reconcile]: untracked-project: project-shaped on disk, absent from registry
+- **NOTE** `c:/users/htsou/cascadeprojects/semi-stage-op` [estate-reconcile]: untracked-project: project-shaped on disk, absent from registry
+- **NOTE** `c:/users/htsou/cascadeprojects/semi-stage-sdk` [estate-reconcile]: untracked-project: project-shaped on disk, absent from registry
+- **NOTE** `c:/users/htsou/cascadeprojects/sentinal-ops` [estate-reconcile]: untracked-project: project-shaped on disk, absent from registry
+- **NOTE** `c:/users/htsou/setup guide in-editor tutorial` [estate-reconcile]: untracked-project: project-shaped on disk, absent from registry
+- **NOTE** `c:/users/htsou/thetester!` [estate-reconcile]: untracked-project: project-shaped on disk, absent from registry
+- **NOTE** `d:/newgamehere` [estate-reconcile]: untracked-project: project-shaped on disk, absent from registry
+- **NOTE** `e:/cascadeprojects/nameguard-op` [estate-reconcile]: untracked-project: project-shaped on disk, absent from registry
+- **NOTE** `e:/cascadeprojects/nameguard-sdk` [estate-reconcile]: untracked-project: project-shaped on disk, absent from registry
+- **NOTE** `e:/flutter` [estate-reconcile]: untracked-project: project-shaped on disk, absent from registry
+- **NOTE** `e:/learnigntheropes1` [estate-reconcile]: untracked-project: project-shaped on disk, absent from registry
+- **NOTE** `e:/osint-sentinal-workstation-op` [estate-reconcile]: untracked-project: project-shaped on disk, absent from registry
+- **NOTE** `e:/rtx-audio-visualizer-op` [estate-reconcile]: untracked-project: project-shaped on disk, absent from registry
+- **NOTE** `e:/rtx-audio-visualizer-sdk` [estate-reconcile]: untracked-project: project-shaped on disk, absent from registry
+- **NOTE** `f:/codesurfermobileide/source` [estate-reconcile]: untracked-project: project-shaped on disk, absent from registry
+- **NOTE** `f:/audiovisuliser_backup` [estate-reconcile]: untracked-project: project-shaped on disk, absent from registry
+- **NOTE** `f:/climate tracker(ocean)` [estate-reconcile]: untracked-project: project-shaped on disk, absent from registry
+- **NOTE** `f:/minecraftservermanager` [estate-reconcile]: untracked-project: project-shaped on disk, absent from registry
+- **NOTE** `f:/myminecraftservermanger` [estate-reconcile]: untracked-project: project-shaped on disk, absent from registry
+- **NOTE** `f:/weatherradar` [estate-reconcile]: untracked-project: project-shaped on disk, absent from registry
+- **NOTE** `sentinal-doctrine` [estate-reconcile]: tracking-stale: repo@2026-12-13 vs notes@2026-11-27 state=product [cluster-infra-and-private.json]
+- **NOTE** `dayztry1` [estate-reconcile]: tracking-stale: repo@2026-11-27 vs notes@2026-04-29 state=r-d [cluster-infra-and-private.json]
+- **NOTE** `hyperforge` [estate-reconcile]: tracking-stale: repo@2026-11-27 vs notes@2026-10-27 state=archived [products.json]
+- **NOTE** `semi-to-stage` [estate-reconcile]: tracking-stale: repo@2026-11-27 vs notes@2026-11-05 state=released [products.json]
+- **NOTE** `sentinal-copilot` [estate-reconcile]: tracking-stale: repo@2026-12-24 vs notes@2026-12-05 state=spike [proposed.json]
+- **NOTE** `xr-flight-sim` [estate-reconcile]: tracking-stale: repo@2026-12-24 vs notes@2026-12-22 state=spike [proposed.json]
 
 ## LEDGER (latest)
 
+- [2026-12-24-telemetry-mirror](ledger/2026-12-24-telemetry-mirror.md)
+- [2026-12-23-the-cooked-earth-day](ledger/2026-12-23-the-cooked-earth-day.md)
 - [2026-12-21-windsurf-spikes-adjudication](ledger/2026-12-21-windsurf-spikes-adjudication.md)
-- [2026-12-21-monitoring-consolidation-plan](ledger/2026-12-21-monitoring-consolidation-plan.md)
-- [2026-12-21-isolate-inherit-direct-vision](ledger/2026-12-21-isolate-inherit-direct-vision.md)
 
