@@ -22,7 +22,7 @@ const BASE = process.env.OPS_BASE || '';
 const CODE = process.env.OPS_ADMIN_CODE || randomBytes(9).toString('base64url');
 // estate hardware telemetry — flat files pushed by sentinal-systems-api
 // ingest; this surface only ever READS them (one-way mirror).
-const TELEM_DIR = process.env.TELEM_DIR || '/var/lib/sentinal-systems-api/telemetry';
+const TELEM_DIR = process.env.TELEM_DIR || '/var/lib/estate-telemetry';
 
 const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css',
                '.json': 'application/json', '.png': 'image/png', '.txt': 'text/plain' };
