@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-23T22:45:38.586Z",
-  "build": "82751b87433815231d04bf5a80a8c9c542ca9076",
+  "generated_at": "2026-12-24T04:14:29.335Z",
+  "build": "b4cc6a7fbaebc40a1bcbdc7968883dd602513515",
   "host": "HAZACER",
   "findings": [
     {
       "kind": "estate-drift",
-      "signature": "d8eb87e36e89382c",
-      "summary": "6 entities diverge from atlas [6 atlas-stale] — worst: av-predecessors(157%,atlas-stale: 194850 indexed file(s) modified after the atlas scan — resca) windsurf-spikes(157%,atlas-stale: 194850 indexed file(s) modified after the atlas scan — resca) game-tooling(157%,atlas-stale: 194850 indexed file(s) modified after the atlas scan — resca) monitoring-siblings(157%,atlas-stale: 194850 indexed file(s) modified after the atlas scan — resca) osint-dashboards(157%,atlas-stale: 194850 indexed file(s) modified after the atlas scan — resca)",
-      "first_seen": 1798051448523,
-      "last_seen": 1798065938222,
-      "seen_count": 3
+      "signature": "bb06b077c03dfdab",
+      "summary": "8 entities diverge from atlas [8 atlas-stale] — worst: av-predecessors(157%,atlas-stale: 195022 indexed file(s) modified after the atlas scan — resca) windsurf-spikes(157%,atlas-stale: 195022 indexed file(s) modified after the atlas scan — resca) game-tooling(157%,atlas-stale: 195022 indexed file(s) modified after the atlas scan — resca) monitoring-siblings(157%,atlas-stale: 195022 indexed file(s) modified after the atlas scan — resca) osint-dashboards(157%,atlas-stale: 195022 indexed file(s) modified after the atlas scan — resca)",
+      "first_seen": 1798085668476,
+      "last_seen": 1798085668476,
+      "seen_count": 1
     },
     {
       "kind": "github-gaps",
       "signature": "9c86e84b7a2c40e0",
       "summary": "github: 0 unregistered repos, 29 undeclared-remote of 63",
       "first_seen": 1797023325947,
-      "last_seen": 1798065938222,
-      "seen_count": 196
+      "last_seen": 1798085668476,
+      "seen_count": 197
     },
     {
       "kind": "hw-ram-crit",
       "signature": "81b5f3c841fd1e3d",
-      "summary": "ram at 97.2% (15.3/15.7gb) — machine-critical territory, lockup risk. top offender: java.exe",
+      "summary": "ram at 96.7% (15.2/15.7gb) — machine-critical territory, lockup risk. top offender: java.exe",
       "first_seen": 1798065938222,
-      "last_seen": 1798065938222,
-      "seen_count": 1
+      "last_seen": 1798085668476,
+      "seen_count": 2
     },
     {
       "kind": "ops-digest",
-      "signature": "d7b9fdb00ba8525b",
-      "summary": "ops: 1 violations, 7 queue items open, 17 findings",
-      "first_seen": 1797837108151,
-      "last_seen": 1798065938222,
-      "seen_count": 22
+      "signature": "da8884a243f6ad33",
+      "summary": "ops: 0 violations, 7 queue items open, 50 findings",
+      "first_seen": 1798085668476,
+      "last_seen": 1798085668476,
+      "seen_count": 1
     },
     {
       "kind": "proposal-emit",
