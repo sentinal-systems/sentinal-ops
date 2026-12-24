@@ -1,0 +1,193 @@
+{
+ "e4c1ba109f": {
+  "status": "open",
+  "first_seen": "2026-12-24T04:10:02.153Z",
+  "last_seen": "2026-12-24T04:10:52.190Z",
+  "kind": "untracked-project",
+  "subject": "c:/users/htsou/cascadeprojects/beamng-earth"
+ },
+ "73d815117a": {
+  "status": "open",
+  "first_seen": "2026-12-24T04:10:02.153Z",
+  "last_seen": "2026-12-24T04:10:52.190Z",
+  "kind": "untracked-project",
+  "subject": "c:/users/htsou/cascadeprojects/beamng-earth-src"
+ },
+ "c6cdb26d02": {
+  "status": "open",
+  "first_seen": "2026-12-24T04:10:02.153Z",
+  "last_seen": "2026-12-24T04:10:52.190Z",
+  "kind": "untracked-project",
+  "subject": "c:/users/htsou/cascadeprojects/semi-stage-op"
+ },
+ "66e756f43d": {
+  "status": "open",
+  "first_seen": "2026-12-24T04:10:02.153Z",
+  "last_seen": "2026-12-24T04:10:52.190Z",
+  "kind": "untracked-project",
+  "subject": "c:/users/htsou/cascadeprojects/semi-stage-sdk"
+ },
+ "53006840b8": {
+  "status": "open",
+  "first_seen": "2026-12-24T04:10:02.153Z",
+  "last_seen": "2026-12-24T04:10:52.190Z",
+  "kind": "untracked-project",
+  "subject": "c:/users/htsou/cascadeprojects/sentinal-ops"
+ },
+ "8e6712db6c": {
+  "status": "open",
+  "first_seen": "2026-12-24T04:10:02.153Z",
+  "last_seen": "2026-12-24T04:10:52.190Z",
+  "kind": "untracked-project",
+  "subject": "c:/users/htsou/setup guide in-editor tutorial"
+ },
+ "2e05302c95": {
+  "status": "open",
+  "first_seen": "2026-12-24T04:10:02.153Z",
+  "last_seen": "2026-12-24T04:10:52.190Z",
+  "kind": "untracked-project",
+  "subject": "c:/users/htsou/thetester!"
+ },
+ "db2928d159": {
+  "status": "open",
+  "first_seen": "2026-12-24T04:10:02.153Z",
+  "last_seen": "2026-12-24T04:10:52.190Z",
+  "kind": "untracked-project",
+  "subject": "d:/newgamehere"
+ },
+ "557801718e": {
+  "status": "open",
+  "first_seen": "2026-12-24T04:10:02.153Z",
+  "last_seen": "2026-12-24T04:10:52.190Z",
+  "kind": "untracked-project",
+  "subject": "e:/cascadeprojects/nameguard-op"
+ },
+ "551fa65441": {
+  "status": "open",
+  "first_seen": "2026-12-24T04:10:02.153Z",
+  "last_seen": "2026-12-24T04:10:52.190Z",
+  "kind": "untracked-project",
+  "subject": "e:/cascadeprojects/nameguard-sdk"
+ },
+ "19be48cb74": {
+  "status": "dismissed",
+  "first_seen": "2026-12-24T04:10:02.153Z",
+  "last_seen": "2026-12-24T04:10:52.190Z",
+  "kind": "untracked-project",
+  "subject": "e:/flutter",
+  "note": "downloaded flutter SDK - reacquirable, confirmed dismissal after regression test",
+  "ts": "2026-12-24T04:10:56.331Z"
+ },
+ "aa5ab7b3f2": {
+  "status": "open",
+  "first_seen": "2026-12-24T04:10:02.153Z",
+  "last_seen": "2026-12-24T04:10:52.190Z",
+  "kind": "untracked-project",
+  "subject": "e:/learnigntheropes1"
+ },
+ "3d3c3abe0f": {
+  "status": "open",
+  "first_seen": "2026-12-24T04:10:02.153Z",
+  "last_seen": "2026-12-24T04:10:52.190Z",
+  "kind": "untracked-project",
+  "subject": "e:/osint-sentinal-workstation-op"
+ },
+ "662e08487d": {
+  "status": "open",
+  "first_seen": "2026-12-24T04:10:02.153Z",
+  "last_seen": "2026-12-24T04:10:52.190Z",
+  "kind": "untracked-project",
+  "subject": "e:/rtx-audio-visualizer-op"
+ },
+ "cff99a8462": {
+  "status": "open",
+  "first_seen": "2026-12-24T04:10:02.153Z",
+  "last_seen": "2026-12-24T04:10:52.190Z",
+  "kind": "untracked-project",
+  "subject": "e:/rtx-audio-visualizer-sdk"
+ },
+ "67f088fa42": {
+  "status": "open",
+  "first_seen": "2026-12-24T04:10:02.153Z",
+  "last_seen": "2026-12-24T04:10:52.190Z",
+  "kind": "untracked-project",
+  "subject": "f:/codesurfermobileide/source"
+ },
+ "7e53ccafb2": {
+  "status": "open",
+  "first_seen": "2026-12-24T04:10:02.153Z",
+  "last_seen": "2026-12-24T04:10:52.190Z",
+  "kind": "untracked-project",
+  "subject": "f:/audiovisuliser_backup"
+ },
+ "156612f20a": {
+  "status": "open",
+  "first_seen": "2026-12-24T04:10:02.153Z",
+  "last_seen": "2026-12-24T04:10:52.190Z",
+  "kind": "untracked-project",
+  "subject": "f:/climate tracker(ocean)"
+ },
+ "406f963e01": {
+  "status": "open",
+  "first_seen": "2026-12-24T04:10:02.153Z",
+  "last_seen": "2026-12-24T04:10:52.190Z",
+  "kind": "untracked-project",
+  "subject": "f:/minecraftservermanager"
+ },
+ "e30e0c11cf": {
+  "status": "open",
+  "first_seen": "2026-12-24T04:10:02.153Z",
+  "last_seen": "2026-12-24T04:10:52.190Z",
+  "kind": "untracked-project",
+  "subject": "f:/myminecraftservermanger"
+ },
+ "ca523db51c": {
+  "status": "open",
+  "first_seen": "2026-12-24T04:10:02.153Z",
+  "last_seen": "2026-12-24T04:10:52.190Z",
+  "kind": "untracked-project",
+  "subject": "f:/weatherradar"
+ },
+ "86c1d4bfca": {
+  "status": "open",
+  "first_seen": "2026-12-24T04:10:02.153Z",
+  "last_seen": "2026-12-24T04:10:52.190Z",
+  "kind": "tracking-stale",
+  "subject": "sentinal-doctrine"
+ },
+ "b488b4e69d": {
+  "status": "open",
+  "first_seen": "2026-12-24T04:10:02.153Z",
+  "last_seen": "2026-12-24T04:10:52.190Z",
+  "kind": "tracking-stale",
+  "subject": "dayztry1"
+ },
+ "b6386d8da2": {
+  "status": "open",
+  "first_seen": "2026-12-24T04:10:02.153Z",
+  "last_seen": "2026-12-24T04:10:52.190Z",
+  "kind": "tracking-stale",
+  "subject": "hyperforge"
+ },
+ "37135e07d7": {
+  "status": "open",
+  "first_seen": "2026-12-24T04:10:02.153Z",
+  "last_seen": "2026-12-24T04:10:52.190Z",
+  "kind": "tracking-stale",
+  "subject": "semi-to-stage"
+ },
+ "b9b689b43f": {
+  "status": "open",
+  "first_seen": "2026-12-24T04:10:02.153Z",
+  "last_seen": "2026-12-24T04:10:52.190Z",
+  "kind": "tracking-stale",
+  "subject": "sentinal-copilot"
+ },
+ "04895f100e": {
+  "status": "open",
+  "first_seen": "2026-12-24T04:10:02.153Z",
+  "last_seen": "2026-12-24T04:10:52.190Z",
+  "kind": "tracking-stale",
+  "subject": "xr-flight-sim"
+ }
+}

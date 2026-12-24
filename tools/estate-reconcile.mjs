@@ -101,18 +101,118 @@ for (const [lp, e] of tracked) {
   }
 }
 
+// ---------- action ledger ----------
+// findings without state are noise that regenerates. the ledger gives every
+// finding a stable fingerprint and an operator verdict: open (unactioned,
+// surfaces loudly), convicted (operator agrees, fix owed), dismissed
+// (operator rejects, silenced), fixed (verified closed). only open+convicted
+// findings exit nonzero - dismissed/fixed go quiet unless they REGRESS.
+import crypto from 'node:crypto';
+
+const STATE_PATH = path.join(OUT_DIR, 'reconcile-state.json');
+const fp = f => crypto.createHash('sha1').update(`${f.kind}|${f.subject}`).digest('hex').slice(0, 10);
+
+function loadState() {
+  try { return JSON.parse(fs.readFileSync(STATE_PATH, 'utf8')); } catch { return {}; }
+}
+function saveState(s) {
+  fs.mkdirSync(OUT_DIR, { recursive: true });
+  fs.writeFileSync(STATE_PATH, JSON.stringify(s, null, 1) + '\n');
+}
+
+// CLI: act mode records operator verdicts and exits - no scan needed.
+//   node estate-reconcile.mjs act <fingerprint|all-open> <convicted|dismissed|fixed> [note...]
+//   node estate-reconcile.mjs queue   (list open+convicted only - the actionable surface)
+const [, , mode, arg1, arg2, ...rest] = process.argv;
+if (mode === 'act' || mode === 'queue') {
+  const state = loadState();
+  if (mode === 'act') {
+    const [target, verdict] = [arg1, arg2];
+    if (!['convicted', 'dismissed', 'fixed', 'open'].includes(verdict ?? '')) {
+      console.error('verdict must be convicted|dismissed|fixed|open');
+      process.exit(2);
+    }
+    const note = rest.join(' ');
+    const apply = key => {
+      state[key] = { ...(state[key] ?? {}), status: verdict, note, ts: new Date().toISOString() };
+    };
+    if (target === 'all-open') {
+      // sweep every open finding to the verdict - bulk adjudication
+      const reportFiles = fs.readdirSync(OUT_DIR).filter(x => x.startsWith('reconcile-2')).sort();
+      const latest = reportFiles.at(-1);
+      let n = 0;
+      if (latest) {
+        for (const line of fs.readFileSync(path.join(OUT_DIR, latest), 'utf8').split('\n')) {
+          if (!line.trim()) continue;
+          const f = JSON.parse(line);
+          const key = fp(f);
+          if (!(key in state)) { apply(key); n++; }
+        }
+      }
+      console.log(`bulk ${verdict}: ${n} open findings`);
+    } else {
+      if (!target) { console.error('usage: act <fingerprint|all-open> <verdict> [note]'); process.exit(2); }
+      apply(target);
+      console.log(`${target} -> ${verdict}${note ? ` (${note})` : ''}`);
+    }
+    saveState(state);
+    process.exit(0);
+  }
+  if (mode === 'queue') {
+    const rows = Object.entries(state).filter(([, v]) => ['open', 'convicted'].includes(v.status));
+    console.log(`actionable queue: ${rows.length}`);
+    for (const [k, v] of rows) console.log(`  ${k} [${v.status}] ${v.note ?? ''}`);
+    process.exit(rows.length ? 1 : 0);
+  }
+}
+
+// scan mode: annotate every finding with its ledger state
+const state = loadState();
+for (const f of findings) {
+  f.fp = fp(f);
+  const prior = state[f.fp];
+  f.status = prior?.status ?? 'open';
+  if (!(f.fp in state)) {
+    state[f.fp] = { status: 'open', first_seen: new Date().toISOString() };
+  }
+  state[f.fp].last_seen = new Date().toISOString();
+  state[f.fp].kind = f.kind;
+  state[f.fp].subject = f.subject;
+}
+// regression detection: fixed/dismissed findings still firing = regression, reopen loudly
+let regressions = 0;
+for (const f of findings) {
+  if (['fixed', 'dismissed'].includes(f.status)) {
+    // finding still present despite verdict - either not actually fixed or
+    // dismissal needs re-examination. surfaced as open with regression flag
+    if (f.status === 'fixed') {
+      f.status = 'open';
+      f.regression = true;
+      state[f.fp].status = 'open';
+      state[f.fp].note = 'REGRESSION: marked fixed but still firing';
+      regressions++;
+    }
+    // dismissed findings stay quiet even though present - the operator said no
+  }
+}
+saveState(state);
+
 // emit
 fs.mkdirSync(OUT_DIR, { recursive: true });
 const day = new Date().toISOString().slice(0, 10);
 const out = path.join(OUT_DIR, `reconcile-${day}.jsonl`);
 fs.writeFileSync(out, findings.map(f => JSON.stringify(f)).join('\n') + '\n');
 
+const actionable = findings.filter(f => ['open', 'convicted'].includes(f.status));
+const quiet = findings.length - actionable.length;
 const byKind = {};
-for (const f of findings) (byKind[f.kind] ??= []).push(f);
+for (const f of actionable) (byKind[f.kind] ??= []).push(f);
 console.log(`estate-reconcile: ${entries.length} registry entries, ${physical.size} physical projects scanned`);
+console.log(`actionable: ${actionable.length} | quiet (dismissed): ${quiet} | regressions: ${regressions}`);
 for (const [kind, list] of Object.entries(byKind)) {
   console.log(`\n${kind} (${list.length}):`);
-  for (const f of list.slice(0, 20)) console.log(`  ${f.subject}: ${f.detail}`);
+  for (const f of list.slice(0, 20)) console.log(`  [${f.fp}] ${f.subject}: ${f.detail}${f.regression ? '  ** REGRESSION **' : ''}`);
 }
 console.log(`\nreport: ${out}`);
-process.exit(findings.length ? 1 : 0);
+console.log(`adjudicate: node tools/estate-reconcile.mjs act <fp|all-open> <convicted|dismissed|fixed> [note]`);
+process.exit(actionable.length ? 1 : 0);
