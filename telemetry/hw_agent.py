@@ -79,7 +79,8 @@ def nvidia():
         out = subprocess.run(
             ["nvidia-smi", "--query-gpu=name,temperature.gpu,utilization.gpu,memory.used,memory.total,power.draw,power.limit,fan.speed,clocks.sm,clocks.mem",
              "--format=csv,noheader,nounits"],
-            capture_output=True, text=True, timeout=5).stdout.strip()
+            capture_output=True, text=True, timeout=5,
+            creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0)).stdout.strip()
         parts = [p.strip() for p in out.split(",")]
         return {
             "name": parts[0], "temp": float(parts[1]), "util": float(parts[2]),

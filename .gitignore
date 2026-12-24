@@ -16,3 +16,5 @@ telemetry/queue/
 telemetry/publisher.out
 telemetry/publisher.err
 telemetry/procwatch.jsonl
+telemetry/blitzwatch.jsonl
+telemetry/spawnwatch.jsonl
