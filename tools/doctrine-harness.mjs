@@ -53,13 +53,14 @@ function fires(lesson, session) {
   }
 }
 
+const runId = Date.now()
 const results = []
 for (const e of entries) {
   if (e.state !== 'active' && e.state !== 'candidate') {
     results.push({ id: e.id, shape: e.shape, state: e.state, skipped: true })
     continue
   }
-  const r = fires(e, `harness-${e.id}`)
+  const r = fires(e, `harness-${runId}-${e.id}`)
   results.push({ id: e.id, shape: e.shape, state: e.state, tags: e.tags, ...r })
 }
 
