@@ -39,8 +39,11 @@ def http(method, path, body=None, cookie=None):
         req.add_header("Content-Type", "application/json")
     if cookie:
         req.add_header("Cookie", cookie)
-    with urllib.request.urlopen(req, timeout=20) as r:
-        return r.status, r.headers, r.read()
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return r.status, r.headers, r.read()
+    except urllib.error.HTTPError as e:  # 4xx/5xx surface as status, not exceptions
+        return e.code, e.headers, e.read()
 
 def load_cookie():
     try:

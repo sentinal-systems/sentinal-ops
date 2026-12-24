@@ -64,3 +64,19 @@ Payload schema: pass-through — new fields need no endpoint change.
   complaint was a skip-heavy lane emitting zero output for hours.
 - z11/z15 ocean tiles are the same phantom-skip bug family — skips.txt
   on C: persists them correctly now.
+
+## hazacer live + fixes (same session)
+
+- Dedicated `telemetry` staff login minted on the API (dev role) — better
+  than operator's personal creds: revocable independently, scoped identity,
+  password only exists in gitignored publisher.creds.
+- Publisher bug fixed: urllib raises HTTPError on 4xx — the `st == 401`
+  re-login path was unreachable. http() now returns error status; verified
+  login → session stored → replay.
+- hazacer node LIVE on /ops/sentinal-machines/ (ram/cpu/gpu/disk real).
+- vps vitals: /etc/cron.d never fired — cron daemon is inactive on the box.
+  Replaced with sentinal-vitals.{service,timer} (the estate's established
+  pattern: watchdog/deploy are timers too). Verified firing.
+- publisher runs detached (pid varies) — not yet supervised; wiring it
+  under the watchdog or a scheduled task is the remaining provisioning
+  step if wanted.

@@ -1,4 +1,4 @@
-﻿[
+[
   {
     "id": "weather-radar",
     "name": "WeatherRadar V3",
@@ -282,5 +282,38 @@
     "artifacts": [],
     "next_gate": "none",
     "doctrine_notes": []
+  },
+  {
+    "id": "house-vitals",
+    "name": "House Vitals Monitor",
+    "lane": "spike",
+    "cluster": "monitoring",
+    "state": "registered",
+    "maturity": 0,
+    "summary": "System hardware telemetry dashboard on win11-lean concepts: core temps, gpu use, clocks, power, memory, disk, network - full machine truth exposed as a lightweight always-on dashboard. monitors the house system itself during work sessions, alongside the existing in-house infrastructure and monitoring tools.",
+    "local_path": null,
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
+    },
+    "contracts_out": [],
+    "contracts_in": [
+      "CITIZEN-CONTRACT"
+    ],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 2,
+    "artifacts": [],
+    "next_gate": "spike: prove sensor acquisition lane (wmi/nvapi/lhm ipc) renders live in a lean win11-native-feel dashboard shell",
+    "doctrine_notes": [
+      "registered 2026-12-22 during cesium-eval session - operator directive",
+      "win11 lean concepts = the design language: minimal chrome, dense honest data, no electron bloat - estate-shaped",
+      "the machine truth this exposes is the same telemetry that mattered all session: cpu decode pressure, gpu headroom, memory pressure during terrain streaming - dogfood target is the planet runtime itself",
+      "sits beside weather-radar hub pattern: one dashboard shell, honest data, no forked bloat"
+    ],
+    "parent": null,
+    "class": "dashboard"
   }
 ]

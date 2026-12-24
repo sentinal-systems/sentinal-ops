@@ -1,4 +1,4 @@
-﻿[
+[
   {
     "id": "rtx-audio-visualizer",
     "name": "RTX Audio Visualizer",
@@ -608,5 +608,36 @@
     ],
     "parent": null,
     "class": "engine"
+  },
+  {
+    "id": "sentinel-phone-os",
+    "name": "Sentinel Phone OS (Samsung S24/A53)",
+    "lane": "private-rd",
+    "cluster": "infra",
+    "state": "spike",
+    "maturity": 1,
+    "summary": "Sovereign Android OS/BIOS + custom UI for Samsung Galaxy S24 and A53, flagship feature: offline on-device LLM (qwen/ollama-class, llama.cpp/MLC lane) as the system assistant - the de-googled answer to stock Gemini integration, owned not rented.",
+    "local_path": null,
+    "repos": {
+      "dev": null,
+      "public": null,
+      "sdk": null
+    },
+    "contracts_out": [],
+    "contracts_in": [],
+    "claims": {},
+    "version": null,
+    "releases": [],
+    "priority": 3,
+    "artifacts": [],
+    "next_gate": "feasibility scan: bootloader unlock + chipset variant split (exynos/snapdragon) on both devices in hand; then on-device llm proof: quantized qwen-class model running at usable token rate on the s24 silicon",
+    "doctrine_notes": [
+      "operator owns BOTH target devices - dogfoodable from day one",
+      "FLAGSHIP FEATURE (operator 2026-12-22): offline built-in qwen/ollama-class port as system assistant, positioned exactly where flagship gemini ships on stock - the product differentiation is OWNING the assistant layer, not the rom itself",
+      "estate pattern fit: same sovereignty instinct as terrain mirrors and the zero-cloud planet substrate - applied to the pocket layer",
+      "s24 silicon (sd 8 gen 3 / exynos 2400) runs quantized 3-8b models at usable rates today; a53 is the low-end constraint test"
+    ],
+    "parent": null,
+    "public": false
   }
 ]
