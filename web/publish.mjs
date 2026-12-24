@@ -126,6 +126,11 @@ mkdirSync(join(OUT, 'ui', 'copilot'), { recursive: true });
 copyFileSync(join(HERE, 'copilot.html'), join(OUT, 'ui', 'copilot', 'index.html'));
 copyFileSync(join(HERE, 'copilot.js'), join(OUT, 'ui', 'copilot', 'copilot.js'));
 
+// machines mirror panel — estate hardware telemetry, read-only
+mkdirSync(join(OUT, 'ui', 'machines'), { recursive: true });
+copyFileSync(join(HERE, 'machines.html'), join(OUT, 'ui', 'machines', 'index.html'));
+copyFileSync(join(HERE, 'machines.js'), join(OUT, 'ui', 'machines', 'machines.js'));
+
 const mb = (readdirSync(join(OUT, 'data')).length, 0);
 console.log(`published -> ${OUT}`);
 console.log(`  entities: ${state.entities.length}  atlas rows: ${(atlas.atlas && atlas.atlas.rows && atlas.atlas.rows.length) || 0}`);

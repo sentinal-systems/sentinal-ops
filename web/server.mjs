@@ -10,7 +10,7 @@
 // once to stdout (not logged).
 
 import { createServer } from 'http';
-import { readFileSync, existsSync, statSync } from 'fs';
+import { readFileSync, readdirSync, existsSync, statSync } from 'fs';
 import { join, extname, resolve } from 'path';
 import { randomBytes } from 'crypto';
 
@@ -20,6 +20,9 @@ const DATA = resolve(get('--data', join(process.cwd(), 'dist-ops-web')));
 const PORT = +get('--port', process.env.OPS_PORT || 8080);
 const BASE = process.env.OPS_BASE || '';
 const CODE = process.env.OPS_ADMIN_CODE || randomBytes(9).toString('base64url');
+// estate hardware telemetry — flat files pushed by sentinal-systems-api
+// ingest; this surface only ever READS them (one-way mirror).
+const TELEM_DIR = process.env.TELEM_DIR || '/var/lib/sentinal-systems-api/telemetry';
 
 const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css',
                '.json': 'application/json', '.png': 'image/png', '.txt': 'text/plain' };
@@ -111,6 +114,12 @@ createServer((req, res) => {
       <div class="stat">read-only</div>
       <div class="go">OPEN CONSOLE &rarr;</div>
     </a>
+    <a class="tile" href="${BASE}/sentinal-machines/index.html?code=${CODE}">
+      <div class="name">MACHINES</div>
+      <div class="desc">Estate telemetry mirror — ram/cpu/gpu/disk per node, stale shown greyed.</div>
+      <div class="stat">push-only</div>
+      <div class="go">OPEN CONSOLE &rarr;</div>
+    </a>
   </div>
   <footer>VIEW-ONLY — scans, checks, and exports run on the estate, not here.</footer>
 </div></body></html>`,
@@ -119,11 +128,24 @@ createServer((req, res) => {
   if (path === '/api/state') return sendFile(res, join(DATA, 'data', 'state.json'));
   if (path === '/api/atlas') return sendFile(res, join(DATA, 'data', 'atlas.json'));
   if (path === '/api/mirror') return sendFile(res, join(DATA, 'data', 'mirror.json'));
+  if (path === '/api/telemetry') {
+    const nodes = [];
+    try {
+      for (const f of readdirSync(TELEM_DIR)) {
+        const m = /^latest-(.+)\.json$/.exec(f);
+        if (!m) continue;
+        try {
+          nodes.push({ node: m[1], ...JSON.parse(readFileSync(join(TELEM_DIR, f), 'utf8')) });
+        } catch { /* skip unreadable snapshot */ }
+      }
+    } catch { /* TELEM_DIR may not exist yet */ }
+    return send(res, 200, JSON.stringify({ nodes, generated: new Date().toISOString() }), 'application/json');
+  }
 
   // static console assets: /sentinal-ops/<file>, /sentinal-atlas/<file>
-  const m = path.match(/^\/(sentinal-ops|sentinal-atlas|sentinal-copilot)\/(.+)$/);
+  const m = path.match(/^\/(sentinal-ops|sentinal-atlas|sentinal-copilot|sentinal-machines)\/(.+)$/);
   if (m) {
-    const sub = { 'sentinal-ops': 'ops', 'sentinal-atlas': 'atlas', 'sentinal-copilot': 'copilot' }[m[1]];
+    const sub = { 'sentinal-ops': 'ops', 'sentinal-atlas': 'atlas', 'sentinal-copilot': 'copilot', 'sentinal-machines': 'machines' }[m[1]];
     const p = join(DATA, 'ui', sub, m[2]);
     if (!resolve(p).startsWith(join(DATA, 'ui'))) return send(res, 403, 'forbidden');
     return sendFile(res, p);
