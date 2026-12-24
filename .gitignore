@@ -15,3 +15,4 @@ telemetry/publisher.log
 telemetry/queue/
 telemetry/publisher.out
 telemetry/publisher.err
+telemetry/procwatch.jsonl
