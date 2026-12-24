@@ -5,3 +5,11 @@ console/dist/
 *.log
 status/status.json
 exports/
+
+# telemetry runtime state (machine-local, never committed)
+telemetry/hw-*.jsonl
+telemetry/latest.json
+telemetry/publisher.creds
+telemetry/publisher.cookie
+telemetry/publisher.log
+telemetry/queue/
