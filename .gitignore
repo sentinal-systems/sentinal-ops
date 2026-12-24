@@ -13,3 +13,5 @@ telemetry/publisher.creds
 telemetry/publisher.cookie
 telemetry/publisher.log
 telemetry/queue/
+telemetry/publisher.out
+telemetry/publisher.err
