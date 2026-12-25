@@ -165,7 +165,7 @@
   "next_gate": "Archived — scope absorbed by living-earth. DX12 chassis stays parked; revisit only if the sim outgrows the WebGL/WASM ceiling.",
   "doctrine_notes": [
    "2026-10-27: superseded by living-earth. The Electron base now embodies — and exceeds — the programmable-Earth intent this entity carried. Dream kept, vehicle changed.",
-   "2026-11-27: ANOMALY RESOLVED - entity not dormant: dx12 backend + cesium tile-streaming spike work landed (globe runtime lane). archived STATE itself is stale - operator to adjudicate state transition archived->spike/r-d."
+   "2026-11-27: commits were reference/harvest captures for the globe lane, NOT a lane revival - the live globe work happens OUTSIDE hyperforge (operator correction 2026-12-25). archived state CORRECT, stands."
   ],
   "parent": null,
   "class": "consumer"
