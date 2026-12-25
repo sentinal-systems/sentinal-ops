@@ -11,7 +11,7 @@ objects. The checker (`checks/Invoke-DoctrineCheck.ps1`) enforces this.
 | `id` | string | kebab-case, unique across all files, never changes |
 | `name` | string | display name |
 | `lane` | enum | `product` \| `pipeline` \| `r-d` \| `infra` \| `private-rd` \| `archived` |
-| `state` | enum | `spike` \| `r-d` \| `pipeline` \| `product` \| `released` \| `archived` |
+| `state` | enum | `concept` \| `spike` \| `r-d` \| `pipeline` \| `product` \| `released` \| `archived` |
 | `maturity` | int | 1–3 (★ count) |
 | `summary` | string | one line — what it is, honestly |
 | `next_gate` | string | the concrete next action; `"none"` allowed |
@@ -45,3 +45,12 @@ objects. The checker (`checks/Invoke-DoctrineCheck.ps1`) enforces this.
 - `product`/`released` require `class` — the §6 architectural class is part of being a product.
 - `private-rd` entities must set `public: false` — never projected
   to public surfaces.
+
+## Fossil-class entities (ratified 2026-12-25)
+
+Entities whose truth is evidence-links, not living trees: crash-lost,
+log-fossil, or recording-only projects that shaped the estate. Enrolled with
+`local_path: null`, empty repos, and `artifacts[]` carrying evidence kinds
+(dossier, build-log, oracle-recordings, retry-chain-fossil...). The unicorn
+(av-unicorn) is the pilot. Fossils are first-class history: superseded-or-not,
+their lessons are estate canon, and the registry must have a shape for them.

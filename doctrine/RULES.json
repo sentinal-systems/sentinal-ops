@@ -1,109 +1,202 @@
 {
-  "version": "0.1",
-  "rules": [
-    {
-      "id": "schema-required",
-      "scope": "entity",
-      "type": "fields-required",
-      "params": ["id", "name", "lane", "state", "maturity", "summary", "next_gate"],
-      "desc": "Every entity carries the required field set."
+ "version": "0.1",
+ "rules": [
+  {
+   "id": "schema-required",
+   "scope": "entity",
+   "type": "fields-required",
+   "params": [
+    "id",
+    "name",
+    "lane",
+    "state",
+    "maturity",
+    "summary",
+    "next_gate"
+   ],
+   "desc": "Every entity carries the required field set."
+  },
+  {
+   "id": "enum-valid",
+   "scope": "entity",
+   "type": "enum-valid",
+   "params": {
+    "lane": [
+     "product",
+     "pipeline",
+     "r-d",
+     "infra",
+     "private-rd",
+     "archived"
+    ],
+    "state": [
+     "concept",
+     "spike",
+     "r-d",
+     "pipeline",
+     "product",
+     "released",
+     "archived"
+    ],
+    "cluster": [
+     "show-control",
+     "local-ai",
+     "world-engine",
+     "monitoring",
+     "infra",
+     "game-tooling"
+    ],
+    "delivery": [
+     "local-first",
+     "self-hosted",
+     "saas"
+    ],
+    "class": [
+     "engine",
+     "surface",
+     "contract",
+     "module",
+     "consumer"
+    ]
+   },
+   "desc": "Enum fields carry only declared values."
+  },
+  {
+   "id": "released-has-evidence",
+   "scope": "entity",
+   "type": "state-requires",
+   "params": {
+    "state": "released",
+    "requires": "releases"
+   },
+   "desc": "state=released requires releases[] with a tag — claims need evidence."
+  },
+  {
+   "id": "product-has-home",
+   "scope": "entity",
+   "type": "state-requires-any",
+   "params": {
+    "state": "product",
+    "requiresAny": [
+     "repos.dev",
+     "local_path",
+     "deployments"
+    ]
+   },
+   "desc": "state=product requires a declared dev repo, local path, or deployment surface."
+  },
+  {
+   "id": "private-rd-never-public",
+   "scope": "entity",
+   "type": "field-equals",
+   "params": {
+    "when": {
+     "lane": "private-rd"
     },
-    {
-      "id": "enum-valid",
-      "scope": "entity",
-      "type": "enum-valid",
-      "params": {
-        "lane": ["product", "pipeline", "r-d", "infra", "private-rd", "archived"],
-        "state": ["spike", "r-d", "pipeline", "product", "released", "archived"],
-        "cluster": ["show-control", "local-ai", "world-engine", "monitoring", "infra", "game-tooling"],
-        "delivery": ["local-first", "self-hosted", "saas"],
-        "class": ["engine", "surface", "contract", "module", "consumer"]
-      },
-      "desc": "Enum fields carry only declared values."
-    },
-    {
-      "id": "released-has-evidence",
-      "scope": "entity",
-      "type": "state-requires",
-      "params": { "state": "released", "requires": "releases" },
-      "desc": "state=released requires releases[] with a tag — claims need evidence."
-    },
-    {
-      "id": "product-has-home",
-      "scope": "entity",
-      "type": "state-requires-any",
-      "params": { "state": "product", "requiresAny": ["repos.dev", "local_path", "deployments"] },
-      "desc": "state=product requires a declared dev repo, local path, or deployment surface."
-    },
-    {
-      "id": "private-rd-never-public",
-      "scope": "entity",
-      "type": "field-equals",
-      "params": { "when": { "lane": "private-rd" }, "field": "public", "equals": false },
-      "desc": "private-rd entities must declare public:false — never projected publicly."
-    },
-    {
-      "id": "local-path-exists",
-      "scope": "entity",
-      "type": "path-exists",
-      "params": ["local_path"],
-      "desc": "Declared homes must exist — the scatter fix. Absent => unverifiable, not failed."
-    },
-    {
-      "id": "artifact-exists",
-      "scope": "entity",
-      "type": "path-exists",
-      "params": ["artifacts[].path"],
-      "desc": "Declared artifact paths must exist when verifiable locally."
-    },
-    {
-      "id": "unique-ids",
-      "scope": "registry",
-      "type": "unique",
-      "params": ["id"],
-      "desc": "Entity ids unique across all registry files."
-    },
-    {
-      "id": "endpoint-allowlist",
-      "scope": "entity",
-      "type": "claims-field-in",
-      "params": { "field": "claims.endpoints", "allowed_pattern": "^localhost|^127\\.0\\.0\\.1" },
-      "desc": "Declared endpoints may only be local — sovereignty check."
-    },
-    {
-      "id": "deployments-shape",
-      "scope": "entity",
-      "type": "array-shape",
-      "params": { "field": "deployments", "required": ["kind", "ref"], "kind_enum": ["vps-service", "static-site", "domain", "app-store", "remote-repo"], "no_raw_ip": true },
-      "desc": "deployments[] entries need kind+ref; kind in enum; refs are hostnames/identifiers, never raw IPs."
-    },
-    {
-      "id": "deps-shape",
-      "scope": "entity",
-      "type": "array-shape",
-      "params": { "field": "deps_external", "required": ["name", "required", "degrades"] },
-      "desc": "deps_external[] entries declare name + required + degrades — third-party consumption is explicit, never silent."
-    },
-    {
-      "id": "external-deps-degrade",
-      "scope": "entity",
-      "type": "custom",
-      "params": { "rule": "deps_external entry with required:true must carry rail:'commercial' (billing/payments only); everything else must degrade" },
-      "desc": "Core function must survive third-party absence. required:true allowed only for non-core commercial rails."
-    },
-    {
-      "id": "product-class-declared",
-      "scope": "entity",
-      "type": "custom",
-      "params": { "rule": "state product|released requires class (DOCTRINE §6 — a product's class is stated in its registry entry)" },
-      "desc": "Product-class entities must declare their §6 class — engine|surface|contract|module|consumer."
-    },
-    {
-      "id": "queue-refs-valid",
-      "scope": "registry",
-      "type": "refs-resolve",
-      "params": { "from": "queue.json", "to": "registry ids" },
-      "desc": "Every queue entry references a real entity id."
-    }
-  ]
+    "field": "public",
+    "equals": false
+   },
+   "desc": "private-rd entities must declare public:false — never projected publicly."
+  },
+  {
+   "id": "local-path-exists",
+   "scope": "entity",
+   "type": "path-exists",
+   "params": [
+    "local_path"
+   ],
+   "desc": "Declared homes must exist — the scatter fix. Absent => unverifiable, not failed."
+  },
+  {
+   "id": "artifact-exists",
+   "scope": "entity",
+   "type": "path-exists",
+   "params": [
+    "artifacts[].path"
+   ],
+   "desc": "Declared artifact paths must exist when verifiable locally."
+  },
+  {
+   "id": "unique-ids",
+   "scope": "registry",
+   "type": "unique",
+   "params": [
+    "id"
+   ],
+   "desc": "Entity ids unique across all registry files."
+  },
+  {
+   "id": "endpoint-allowlist",
+   "scope": "entity",
+   "type": "claims-field-in",
+   "params": {
+    "field": "claims.endpoints",
+    "allowed_pattern": "^localhost|^127\\.0\\.0\\.1"
+   },
+   "desc": "Declared endpoints may only be local — sovereignty check."
+  },
+  {
+   "id": "deployments-shape",
+   "scope": "entity",
+   "type": "array-shape",
+   "params": {
+    "field": "deployments",
+    "required": [
+     "kind",
+     "ref"
+    ],
+    "kind_enum": [
+     "vps-service",
+     "static-site",
+     "domain",
+     "app-store",
+     "remote-repo"
+    ],
+    "no_raw_ip": true
+   },
+   "desc": "deployments[] entries need kind+ref; kind in enum; refs are hostnames/identifiers, never raw IPs."
+  },
+  {
+   "id": "deps-shape",
+   "scope": "entity",
+   "type": "array-shape",
+   "params": {
+    "field": "deps_external",
+    "required": [
+     "name",
+     "required",
+     "degrades"
+    ]
+   },
+   "desc": "deps_external[] entries declare name + required + degrades — third-party consumption is explicit, never silent."
+  },
+  {
+   "id": "external-deps-degrade",
+   "scope": "entity",
+   "type": "custom",
+   "params": {
+    "rule": "deps_external entry with required:true must carry rail:'commercial' (billing/payments only); everything else must degrade"
+   },
+   "desc": "Core function must survive third-party absence. required:true allowed only for non-core commercial rails."
+  },
+  {
+   "id": "product-class-declared",
+   "scope": "entity",
+   "type": "custom",
+   "params": {
+    "rule": "state product|released requires class (DOCTRINE §6 — a product's class is stated in its registry entry)"
+   },
+   "desc": "Product-class entities must declare their §6 class — engine|surface|contract|module|consumer."
+  },
+  {
+   "id": "queue-refs-valid",
+   "scope": "registry",
+   "type": "refs-resolve",
+   "params": {
+    "from": "queue.json",
+    "to": "registry ids"
+   },
+   "desc": "Every queue entry references a real entity id."
+  }
+ ]
 }

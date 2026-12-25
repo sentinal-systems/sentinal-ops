@@ -1,6 +1,6 @@
 # SENTINAL SYSTEMS UK — Ops Dashboard
 
-_generated: 2026-12-25T00:35:04Z · 214 entities · 60 violations · 0 unverifiable_
+_generated: 2026-12-25T01:03:06Z · 215 entities · 44 violations · 1 unverifiable_
 
 ## PRODUCT
 
@@ -16,10 +16,10 @@ _generated: 2026-12-25T00:35:04Z · 214 entities · 60 violations · 0 unverifia
 | Sentinal Hall (working title) | released | ★★ | 0.1.0 | Post-launch: resolve gallery-black on WebGL2-denied hosts (lane reports canva... | ok |
 | Archive Sentinel | released | ★★★ | 0.1.0 | P3: entity graph + AI correlation + multi-source reconstruction (north-star s... | ok |
 | Sentinal-Sound (Product Line #4) | product | ★ | — | none | ok |
-| XR Production Console (full-program stage sim) | concept | ★ | — |  | FAIL (2) |
-| VR Data Center | concept | ★ | — |  | FAIL (2) |
-| XR Coaster Realer (certification-plan import) | concept | ★ | — |  | FAIL (2) |
-| Sentinal World (north star) | vision | ★ | — |  | FAIL (2) |
+| XR Production Console (full-program stage sim) | concept | ★ | — |  | FAIL (1) |
+| VR Data Center | concept | ★ | — |  | FAIL (1) |
+| Sentinal World (north star) | concept | ★ | — |  | FAIL (1) |
+| XR Coaster Realer (certification-plan import) | concept | ★ | — |  | FAIL (1) |
 
 ## PIPELINE
 
@@ -142,7 +142,8 @@ _generated: 2026-12-25T00:35:04Z · 214 entities · 60 violations · 0 unverifia
 
 | Entity | State | Maturity | Ver | Next gate | Doctrine |
 |---|---|---|---|---|---|
-| Audio visualizer predecessors | archived | ★ | — | none | ok |
+| The Unicorn (original audio visualiser) | archived | ★★★ | — | Resurrection per RESURRECTION.md law: core 21 modes done deep, oracle = awe r... | unverifiable |
+| SphereVegas | archived | ★ | — | none | ok |
 | GMA | archived | ★ | — | none | ok |
 | Cascade (E: root) | archived | ★ | — | none | ok |
 | worldview | archived | ★ | — | none | ok |
@@ -154,8 +155,8 @@ _generated: 2026-12-25T00:35:04Z · 214 entities · 60 violations · 0 unverifia
 | I'amTheOne | archived | ★ | — | none | ok |
 | naudio1.10 | archived | ★ | — | none | ok |
 | readme | archived | ★ | — | none | ok |
-| SphereVegas | archived | ★ | — | none | ok |
 | AudioVisualizer (C:) | archived | ★ | — | none | ok |
+| gpu_audio_visualizer | archived | ★ | — | none | ok |
 | NEWAudioVisuliser (C:) | archived | ★ | — | none | ok |
 | NEWAudioVisuliser (E:) | archived | ★ | — | none | ok |
 | audio visulizer (D:) | archived | ★ | — | none | ok |
@@ -167,10 +168,11 @@ _generated: 2026-12-25T00:35:04Z · 214 entities · 60 violations · 0 unverifia
 | Phone Thing | archived | ★ | — | none | ok |
 | Other App Thing (design docs) | archived | ★ | — | none | ok |
 | Windows Assistant (Modern Clippy) | archived | ★ | — | none | ok |
-| gpu_audio_visualizer | archived | ★ | — | none | ok |
 | NrS (C: copy) | archived | ★ | — | none | ok |
+| learnigntheropes1 | archived | ★ | — | none | ok |
 | windsurf-project (D:) | archived | ★ | — | none | ok |
-| windsurf-project-6 (E:) | archived | ★ | — | none | ok |
+| windsurf-project-5 (E:) | archived | ★ | — | none | ok |
+| Audio visualizer predecessors | archived | ★ | — | none | ok |
 | Assorted spikes | archived | ★ | — | none — adjudicated 2026-12-21 (see ledger/2026-12-21-windsurf-spikes-adjudica... | ok |
 | AudioVisualizer (E:) | archived | ★ | — | none | ok |
 | windsurf-project | archived | ★ | — | none | ok |
@@ -195,8 +197,7 @@ _generated: 2026-12-25T00:35:04Z · 214 entities · 60 violations · 0 unverifia
 | windsurf-project-2 (E:) | archived | ★ | — | none | ok |
 | windsurf-project-3 (E:) | archived | ★ | — | none | ok |
 | windsurf-project-4 (E:) | archived | ★ | — | none | ok |
-| windsurf-project-5 (E:) | archived | ★ | — | none | ok |
-| learnigntheropes1 | archived | ★ | — | none | ok |
+| windsurf-project-6 (E:) | archived | ★ | — | none | ok |
 | sh1mtbtw (C:) | archived | ★ | — | none | ok |
 
 ## QUEUE
@@ -211,25 +212,20 @@ _generated: 2026-12-25T00:35:04Z · 214 entities · 60 violations · 0 unverifia
 
 ## FINDINGS
 
+- **UNVERIFIABLE** `av-unicorn` [artifact-exists]: artifact missing: projucer logs mar 19-21: AVSk3, avT4, avT5, try6, Try8
 - **NOTE** `iamtheone` [local-path-exists]: working tree dirty (2 change(s))
 - **NOTE** `audiovisualizer-d` [local-path-exists]: working tree dirty (4 change(s))
 - **NOTE** `blender-pipeline` [local-path-exists]: working tree dirty (3 change(s))
 - **NOTE** `homelab-stack` [local-path-exists]: working tree dirty (24 change(s))
 - **NOTE** `world-war-legion` [local-path-exists]: working tree dirty (1 change(s))
 - **NOTE** `hl-dx11` [local-path-exists]: working tree dirty (135 change(s))
-- **NOTE** `sentinal-ops` [local-path-exists]: working tree dirty (26 change(s))
+- **NOTE** `sentinal-ops` [local-path-exists]: working tree dirty (6 change(s))
 - **FAIL** `house-vitals` [schema-required]: field 'maturity' is null/empty
-- **FAIL** `house-vitals` [enum-valid]: 'lane'='spike' not in enum
-- **FAIL** `house-vitals` [enum-valid]: 'state'='registered' not in enum
 - **FAIL** `house-vitals` [enum-valid]: 'class'='dashboard' not in enum
 - **NOTE** `osint-global-os` [local-path-exists]: working tree dirty (13 change(s))
 - **FAIL** `planet-copilot` [schema-required]: field 'maturity' is null/empty
-- **FAIL** `planet-copilot` [enum-valid]: 'lane'='spike' not in enum
-- **FAIL** `planet-copilot` [enum-valid]: 'state'='registered' not in enum
 - **FAIL** `planet-copilot` [enum-valid]: 'class'='copilot' not in enum
 - **FAIL** `geo-anchored-software` [schema-required]: field 'maturity' is null/empty
-- **FAIL** `geo-anchored-software` [enum-valid]: 'lane'='spike' not in enum
-- **FAIL** `geo-anchored-software` [enum-valid]: 'state'='registered' not in enum
 - **FAIL** `geo-anchored-software` [enum-valid]: 'class'='ar-concept' not in enum
 - **FAIL** `render-context-profiles` [schema-required]: missing field 'name'
 - **FAIL** `render-context-profiles` [schema-required]: missing field 'lane'
@@ -266,25 +262,15 @@ _generated: 2026-12-25T00:35:04Z · 214 entities · 60 violations · 0 unverifia
 - **FAIL** `xr-av-visualizer` [schema-required]: field 'maturity' is null/empty
 - **NOTE** `xr-flight-sim` [local-path-exists]: working tree dirty (1 change(s))
 - **FAIL** `vr-drum-room` [schema-required]: field 'maturity' is null/empty
-- **FAIL** `vr-drum-room` [enum-valid]: 'state'='idea' not in enum
 - **FAIL** `xr-production-venue` [schema-required]: field 'maturity' is null/empty
-- **FAIL** `xr-production-venue` [enum-valid]: 'state'='idea' not in enum
 - **FAIL** `xr-earthworks` [schema-required]: field 'maturity' is null/empty
-- **FAIL** `xr-earthworks` [enum-valid]: 'state'='idea' not in enum
 - **FAIL** `living-world-sim` [schema-required]: missing field 'next_gate'
-- **FAIL** `living-world-sim` [enum-valid]: 'state'='concept' not in enum
 - **FAIL** `mixed-logistics-fabric` [schema-required]: missing field 'next_gate'
-- **FAIL** `mixed-logistics-fabric` [enum-valid]: 'state'='concept' not in enum
 - **FAIL** `xr-production-console` [schema-required]: missing field 'next_gate'
-- **FAIL** `xr-production-console` [enum-valid]: 'state'='concept' not in enum
 - **FAIL** `xr-datacenter` [schema-required]: missing field 'next_gate'
-- **FAIL** `xr-datacenter` [enum-valid]: 'state'='concept' not in enum
 - **FAIL** `sentinal-world` [schema-required]: missing field 'next_gate'
-- **FAIL** `sentinal-world` [enum-valid]: 'state'='vision' not in enum
 - **FAIL** `xr-coaster-realer` [schema-required]: missing field 'next_gate'
-- **FAIL** `xr-coaster-realer` [enum-valid]: 'state'='concept' not in enum
 - **FAIL** `analogue-dsp-faithful` [schema-required]: missing field 'next_gate'
-- **FAIL** `analogue-dsp-faithful` [enum-valid]: 'state'='concept' not in enum
 - **NOTE** `queue` [queue-unstamped]: 5 open items lack queued_utc (unknown age): homelab-stack, patch-bay, showcontrol-engine, resonatex, rtx-audio-visualizer
 - **NOTE** `c:/users/htsou/cascadeprojects/beamng-earth` [estate-reconcile]: noise-downloaded: third-party clone: https://github.com/TecnaGamer/BeamNG.Earth.git [auto-quiet, no verdict needed]
 - **NOTE** `c:/users/htsou/cascadeprojects/semi-stage-op` [estate-reconcile]: lane-checkout: the public lane of tracked entity 'semi-to-stage' - known multi-home structure, not a finding

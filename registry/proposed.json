@@ -1552,7 +1552,7 @@
   "name": "VR Drum Room",
   "lane": "r-d",
   "cluster": "game-tooling",
-  "state": "idea",
+  "state": "concept",
   "maturity": 0,
   "summary": "In-home VR drumming space. Operator idea stream 2026-12-22.",
   "local_path": null,
@@ -1564,7 +1564,8 @@
   "next_gate": "define: kit mesh + hit detection + audio latency budget (drumming is the most latency-sensitive VR music use case)",
   "priority": 2,
   "doctrine_notes": [
-   "latency is THE make-or-break: drum hit to audio must be <20ms or it feels wrong. this constrains the whole audio path choice."
+   "latency is THE make-or-break: drum hit to audio must be <20ms or it feels wrong. this constrains the whole audio path choice.",
+   "2026-12-25: state migrated idea->concept in canon amendment - pre-spike state ratified by operator; estate practice predated schema"
   ]
  },
  {
@@ -1572,7 +1573,7 @@
   "name": "XR Production Venue / Lighting Simulator",
   "lane": "r-d",
   "cluster": "show-control",
-  "state": "idea",
+  "state": "concept",
   "maturity": 0,
   "summary": "Full production venue in VR at home: rigging, patching, focusing, programming, show operation - with a virtual band that performs to spotify/stems/loops while you mix sound and lighting on REAL working control surfaces.",
   "local_path": null,
@@ -1590,7 +1591,8 @@
    "OPERATOR CRITIQUE OF EXISTING STAGESIM: static control surfaces, UI elements that barely react to music out of the box. THE BAR FOR XR VERSION: actual working controllers - real console surfaces where every fader/knob/button is functional and drives real signal flow, not props. Control surfaces must BE the simulation, not decorate it.",
    "CONVERGENCE: working-in-headset control surfaces = exactly the input-lane interaction primitive proven in warptest (ray -> interactive surface). A mixer surface in VR is the virtual-screen problem wearing different clothes.",
    "OPERATOR REFINEMENT: virtual band on stage that animates/plays to spotify music or stems/loops, and you mix the sound AND/OR lighting show as you wish. THE CONVERGENCE POINT: RTXAV brain does the audio analysis (beat/stem energy -> animation + fixture control), xr-local-ai crew animates the band, venue sim is the stage. Three estate threads in one product.",
-   "stems/loops input means real-time stem separation or prerecorded multitrack - RTXAV DSP pipeline already analyzes frequency bands live, which is the poor-man stems lane. spotify integration = their streaming API or local audio capture of the playing track."
+   "stems/loops input means real-time stem separation or prerecorded multitrack - RTXAV DSP pipeline already analyzes frequency bands live, which is the poor-man stems lane. spotify integration = their streaming API or local audio capture of the playing track.",
+   "2026-12-25: state migrated idea->concept in canon amendment - pre-spike state ratified by operator; estate practice predated schema"
   ]
  },
  {
@@ -1598,7 +1600,7 @@
   "name": "Earthworks (Stormworks-class vehicle builder on real Earth)",
   "lane": "r-d",
   "cluster": "game-tooling",
-  "state": "idea",
+  "state": "concept",
   "maturity": 0,
   "summary": "Own version of Stormworks/vehicle-builder, but the build-and-operate world is REAL earth/sea: ocean areas carved out, bathymetry depths, nautical charts, water physics - then a block-based vehicle building system on top. Operator idea 2026-12-22.",
   "local_path": null,
@@ -1621,7 +1623,8 @@
    "anymaker in-world building confirmed as genre direction - validates the workbench-in-world truth, but execution jank means interaction design quality is a differentiator especially in XR where hands ARE the interface.",
    "OPERATOR DESIGN RULE: in-cab/cockpit views for ALL assets - every vehicle (air, sea, land) is experienced from the operator position, not external camera. first-person is the default perspective across the entire vehicle ecosystem. convergence with input-first doctrine: you are IN the machine, not watching it.",
    "OPERATOR MECHANICAL-TRUTH DOCTRINE: simulate the pieces Stormworks MISSES - shafts that spin, belts, chains, modular gearboxes, modular engines - AND replicate their proven base building blocks. power transmission as physical rotating machinery, not abstraction. the differentiation is mechanical truth you can SEE: a shaft spinning, a belt slipping, a gearbox ratio you chose because you understand it.",
-   "TIERED TRUTH MODEL (operator): blend both approaches like Stormworks simple/advanced modes but THREE tiers - simple (arcade abstraction, power as numbers), advanced (component-level), realistic (full mechanical truth: torque curves, spinning shafts, rope tension). same vehicles, selectable simulation depth. lets casual players in without compromising the ceiling."
+   "TIERED TRUTH MODEL (operator): blend both approaches like Stormworks simple/advanced modes but THREE tiers - simple (arcade abstraction, power as numbers), advanced (component-level), realistic (full mechanical truth: torque curves, spinning shafts, rope tension). same vehicles, selectable simulation depth. lets casual players in without compromising the ceiling.",
+   "2026-12-25: state migrated idea->concept in canon amendment - pre-spike state ratified by operator; estate practice predated schema"
   ]
  },
  {
@@ -1682,13 +1685,16 @@
   "name": "Sentinal World (north star)",
   "lane": "product",
   "cluster": "world-engine",
-  "state": "vision",
+  "state": "concept",
   "maturity": 1,
   "summary": "THE capstone: everything from flight to ground logistics to battles to civilian logistics and transport, all on the real globe / sentinel substrate. One streamed planet, many roles, living world underneath them all. The shared-world thesis in its final form.",
   "notes": "Everything tonight hangs off this: xr-flight-sim (air), xr-earthworks (sea/build), battle-sim (conflict), xr-logistics-sim (ground), living-world-sim (persistent events), mixed-logistics-fabric (civil-military interoperability), orbit-pyramid architecture (ground-to-orbit streaming). Player in one role IS the background simulation of the others. PHYSICS SUBSTRATE PATTERN (operator-validated with approved glider): everything in the world is rigidbody + honest force providers. Aircraft = lift surfaces; ballistics = drag+spin, no lift; vehicles = contact patches; ships = buoyancy volumes. The approved 6-DOF glider proves the template - ballistics can stand on this base directly. One physics substrate, domain force models bolted on. SPATIAL TRUTH DOCTRINE (operator): everything stays globe-based end-to-end - never mix globe and flat/2D representations in simulation state. 2D projections exist ONLY as presentation for in-game map UIs, never as truth. Data feeds get wrapped to globe at ingestion (sentinel workstation pattern), not re-flattened per consumer.",
   "depends_on": [
    "living-world-sim",
    "xr-flight-sim"
+  ],
+  "doctrine_notes": [
+   "2026-12-25: state migrated vision->concept in canon amendment - pre-spike state ratified by operator; estate practice predated schema"
   ]
  },
  {

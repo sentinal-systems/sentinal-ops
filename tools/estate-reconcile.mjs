@@ -38,7 +38,7 @@ const add = (kind, subject, detail) => findings.push({ kind, subject, detail, ts
 
 function loadRegistry() {
   const entries = [];
-  const NON_ENTITY = new Set(['estate-orgs.json']);  // canon declarations, not entities
+  const NON_ENTITY = new Set();  // canon/ subdir holds declarations, not entities - never scanned
   for (const f of fs.readdirSync(REG).filter(x => x.endsWith('.json') && !NON_ENTITY.has(x)).sort()) {
     let data;
     try {
@@ -61,12 +61,12 @@ function isProjectShape(dir) {
   } catch { return false; }
 }
 
-// the org family is declared canon, not hardcoded - registry/estate-orgs.json
+// the org family is declared canon, not hardcoded - registry/canon/estate-orgs.json
 // is the single truth. scanners inherit it; new orgs are added by operator
 // declaration, never by pattern-guessing.
 function estateOrgs() {
   try {
-    const d = JSON.parse(fs.readFileSync(path.join(REG, 'estate-orgs.json'), 'utf8').replace(/^﻿/, ''));
+    const d = JSON.parse(fs.readFileSync(path.join(REG, 'canon/estate-orgs.json'), 'utf8').replace(/^﻿/, ''));
     return (d.orgs ?? []).map(o => o.name);
   } catch {
     return ['harrythebear18-lab', 'sentinal-systems', 'Visentrix'];  // fallback only

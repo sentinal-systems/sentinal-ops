@@ -1,5 +1,55 @@
 [
  {
+  "id": "av-unicorn",
+  "name": "The Unicorn (original audio visualiser)",
+  "lane": "archived",
+  "cluster": null,
+  "state": "archived",
+  "maturity": 3,
+  "summary": "The original JUCE/DX12 audio visualiser, ~mar 2026, crash-deleted with no repo - shaders unrecoverable. The founding scar of estate capture discipline; why snapshot-as-artifact is canon. 21 modes, depth-per-mode craft. FOSSIL-CLASS entity: no living tree, truth is evidence-links.",
+  "local_path": null,
+  "repos": {
+   "dev": null,
+   "public": null,
+   "sdk": null
+  },
+  "contracts_out": [],
+  "contracts_in": [],
+  "claims": {},
+  "version": null,
+  "releases": [],
+  "priority": 3,
+  "artifacts": [
+   {
+    "kind": "dossier",
+    "path": "D:\\Home Projects\\audio visulizer\\RESURRECTION.md"
+   },
+   {
+    "kind": "build-log",
+    "path": "C:\\Users\\htsou\\Desktop\\AAARULES - Copy\\MASTERRULES(BuildLog).txt"
+   },
+   {
+    "kind": "oracle-screenshots",
+    "path": "C:\\Users\\htsou\\Desktop\\AudioVisualiserScreenshots"
+   },
+   {
+    "kind": "descendant-tree-suspect",
+    "path": "C:\\Users\\htsou\\Desktop\\AVMKX"
+   },
+   {
+    "kind": "retry-chain-fossil",
+    "path": "projucer logs mar 19-21: AVSk3, avT4, avT5, try6, Try8"
+   }
+  ],
+  "next_gate": "Resurrection per RESURRECTION.md law: core 21 modes done deep, oracle = awe recognition via recordings, target = re-cornering parameter space not recovering documents",
+  "doctrine_notes": [
+   "enrolled 2026-12-25 as fossil-class pilot - first entity whose truth is evidence-links not a living tree",
+   "retry chain AVSk3/avT4/avT5/try6/Try8 convicted post-unicorn attempts (projucer logs mar 19-21)",
+   "scope explosion killed it twice - RESURRECTION LAW: nothing beyond core 21 until perfect",
+   "crash date unknown - boundary between unicorn and rebuild strata unconvicted"
+  ]
+ },
+ {
   "id": "av-predecessors",
   "name": "Audio visualizer predecessors",
   "lane": "archived",

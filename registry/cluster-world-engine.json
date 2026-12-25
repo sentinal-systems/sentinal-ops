@@ -187,9 +187,9 @@
  {
   "id": "planet-copilot",
   "name": "Planet Copilot (Hologram Entity)",
-  "lane": "spike",
+  "lane": "r-d",
   "cluster": "world-engine",
-  "state": "registered",
+  "state": "concept",
   "maturity": 0,
   "summary": "Offline in-game AI for the planet runtime, reincarnating the StormLink pattern: local qwen/ollama copilot, zero cloud. integrates into the unity/pc pipeline as a HOLOGRAM ENTITY in the world - voice interface in VR, text+voice on desktop. unlike stormworks (constrained to the http-callback bridge), this runtime is owned: the copilot is an in-process estate citizen with direct access to world state, terrain data, and the camera.",
   "local_path": null,
@@ -215,7 +215,9 @@
    "hologram entity = an embodied presence in the world (rendered entity you fly up to and talk to), not a chat panel - the vr voice lane makes it a crew member",
    "voice lanes: whisper-class stt + local tts, both offline-capable on the rtx 5060 alongside rendering",
    "ties to sentinel-phone-os: same offline-llm fleet doctrine - qwen variants as the house models",
-   "operator correction 2026-12-22: the entity is CALLED, not visited - it comes to you wherever you are in the world. summoning, not commuting"
+   "operator correction 2026-12-22: the entity is CALLED, not visited - it comes to you wherever you are in the world. summoning, not commuting",
+   "2026-12-25: state migrated registered->concept in canon amendment - pre-spike state ratified by operator; estate practice predated schema",
+   "2026-12-25: lane migrated spike->r-d - spike is a state not a lane"
   ],
   "parent": "stormlink",
   "class": "copilot"
@@ -223,9 +225,9 @@
  {
   "id": "geo-anchored-software",
   "name": "Geo-Anchored Software (AR Travel-to-Launch)",
-  "lane": "spike",
+  "lane": "r-d",
   "cluster": "world-engine",
-  "state": "registered",
+  "state": "concept",
   "maturity": 0,
   "summary": "A geo-referenced exe launcher: applications keyed to real-world coordinates of their origin, launch permission gated by presence at those locations. ar is presentation, not core - the irreducible mechanic is travel-to-launch. operator example: mojang hq/subsidiary to launch minecraft.",
   "local_path": null,
@@ -251,7 +253,9 @@
    "the inversion that makes it estate-shaped: launchers today are flat lists rented from stores - this makes software a place you go, owned geography instead of a menu",
    "game-design seed: travel itself becomes the progression mechanic - rarity by distance, pilgrimage value, physical world as content gating",
    "operator distillation 2026-12-22: basically a fancy exe launcher that uses geo references - buildable as a pc product FIRST with virtual travel on the planet substrate, physical gps becoming the hardcore/ar mode later. no hardware dependency to start",
-   "operator constraint 2026-12-22: must OWN the app to link/launch - no bootleg. the launcher is an ownership-verified keyring: license proof (store account linkage, install verification, key custody) is a hard gate alongside geographic presence. two keys to launch: BE THERE and OWN IT"
+   "operator constraint 2026-12-22: must OWN the app to link/launch - no bootleg. the launcher is an ownership-verified keyring: license proof (store account linkage, install verification, key custody) is a hard gate alongside geographic presence. two keys to launch: BE THERE and OWN IT",
+   "2026-12-25: state migrated registered->concept in canon amendment - pre-spike state ratified by operator; estate practice predated schema",
+   "2026-12-25: lane migrated spike->r-d - spike is a state not a lane"
   ],
   "parent": null,
   "class": "ar-concept",
