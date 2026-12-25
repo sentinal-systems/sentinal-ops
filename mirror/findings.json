@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T04:08:34.221Z",
+  "generated_at": "2026-12-25T04:09:12.708Z",
   "build": "9b743b8a8c38d8656127b204fe568a207ab1df5a",
   "host": "HAZACER",
   "findings": [
@@ -8,24 +8,24 @@
       "signature": "e230fdd62a218381",
       "summary": "4 entities diverge from atlas [1 remote-behind, 3 umbrella-churn] — worst: beamng-earth(-5%,remote-behind: sentinal-systems/BeamNG.Earth default branch has commits the) game-tooling(null%,umbrella-churn: spans a container root - perpetual write churn makes drift c) monitoring-siblings(null%,umbrella-churn: spans a container root - perpetual write churn makes drift c) osint-dashboards(null%,umbrella-churn: spans a container root - perpetual write churn makes drift c)",
       "first_seen": 1798163809337,
-      "last_seen": 1798171713979,
-      "seen_count": 6
+      "last_seen": 1798171752697,
+      "seen_count": 7
     },
     {
       "kind": "github-gaps",
       "signature": "66466585a4cbaa80",
       "summary": "github: 0 unregistered repos, 28 undeclared-remote of 63",
       "first_seen": 1798161362832,
-      "last_seen": 1798171713979,
-      "seen_count": 10
+      "last_seen": 1798171752697,
+      "seen_count": 11
     },
     {
       "kind": "hw-disk-low",
       "signature": "fcf02f1c4872ea75",
       "summary": "C: down to 17gb free — the working drive is not the archive, migration or cleanup owed",
       "first_seen": 1798157758260,
-      "last_seen": 1798171713979,
-      "seen_count": 12
+      "last_seen": 1798171752697,
+      "seen_count": 13
     },
     {
       "kind": "hw-ram-crit",
@@ -40,16 +40,16 @@
       "signature": "2f704b2d9b5fadff",
       "summary": "ollama unreachable — recall degraded to FTS-only, dispatch/embeddings impaired. start the service or accept degraded cognition",
       "first_seen": 1798164518787,
-      "last_seen": 1798171713979,
-      "seen_count": 5
+      "last_seen": 1798171752697,
+      "seen_count": 6
     },
     {
       "kind": "ops-digest",
       "signature": "ef8c40c9e3170144",
       "summary": "ops: 1 violations, 7 queue items open, 30 findings",
       "first_seen": 1798162378469,
-      "last_seen": 1798171713979,
-      "seen_count": 9
+      "last_seen": 1798171752697,
+      "seen_count": 10
     },
     {
       "kind": "proposal-emit",
