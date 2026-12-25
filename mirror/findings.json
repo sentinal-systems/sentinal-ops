@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:12:20.485Z",
+  "generated_at": "2026-12-25T01:16:02.843Z",
   "build": "b4cc6a7fbaebc40a1bcbdc7968883dd602513515",
   "host": "HAZACER",
   "findings": [
@@ -8,24 +8,24 @@
       "signature": "bb06b077c03dfdab",
       "summary": "8 entities diverge from atlas [8 atlas-stale] — worst: av-predecessors(157%,atlas-stale: 195026 indexed file(s) modified after the atlas scan — resca) windsurf-spikes(157%,atlas-stale: 195026 indexed file(s) modified after the atlas scan — resca) game-tooling(157%,atlas-stale: 195026 indexed file(s) modified after the atlas scan — resca) monitoring-siblings(157%,atlas-stale: 195026 indexed file(s) modified after the atlas scan — resca) osint-dashboards(157%,atlas-stale: 195026 indexed file(s) modified after the atlas scan — resca)",
       "first_seen": 1798085668476,
-      "last_seen": 1798161140394,
-      "seen_count": 9
+      "last_seen": 1798161362832,
+      "seen_count": 10
     },
     {
       "kind": "github-gaps",
-      "signature": "9c86e84b7a2c40e0",
-      "summary": "github: 0 unregistered repos, 29 undeclared-remote of 63",
-      "first_seen": 1797023325947,
-      "last_seen": 1798161140394,
-      "seen_count": 205
+      "signature": "66466585a4cbaa80",
+      "summary": "github: 0 unregistered repos, 28 undeclared-remote of 63",
+      "first_seen": 1798161362832,
+      "last_seen": 1798161362832,
+      "seen_count": 1
     },
     {
       "kind": "hw-disk-low",
       "signature": "fcf02f1c4872ea75",
       "summary": "C: down to 18gb free — the working drive is not the archive, migration or cleanup owed",
       "first_seen": 1798157758260,
-      "last_seen": 1798161140394,
-      "seen_count": 2
+      "last_seen": 1798161362832,
+      "seen_count": 3
     },
     {
       "kind": "hw-ram-crit",
@@ -40,8 +40,8 @@
       "signature": "da8884a243f6ad33",
       "summary": "ops: 0 violations, 7 queue items open, 50 findings",
       "first_seen": 1798085668476,
-      "last_seen": 1798161140394,
-      "seen_count": 9
+      "last_seen": 1798161362832,
+      "seen_count": 10
     },
     {
       "kind": "proposal-emit",
