@@ -77,9 +77,11 @@
   "artifacts": [],
   "next_gate": "Harvest domain feeds into the consolidated hub; archive the shells.",
   "doctrine_notes": [
-   "consolidation-grouped — individual dirs listed in summary"
+   "consolidation-grouped — individual dirs listed in summary",
+   "2026-12-25: declared umbrella-span entity - local_path is a container root not a project tree. drift verdicts structurally meaningless (root never stops churning); informational only. ratified by operator"
   ],
-  "parent": null
+  "parent": null,
+  "span": "umbrella"
  },
  {
   "id": "osint-dashboards",
@@ -104,9 +106,11 @@
   "artifacts": [],
   "next_gate": "Fold into workstation OSINT lane or consolidated monitor.",
   "doctrine_notes": [
-   "scam-radar README duplicates climate-tracker — verify before merging"
+   "scam-radar README duplicates climate-tracker — verify before merging",
+   "2026-12-25: declared umbrella-span entity - local_path is a container root not a project tree. drift verdicts structurally meaningless (root never stops churning); informational only. ratified by operator"
   ],
-  "parent": null
+  "parent": null,
+  "span": "umbrella"
  },
  {
   "id": "grid-monitor",

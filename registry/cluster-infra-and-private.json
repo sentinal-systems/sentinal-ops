@@ -84,9 +84,11 @@
   "public": false,
   "next_gate": "Keep private — memory/overlay techniques may feed HyperForge internals later.",
   "doctrine_notes": [
-   "anti-cheat/ToS exposure — excluded from public projection"
+   "anti-cheat/ToS exposure — excluded from public projection",
+   "2026-12-25: declared umbrella-span entity - local_path is a container root not a project tree. drift verdicts structurally meaningless (root never stops churning); informational only. ratified by operator"
   ],
-  "parent": null
+  "parent": null,
+  "span": "umbrella"
  },
  {
   "id": "gma2-analysis",
