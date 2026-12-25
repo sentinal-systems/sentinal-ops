@@ -15,13 +15,27 @@ const REG = path.join(OPS, 'registry');
 const OUT_DIR = path.join(REG, 'audit');
 const VOLUMES = ['C:/Users/htsou', 'D:/', 'E:/', 'F:/'];
 const CONTAINER_HINTS = /project|cascade|homelab|repos|code|dev/i;
+// exclusion canon (operator-law 2026-12-24): consumer content is not estate.
+// steam libraries, game installs, app stores, downloaded SDKs/runtimes are
+// re-acquirable or never-authored - scanning them is noise by definition.
+// provenance-is-the-sort-key applied at scan time, not adjudication time.
+const EXCLUDED_DIRS = /^(steam|steamlibrary|steamgames|games|newgamehere|ea games|epic games|apps|applications|flutter|android.?sdk|nodejs|python\d*|nvidia|amd|intel)$/i;
+const EXCLUDED_PATHS = /steamapps|steam\\common|\.git\\objects/i;
+
+
+// permanent observability (operator canon 2026-12-24): in-house systems carry
+// their reasoning permanently - inspectable on demand, never injected in
+// crisis. --debug or RECONCILE_DEBUG=1 traces every classification decision.
+const DEBUG = process.argv.includes('--debug') || process.env.RECONCILE_DEBUG === '1';
+const trace = (...args) => { if (DEBUG) console.error('[trace]', ...args); };
 
 const findings = [];
 const add = (kind, subject, detail) => findings.push({ kind, subject, detail, ts: new Date().toISOString() });
 
 function loadRegistry() {
   const entries = [];
-  for (const f of fs.readdirSync(REG).filter(x => x.endsWith('.json')).sort()) {
+  const NON_ENTITY = new Set(['estate-orgs.json']);  // canon declarations, not entities
+  for (const f of fs.readdirSync(REG).filter(x => x.endsWith('.json') && !NON_ENTITY.has(x)).sort()) {
     let data;
     try {
       data = JSON.parse(fs.readFileSync(path.join(REG, f), 'utf8').replace(/^﻿/, ''));
@@ -43,6 +57,54 @@ function isProjectShape(dir) {
   } catch { return false; }
 }
 
+// the org family is declared canon, not hardcoded - registry/estate-orgs.json
+// is the single truth. scanners inherit it; new orgs are added by operator
+// declaration, never by pattern-guessing.
+function estateOrgs() {
+  try {
+    const d = JSON.parse(fs.readFileSync(path.join(REG, 'estate-orgs.json'), 'utf8').replace(/^﻿/, ''));
+    return (d.orgs ?? []).map(o => o.name);
+  } catch {
+    return ['harrythebear18-lab', 'sentinal-systems', 'Visentrix'];  // fallback only
+  }
+}
+
+// provenance classifier (operator-law 2026-12-24): the audit's question is
+// 'what was AUTHORED on this machine' - not downloaded, not consumed, not
+// third-party. mechanical signals decide, in doctrine order:
+//   downloaded: zip-extract suffixes (-main/-master/-x.y.z), vendor SDKs
+//   consumed:   game content, media, steam artifacts
+//   authored:   git with estate remotes, or local-only git history
+//   unknown:    everything else - adjudication material, never assumed
+function classifyProvenance(dir) {
+  const name = path.basename(dir).toLowerCase();
+  if (/-(main|master)$/.test(name) || /-\d+\.\d+(\.\d+)?$/.test(name)) {
+    return { cls: 'downloaded', why: 'zip-extract suffix - re-acquirable' };
+  }
+  if (/^(flutter|android.?sdk|nodejs|python\d*|jdk|dotnet)/.test(name)) {
+    return { cls: 'downloaded', why: 'vendor sdk/runtime - re-acquirable' };
+  }
+  const gitDir = path.join(dir, '.git');
+  if (fs.existsSync(gitDir)) {
+    try {
+      const cfg = fs.readFileSync(path.join(gitDir, 'config'), 'utf8');
+      const remote = cfg.match(/url\s*=\s*(.+)/)?.[1] ?? '';
+      const orgs = estateOrgs();
+      const matched = orgs.find(o => remote.toLowerCase().includes(o.toLowerCase()));
+      trace(dir, '| remote:', remote.slice(0, 50), '| orgs:', orgs.length, '| matched:', matched ?? 'none');
+      if (matched) {
+        return { cls: 'authored', why: `estate remote: ${remote.slice(0, 60)}` };
+      }
+      if (remote) return { cls: 'downloaded', why: `third-party clone: ${remote.slice(0, 60)}` };
+      return { cls: 'authored', why: 'local git, no remote - authored-in-place' };
+    } catch {
+      return { cls: 'authored', why: '.git present, config unreadable - probably authored' };
+    }
+  }
+  // no git: authored-structure heuristics are weak evidence - unknown is honest
+  return { cls: 'unknown', why: 'no git, no download markers - needs operator eyes' };
+}
+
 function* walkContainers(volume) {
   // yield every dir that looks like a project, scanning volume roots + one
   // level inside container-hint dirs (catches CascadeProjects/Home Projects/
@@ -51,13 +113,15 @@ function* walkContainers(volume) {
   try { top = fs.readdirSync(volume, { withFileTypes: true }); } catch { return; }
   for (const d of top) {
     if (!d.isDirectory() || d.name.startsWith('.') || ['$RECYCLE.BIN','System Volume Information','AppData','node_modules'].includes(d.name)) continue;
+    if (EXCLUDED_DIRS.test(d.name)) continue;  // consumer content is not estate
     const full = path.join(volume, d.name);
+    if (EXCLUDED_PATHS.test(full)) continue;
     if (isProjectShape(full)) { yield full; continue; }
     if (CONTAINER_HINTS.test(d.name)) {
       let kids;
       try { kids = fs.readdirSync(full, { withFileTypes: true }); } catch { continue; }
       for (const k of kids) {
-        if (!k.isDirectory() || k.name.startsWith('.')) continue;
+        if (!k.isDirectory() || k.name.startsWith('.') || EXCLUDED_DIRS.test(k.name)) continue;
         const kf = path.join(full, k.name);
         if (isProjectShape(kf)) yield kf;
       }
@@ -83,7 +147,15 @@ for (const vol of VOLUMES) {
   for (const proj of walkContainers(vol)) physical.add(norm(proj));
 }
 for (const p of physical) {
-  if (!tracked.has(p)) add('untracked-project', p, 'project-shaped on disk, absent from registry');
+  if (tracked.has(p)) continue;
+  const prov = classifyProvenance(p);
+  if (prov.cls === 'downloaded') {
+    // re-acquirable by doctrine - never actionable, logged quietly for audit
+    add('noise-downloaded', p, `${prov.why} [auto-quiet, no verdict needed]`);
+  } else {
+    // authored or unknown - the true adjudication surface, provenance attached
+    add('untracked-project', p, `${prov.cls.toUpperCase()}: ${prov.why}`);
+  }
 }
 
 // staleness: repo newer than newest dated doctrine note
@@ -168,12 +240,18 @@ if (mode === 'act' || mode === 'queue') {
 
 // scan mode: annotate every finding with its ledger state
 const state = loadState();
+// kinds that never need operator verdicts: noise classes are auto-quiet by
+// doctrine (re-acquirable, expected). they stay in the report for audit but
+// never enter the actionable queue.
+const AUTO_QUIET = new Set(['noise-downloaded']);
+
 for (const f of findings) {
   f.fp = fp(f);
   const prior = state[f.fp];
-  f.status = prior?.status ?? 'open';
+  const defaultStatus = AUTO_QUIET.has(f.kind) ? 'dismissed' : 'open';
+  f.status = prior?.status ?? defaultStatus;
   if (!(f.fp in state)) {
-    state[f.fp] = { status: 'open', first_seen: new Date().toISOString() };
+    state[f.fp] = { status: defaultStatus, first_seen: new Date().toISOString(), auto: AUTO_QUIET.has(f.kind) || undefined };
   }
   state[f.fp].last_seen = new Date().toISOString();
   state[f.fp].kind = f.kind;

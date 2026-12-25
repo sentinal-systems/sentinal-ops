@@ -1,0 +1,24 @@
+{
+ "canon": "estate org family - remotes under these namespaces are ESTATE-AUTHORED, never third-party noise. declared 2026-12-24 by operator",
+ "orgs": [
+  {
+   "name": "harrythebear18-lab",
+   "role": "personal account - primary dev home"
+  },
+  {
+   "name": "sentinal-systems",
+   "role": "current brand org"
+  },
+  {
+   "name": "Visentrix",
+   "role": "legacy brand org - predecessor name before sentinal-systems. repos there are estate ancestry, still authored work"
+  }
+ ],
+ "unresolved": [],
+ "third_party_known": [
+  {
+   "name": "TecnaGamer",
+   "note": "NOT estate - genuinely upstream. BeamNG.Earth is MIT-licensed, operator has permission to use. correct as downloaded/auto-quiet BUT it is a usable upstream asset not mere noise: the estate fork (beamng-earth-src, sentinal-systems remote) is the authored side"
+  }
+ ]
+}
