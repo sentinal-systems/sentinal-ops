@@ -56,7 +56,10 @@
      "surface",
      "contract",
      "module",
-     "consumer"
+     "consumer",
+     "dashboard",
+     "copilot",
+     "ar-concept"
     ]
    },
    "desc": "Enum fields carry only declared values."

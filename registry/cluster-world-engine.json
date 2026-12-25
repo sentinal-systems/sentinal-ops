@@ -310,7 +310,8 @@
   "doctrine_notes": [
    "registered 2026-12-22 as idea-intake; operator verbatim: \"rendering profiles that trigger automatically - one for ground level walking/driving, one for flying, one for static/building control center stuff / basically rendering optimisation paths for those st\"",
    "2026-12-25: intake-format migration - title/status/registered shape mapped onto schema, originals preserved in git history"
-  ]
+  ],
+  "ambition": "rendering profiles that trigger automatically - one for ground level walking/driving, one for flying, one for static/building control center stuff / basically rendering optimisation paths for those streams/profiles"
  },
  {
   "id": "beamng-earth-convergence",
@@ -354,7 +355,8 @@
   "doctrine_notes": [
    "registered 2026-12-23 as idea-intake; operator verbatim: \"we need procedural/ai gen for ground level, or hold this and add beam.ng-earth structure for the ground level base then add our additives on top / beamng earth is the other half of what we need for th\"",
    "2026-12-25: intake-format migration - title/status/registered shape mapped onto schema, originals preserved in git history"
-  ]
+  ],
+  "ambition": "we need procedural/ai gen for ground level, or hold this and add beam.ng-earth structure for the ground level base then add our additives on top / beamng earth is the other half of what we need for the ground level/driving"
  },
  {
   "id": "dirt-town-research",
@@ -384,7 +386,8 @@
   "doctrine_notes": [
    "registered 2026-12-23 as idea-intake; operator verbatim: \"i dont own it, but id love to look into/research a game called Dirt Town\"",
    "2026-12-25: intake-format migration - title/status/registered shape mapped onto schema, originals preserved in git history"
-  ]
+  ],
+  "ambition": "i dont own it, but id love to look into/research a game called Dirt Town"
  },
  {
   "id": "beamng-earth",

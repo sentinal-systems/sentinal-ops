@@ -1,6 +1,6 @@
 # SENTINAL SYSTEMS UK — Ops Dashboard
 
-_generated: 2026-12-25T01:23:46Z · 214 entities · 3 violations · 2 unverifiable_
+_generated: 2026-12-25T01:29:19Z · 214 entities · 0 violations · 2 unverifiable_
 
 ## PRODUCT
 
@@ -220,11 +220,8 @@ _generated: 2026-12-25T01:23:46Z · 214 entities · 3 violations · 2 unverifiab
 - **UNVERIFIABLE** `sentinal-doctrine` [artifact-exists]: artifact missing: C:\Users\htsou\Desktop\sentinal-systems-BIBLE
 - **NOTE** `world-war-legion` [local-path-exists]: working tree dirty (1 change(s))
 - **NOTE** `hl-dx11` [local-path-exists]: working tree dirty (135 change(s))
-- **NOTE** `sentinal-ops` [local-path-exists]: working tree dirty (6 change(s))
-- **FAIL** `house-vitals` [enum-valid]: 'class'='dashboard' not in enum
+- **NOTE** `sentinal-ops` [local-path-exists]: working tree dirty (3 change(s))
 - **NOTE** `osint-global-os` [local-path-exists]: working tree dirty (13 change(s))
-- **FAIL** `planet-copilot` [enum-valid]: 'class'='copilot' not in enum
-- **FAIL** `geo-anchored-software` [enum-valid]: 'class'='ar-concept' not in enum
 - **NOTE** `beamng-earth` [local-path-exists]: working tree dirty (1 change(s))
 - **NOTE** `resonatex` [local-path-exists]: working tree dirty (1 change(s))
 - **NOTE** `stormlink` [local-path-exists]: working tree dirty (1 change(s))
