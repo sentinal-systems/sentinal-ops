@@ -43,7 +43,7 @@
  "8e6712db6c": {
   "status": "dismissed",
   "first_seen": "2026-12-24T04:10:02.153Z",
-  "last_seen": "2026-12-25T01:29:56.489Z",
+  "last_seen": "2026-12-25T18:15:49.501Z",
   "kind": "untracked-project",
   "subject": "c:/users/htsou/setup guide in-editor tutorial",
   "note": "unity in-editor tutorial scaffolding - pure stock template assets, zero authored content, reacquirable. operator verdict: dont bank",
@@ -191,14 +191,14 @@
  "b9b689b43f": {
   "status": "open",
   "first_seen": "2026-12-24T04:10:02.153Z",
-  "last_seen": "2026-12-25T01:29:56.489Z",
+  "last_seen": "2026-12-25T18:15:49.501Z",
   "kind": "tracking-stale",
   "subject": "sentinal-copilot"
  },
  "04895f100e": {
   "status": "open",
   "first_seen": "2026-12-24T04:10:02.153Z",
-  "last_seen": "2026-12-25T00:32:39.924Z",
+  "last_seen": "2026-12-25T18:15:49.501Z",
   "kind": "tracking-stale",
   "subject": "xr-flight-sim"
  },
@@ -206,7 +206,7 @@
   "status": "dismissed",
   "first_seen": "2026-12-24T23:57:32.548Z",
   "auto": true,
-  "last_seen": "2026-12-25T01:29:56.489Z",
+  "last_seen": "2026-12-25T18:15:49.501Z",
   "kind": "noise-downloaded",
   "subject": "c:/users/htsou/cascadeprojects/beamng-earth"
  },
@@ -222,7 +222,7 @@
   "status": "dismissed",
   "first_seen": "2026-12-25T00:15:18.933Z",
   "auto": true,
-  "last_seen": "2026-12-25T01:29:56.489Z",
+  "last_seen": "2026-12-25T18:15:49.501Z",
   "kind": "lane-checkout",
   "subject": "c:/users/htsou/cascadeprojects/semi-stage-sdk"
  },
@@ -230,7 +230,7 @@
   "status": "dismissed",
   "first_seen": "2026-12-25T00:15:18.933Z",
   "auto": true,
-  "last_seen": "2026-12-25T01:29:56.489Z",
+  "last_seen": "2026-12-25T18:15:49.501Z",
   "kind": "lane-checkout",
   "subject": "e:/cascadeprojects/nameguard-op"
  },
@@ -238,7 +238,7 @@
   "status": "dismissed",
   "first_seen": "2026-12-25T00:15:18.933Z",
   "auto": true,
-  "last_seen": "2026-12-25T01:29:56.489Z",
+  "last_seen": "2026-12-25T18:15:49.501Z",
   "kind": "lane-checkout",
   "subject": "e:/cascadeprojects/nameguard-sdk"
  },
@@ -246,7 +246,7 @@
   "status": "dismissed",
   "first_seen": "2026-12-25T00:15:18.933Z",
   "auto": true,
-  "last_seen": "2026-12-25T01:29:56.489Z",
+  "last_seen": "2026-12-25T18:15:49.501Z",
   "kind": "lane-checkout",
   "subject": "e:/osint-sentinal-workstation-op"
  },
@@ -254,7 +254,7 @@
   "status": "dismissed",
   "first_seen": "2026-12-25T00:15:18.933Z",
   "auto": true,
-  "last_seen": "2026-12-25T01:29:56.489Z",
+  "last_seen": "2026-12-25T18:15:49.501Z",
   "kind": "lane-checkout",
   "subject": "e:/rtx-audio-visualizer-op"
  },
@@ -262,7 +262,7 @@
   "status": "dismissed",
   "first_seen": "2026-12-25T00:15:18.933Z",
   "auto": true,
-  "last_seen": "2026-12-25T01:29:56.489Z",
+  "last_seen": "2026-12-25T18:15:49.501Z",
   "kind": "lane-checkout",
   "subject": "e:/rtx-audio-visualizer-sdk"
  },
@@ -277,7 +277,7 @@
   "status": "dismissed",
   "first_seen": "2026-12-25T00:31:02.539Z",
   "auto": true,
-  "last_seen": "2026-12-25T01:29:56.489Z",
+  "last_seen": "2026-12-25T18:15:49.501Z",
   "kind": "lane-checkout",
   "subject": "c:/users/htsou/cascadeprojects/semi-stage-op"
  }
