@@ -361,8 +361,8 @@
  {
   "id": "dirt-town-research",
   "harry_verbatim": "i dont own it, but id love to look into/research a game called Dirt Town",
-  "facts": "skyturns, early access 2026-12-04, 95 percent positive, 25usd, free demo exists. physics earthmoving: push/dig/grade/pack dirt, terrain deformation core mechanic, 4p co-op, workshop",
-  "next_gate": "demo costs nothing - download, play 30min, write findings",
+  "facts": "skyturns, early access 2026-12-04, 95 percent positive, 25usd, free demo exists. physics earthmoving: push/dig/grade/pack dirt, terrain deformation core mechanic, 4p co-op, workshop. OWNED by operator since 2026-12-25 - full game hands-on available, not just demo",
+  "next_gate": "hands-on play session (full game owned) - validate the six open questions in DIRT-TOWN-RESEARCH.md section 6, then sparse write-layer substrate spec",
   "why": "our substrate is read-only truth; writable earth is a missing layer - inherit the research not the risk",
   "name": "research Dirt Town (skyturns) - deformable terrain physics done right",
   "lane": "r-d",
@@ -385,7 +385,8 @@
   "local_path": null,
   "doctrine_notes": [
    "registered 2026-12-23 as idea-intake; operator verbatim: \"i dont own it, but id love to look into/research a game called Dirt Town\"",
-   "2026-12-25: intake-format migration - title/status/registered shape mapped onto schema, originals preserved in git history"
+   "2026-12-25: intake-format migration - title/status/registered shape mapped onto schema, originals preserved in git history",
+   "2026-12-25: operator acquired the game mid-research-pass - study target became lab equipment. research doc at XRFlightSim/docs/DIRT-TOWN-RESEARCH.md"
   ],
   "ambition": "i dont own it, but id love to look into/research a game called Dirt Town"
  },
