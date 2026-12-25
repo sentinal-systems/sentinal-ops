@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-25T18:43:42.825Z",
+  "generated_at": "2026-12-25T18:49:23.454Z",
   "build": "1b02e667afc9848084110c9fd5a978d3a2a66c37",
   "host": "HAZACER",
   "findings": [
     {
       "kind": "estate-drift",
-      "signature": "3f6530393030bea3",
-      "summary": "3 entities diverge from atlas [3 umbrella-churn] — worst: game-tooling(null%,umbrella-churn: spans a container root - perpetual write churn makes drift c) monitoring-siblings(null%,umbrella-churn: spans a container root - perpetual write churn makes drift c) osint-dashboards(null%,umbrella-churn: spans a container root - perpetual write churn makes drift c)",
-      "first_seen": 1798224222818,
-      "last_seen": 1798224222818,
+      "signature": "e230fdd62a218381",
+      "summary": "4 entities diverge from atlas [1 remote-behind, 3 umbrella-churn] — worst: beamng-earth(-5%,remote-behind: sentinal-systems/BeamNG.Earth default branch has commits the) game-tooling(null%,umbrella-churn: spans a container root - perpetual write churn makes drift c) monitoring-siblings(null%,umbrella-churn: spans a container root - perpetual write churn makes drift c) osint-dashboards(null%,umbrella-churn: spans a container root - perpetual write churn makes drift c)",
+      "first_seen": 1798224563443,
+      "last_seen": 1798224563443,
       "seen_count": 1
     },
     {
@@ -16,8 +16,8 @@
       "signature": "66466585a4cbaa80",
       "summary": "github: 0 unregistered repos, 28 undeclared-remote of 63",
       "first_seen": 1798161362832,
-      "last_seen": 1798224222818,
-      "seen_count": 27
+      "last_seen": 1798224563443,
+      "seen_count": 28
     },
     {
       "kind": "hw-disk-low",
@@ -30,18 +30,18 @@
     {
       "kind": "hw-ram-crit",
       "signature": "81b5f3c841fd1e3d",
-      "summary": "ram at 91.1% (14.3/15.7gb) — machine-critical territory, lockup risk. top offender: Devin.exe",
+      "summary": "ram at 92.8% (14.6/15.7gb) — machine-critical territory, lockup risk. top offender: Devin.exe",
       "first_seen": 1798065938222,
-      "last_seen": 1798202148503,
-      "seen_count": 4
+      "last_seen": 1798224563443,
+      "seen_count": 5
     },
     {
       "kind": "ops-digest",
       "signature": "a1e4393d13d87c3e",
       "summary": "ops: 1 violations, 7 queue items open, 33 findings",
       "first_seen": 1798222609229,
-      "last_seen": 1798224222818,
-      "seen_count": 2
+      "last_seen": 1798224563443,
+      "seen_count": 3
     },
     {
       "kind": "proposal-emit",
