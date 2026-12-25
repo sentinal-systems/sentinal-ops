@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:32:34.964Z",
+  "generated_at": "2026-12-25T16:08:53.262Z",
   "build": "9b743b8a8c38d8656127b204fe568a207ab1df5a",
   "host": "HAZACER",
   "findings": [
@@ -8,16 +8,16 @@
       "signature": "e230fdd62a218381",
       "summary": "4 entities diverge from atlas [1 remote-behind, 3 umbrella-churn] — worst: beamng-earth(-5%,remote-behind: sentinal-systems/BeamNG.Earth default branch has commits the) game-tooling(null%,umbrella-churn: spans a container root - perpetual write churn makes drift c) monitoring-siblings(null%,umbrella-churn: spans a container root - perpetual write churn makes drift c) osint-dashboards(null%,umbrella-churn: spans a container root - perpetual write churn makes drift c)",
       "first_seen": 1798163809337,
-      "last_seen": 1798212754961,
-      "seen_count": 14
+      "last_seen": 1798214933140,
+      "seen_count": 15
     },
     {
       "kind": "github-gaps",
       "signature": "66466585a4cbaa80",
       "summary": "github: 0 unregistered repos, 28 undeclared-remote of 63",
       "first_seen": 1798161362832,
-      "last_seen": 1798212754961,
-      "seen_count": 18
+      "last_seen": 1798214933140,
+      "seen_count": 19
     },
     {
       "kind": "hw-disk-low",
@@ -40,8 +40,8 @@
       "signature": "ef8c40c9e3170144",
       "summary": "ops: 1 violations, 7 queue items open, 30 findings",
       "first_seen": 1798162378469,
-      "last_seen": 1798212754961,
-      "seen_count": 17
+      "last_seen": 1798214933140,
+      "seen_count": 18
     },
     {
       "kind": "proposal-emit",
