@@ -289,7 +289,7 @@
   "lane": "r-d",
   "cluster": "monitoring",
   "state": "concept",
-  "maturity": 0,
+  "maturity": 1,
   "summary": "System hardware telemetry dashboard on win11-lean concepts: core temps, gpu use, clocks, power, memory, disk, network - full machine truth exposed as a lightweight always-on dashboard. monitors the house system itself during work sessions, alongside the existing in-house infrastructure and monitoring tools.",
   "local_path": null,
   "repos": {

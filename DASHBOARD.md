@@ -1,6 +1,6 @@
 # SENTINAL SYSTEMS UK — Ops Dashboard
 
-_generated: 2026-12-25T01:16:56Z · 214 entities · 37 violations · 2 unverifiable_
+_generated: 2026-12-25T01:23:46Z · 214 entities · 3 violations · 2 unverifiable_
 
 ## PRODUCT
 
@@ -16,10 +16,10 @@ _generated: 2026-12-25T01:16:56Z · 214 entities · 37 violations · 2 unverifia
 | Sentinal Hall (working title) | released | ★★ | 0.1.0 | Post-launch: resolve gallery-black on WebGL2-denied hosts (lane reports canva... | ok |
 | Archive Sentinel | released | ★★★ | 0.1.0 | P3: entity graph + AI correlation + multi-source reconstruction (north-star s... | ok |
 | Sentinal-Sound (Product Line #4) | product | ★ | — | none | ok |
-| XR Production Console (full-program stage sim) | concept | ★ | — |  | FAIL (1) |
-| VR Data Center | concept | ★ | — |  | FAIL (1) |
-| Sentinal World (north star) | concept | ★ | — |  | FAIL (1) |
-| XR Coaster Realer (certification-plan import) | concept | ★ | — |  | FAIL (1) |
+| XR Production Console (full-program stage sim) | concept | ★ | — | spike decision: continues stage-sim lineage - fixture patch + one light group... | ok |
+| VR Data Center | concept | ★ | — | spike decision: single-rack VR interaction prototype - one rack, cable, power... | ok |
+| Sentinal World (north star) | concept | ★ | — | capstone concept - never spikes directly; its children spike first. gate: kee... | ok |
+| XR Coaster Realer (certification-plan import) | concept | ★ | — | spike decision: parser prototype on one real coaster plan set - cheapest poss... | ok |
 
 ## PIPELINE
 
@@ -220,52 +220,17 @@ _generated: 2026-12-25T01:16:56Z · 214 entities · 37 violations · 2 unverifia
 - **UNVERIFIABLE** `sentinal-doctrine` [artifact-exists]: artifact missing: C:\Users\htsou\Desktop\sentinal-systems-BIBLE
 - **NOTE** `world-war-legion` [local-path-exists]: working tree dirty (1 change(s))
 - **NOTE** `hl-dx11` [local-path-exists]: working tree dirty (135 change(s))
-- **NOTE** `sentinal-ops` [local-path-exists]: working tree dirty (5 change(s))
-- **FAIL** `house-vitals` [schema-required]: field 'maturity' is null/empty
+- **NOTE** `sentinal-ops` [local-path-exists]: working tree dirty (6 change(s))
 - **FAIL** `house-vitals` [enum-valid]: 'class'='dashboard' not in enum
 - **NOTE** `osint-global-os` [local-path-exists]: working tree dirty (13 change(s))
-- **FAIL** `planet-copilot` [schema-required]: field 'maturity' is null/empty
 - **FAIL** `planet-copilot` [enum-valid]: 'class'='copilot' not in enum
-- **FAIL** `geo-anchored-software` [schema-required]: field 'maturity' is null/empty
 - **FAIL** `geo-anchored-software` [enum-valid]: 'class'='ar-concept' not in enum
-- **FAIL** `render-context-profiles` [schema-required]: missing field 'name'
-- **FAIL** `render-context-profiles` [schema-required]: missing field 'lane'
-- **FAIL** `render-context-profiles` [schema-required]: missing field 'state'
-- **FAIL** `render-context-profiles` [schema-required]: missing field 'maturity'
-- **FAIL** `render-context-profiles` [schema-required]: missing field 'summary'
-- **FAIL** `beamng-earth-convergence` [schema-required]: missing field 'name'
-- **FAIL** `beamng-earth-convergence` [schema-required]: missing field 'lane'
-- **FAIL** `beamng-earth-convergence` [schema-required]: missing field 'state'
-- **FAIL** `beamng-earth-convergence` [schema-required]: missing field 'maturity'
-- **FAIL** `beamng-earth-convergence` [schema-required]: missing field 'summary'
-- **FAIL** `dirt-town-research` [schema-required]: missing field 'name'
-- **FAIL** `dirt-town-research` [schema-required]: missing field 'lane'
-- **FAIL** `dirt-town-research` [schema-required]: missing field 'state'
-- **FAIL** `dirt-town-research` [schema-required]: missing field 'maturity'
-- **FAIL** `dirt-town-research` [schema-required]: missing field 'summary'
 - **NOTE** `beamng-earth` [local-path-exists]: working tree dirty (1 change(s))
 - **NOTE** `resonatex` [local-path-exists]: working tree dirty (1 change(s))
 - **NOTE** `stormlink` [local-path-exists]: working tree dirty (1 change(s))
-- **NOTE** `sentinal-copilot` [local-path-exists]: working tree dirty (1 change(s))
 - **NOTE** `win11-lean` [local-path-exists]: working tree dirty (12 change(s))
 - **NOTE** `xr-screen-viewer` [local-path-exists]: working tree dirty (1 change(s))
-- **FAIL** `xr-submarine-sim` [schema-required]: field 'maturity' is null/empty
-- **FAIL** `xr-carrier-command` [schema-required]: field 'maturity' is null/empty
-- **FAIL** `xr-logistics-sim` [schema-required]: field 'maturity' is null/empty
-- **FAIL** `xr-local-ai` [schema-required]: field 'maturity' is null/empty
-- **FAIL** `xr-tasking-panel` [schema-required]: field 'maturity' is null/empty
-- **FAIL** `xr-av-visualizer` [schema-required]: field 'maturity' is null/empty
 - **NOTE** `xr-flight-sim` [local-path-exists]: working tree dirty (1 change(s))
-- **FAIL** `vr-drum-room` [schema-required]: field 'maturity' is null/empty
-- **FAIL** `xr-production-venue` [schema-required]: field 'maturity' is null/empty
-- **FAIL** `xr-earthworks` [schema-required]: field 'maturity' is null/empty
-- **FAIL** `living-world-sim` [schema-required]: missing field 'next_gate'
-- **FAIL** `mixed-logistics-fabric` [schema-required]: missing field 'next_gate'
-- **FAIL** `xr-production-console` [schema-required]: missing field 'next_gate'
-- **FAIL** `xr-datacenter` [schema-required]: missing field 'next_gate'
-- **FAIL** `sentinal-world` [schema-required]: missing field 'next_gate'
-- **FAIL** `xr-coaster-realer` [schema-required]: missing field 'next_gate'
-- **FAIL** `analogue-dsp-faithful` [schema-required]: missing field 'next_gate'
 - **NOTE** `queue` [queue-unstamped]: 5 open items lack queued_utc (unknown age): homelab-stack, patch-bay, showcontrol-engine, resonatex, rtx-audio-visualizer
 - **NOTE** `c:/users/htsou/cascadeprojects/beamng-earth` [estate-reconcile]: noise-downloaded: third-party clone: https://github.com/TecnaGamer/BeamNG.Earth.git [auto-quiet, no verdict needed]
 - **NOTE** `c:/users/htsou/cascadeprojects/semi-stage-op` [estate-reconcile]: lane-checkout: the public lane of tracked entity 'semi-to-stage' - known multi-home structure, not a finding
@@ -276,6 +241,7 @@ _generated: 2026-12-25T01:16:56Z · 214 entities · 37 violations · 2 unverifia
 - **NOTE** `e:/osint-sentinal-workstation-op` [estate-reconcile]: lane-checkout: the public lane of tracked entity 'sentinal-web' - known multi-home structure, not a finding
 - **NOTE** `e:/rtx-audio-visualizer-op` [estate-reconcile]: lane-checkout: the public lane of tracked entity 'rtx-audio-visualizer' - known multi-home structure, not a finding
 - **NOTE** `e:/rtx-audio-visualizer-sdk` [estate-reconcile]: lane-checkout: the sdk lane of tracked entity 'rtx-audio-visualizer' - known multi-home structure, not a finding
+- **NOTE** `sentinal-copilot` [estate-reconcile]: tracking-stale: repo@2026-12-25 vs notes@2026-12-24 state=spike [proposed.json]
 
 ## LEDGER (latest)
 

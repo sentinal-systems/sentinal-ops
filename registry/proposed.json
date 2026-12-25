@@ -1389,7 +1389,7 @@
   "lane": "r-d",
   "cluster": "game-tooling",
   "state": "spike",
-  "maturity": 0,
+  "maturity": 1,
   "summary": "Submarine simulator in VR. Operator's spike, captured 2026-12-22. The perfect vehicle-sim fit for VR: submarines need no exterior windows — enclosed interior + instrument displays matches the headset's nature exactly, zero motion-sickness from vehicle visuals, control-room-density machinery (ballast, planes, sonar, periscope) is the exact fantasy xr-virtual-controls serves.",
   "local_path": null,
   "repos": {
@@ -1412,7 +1412,7 @@
   "lane": "r-d",
   "cluster": "game-tooling",
   "state": "spike",
-  "maturity": 0,
+  "maturity": 1,
   "summary": "Single-player-friendly version of Carrier Command 2's fantasy — operator reckons easily achievable. Bridge/ops-room command of a carrier with drone/air/sea asset control. The original is crew-co-op-shaped; the operator's opening is the single-player-friendly redesign.",
   "local_path": null,
   "repos": {
@@ -1435,7 +1435,7 @@
   "lane": "r-d",
   "cluster": "game-tooling",
   "state": "spike",
-  "maturity": 0,
+  "maturity": 1,
   "summary": "Land-based military logistics simulator in VR — operator specified Unity and Blender as the toolchain. Convoy/fleet supply-chain operations: the unglamorous-but-decisive half of warfare, almost unserved by games.",
   "local_path": null,
   "repos": {
@@ -1458,7 +1458,7 @@
   "lane": "r-d",
   "cluster": "game-tooling",
   "state": "spike",
-  "maturity": 0,
+  "maturity": 1,
   "summary": "Local AI running on the Quest headset itself — small LLM (llama.cpp-class, Qwen/Phi/Gemma small quants) for in-VR assistance, NPCs, voice interfaces. Operator spike 2026-12-22.",
   "local_path": null,
   "repos": {
@@ -1481,7 +1481,7 @@
   "lane": "r-d",
   "cluster": "game-tooling",
   "state": "spike",
-  "maturity": 0,
+  "maturity": 1,
   "summary": "In-headset tasking/scheduling/management panel for directing crew — the C2 layer above NPCs, whether LLM-driven, scripted, or human. Operator insight: NPCs aren't new, the missing piece is the management interface.",
   "local_path": null,
   "repos": {
@@ -1504,7 +1504,7 @@
   "lane": "r-d",
   "cluster": "game-tooling",
   "state": "spike",
-  "maturity": 0,
+  "maturity": 1,
   "summary": "Full VR audio visualizer: RTXAV brain/HUD/DSP pipeline driving an audio-reactive space you sit inside rather than a surface you watch. Operator spike 2026-12-22.",
   "local_path": null,
   "repos": {
@@ -1555,7 +1555,7 @@
   "lane": "r-d",
   "cluster": "game-tooling",
   "state": "concept",
-  "maturity": 0,
+  "maturity": 1,
   "summary": "In-home VR drumming space. Operator idea stream 2026-12-22.",
   "local_path": null,
   "repos": {
@@ -1576,7 +1576,7 @@
   "lane": "r-d",
   "cluster": "show-control",
   "state": "concept",
-  "maturity": 0,
+  "maturity": 1,
   "summary": "Full production venue in VR at home: rigging, patching, focusing, programming, show operation - with a virtual band that performs to spotify/stems/loops while you mix sound and lighting on REAL working control surfaces.",
   "local_path": null,
   "repos": {
@@ -1603,7 +1603,7 @@
   "lane": "r-d",
   "cluster": "game-tooling",
   "state": "concept",
-  "maturity": 0,
+  "maturity": 1,
   "summary": "Own version of Stormworks/vehicle-builder, but the build-and-operate world is REAL earth/sea: ocean areas carved out, bathymetry depths, nautical charts, water physics - then a block-based vehicle building system on top. Operator idea 2026-12-22.",
   "local_path": null,
   "repos": {
@@ -1642,7 +1642,8 @@
    "xr-flight-sim",
    "battle-sim",
    "xr-logistics-sim"
-  ]
+  ],
+  "next_gate": "spike decision: depends on shared planetary substrate - sequence after globe lane proves terrain streaming; concept holds until then"
  },
  {
   "id": "mixed-logistics-fabric",
@@ -1656,7 +1657,8 @@
   "depends_on": [
    "living-world-sim",
    "xr-earthworks"
-  ]
+  ],
+  "next_gate": "spike decision: design-child of living-world-sim ordering - no independent spike until world sim substrate exists"
  },
  {
   "id": "xr-production-console",
@@ -1669,7 +1671,8 @@
   "notes": "DMX visibility is the teaching layer.",
   "depends_on": [
    "xr-production-venue"
-  ]
+  ],
+  "next_gate": "spike decision: continues stage-sim lineage - fixture patch + one light group + live DMX values as minimum viable proof"
  },
  {
   "id": "xr-datacenter",
@@ -1680,7 +1683,8 @@
   "maturity": 1,
   "summary": "VR answer to the Steam game Data Center - racking, cabling, network/power management in full VR. Estate angle: tie to the real homelab so it mirrors actual infrastructure.",
   "notes": "Living mirror of real estate telemetry = operations surface, not just game.",
-  "depends_on": []
+  "depends_on": [],
+  "next_gate": "spike decision: single-rack VR interaction prototype - one rack, cable, power - proves the core loop cheap"
  },
  {
   "id": "sentinal-world",
@@ -1697,7 +1701,8 @@
   ],
   "doctrine_notes": [
    "2026-12-25: state migrated vision->concept in canon amendment - pre-spike state ratified by operator; estate practice predated schema"
-  ]
+  ],
+  "next_gate": "capstone concept - never spikes directly; its children spike first. gate: keep decomposed into lane children or kill scope"
  },
  {
   "id": "xr-coaster-realer",
@@ -1710,7 +1715,8 @@
   "notes": "Certification plans are engineering-truth geometry: real radii, real G envelopes. Parsing them is ingestion of proven design, same doctrine as sibling-proven-code. Custom loops layer user design on the same spline physics.",
   "depends_on": [
    "living-world-sim"
-  ]
+  ],
+  "next_gate": "spike decision: parser prototype on one real coaster plan set - cheapest possible proof before world-sim dependency matters"
  },
  {
   "id": "analogue-dsp-faithful",
@@ -1723,6 +1729,7 @@
   "notes": "Reliability is the hard part not the math: aliasing in nonlinear stages, oversampling discipline, matched-Z vs bilinear transform filter fidelity, component tolerances. Same estate doctrine applies: measure real hardware behavior where possible, port proven models where they exist. PERCEPTION CHAIN (operator): model dsp/brain/ear as one chain but decomposed UNCONVENTIONALLY and more accurately than textbook splits - psychoacoustic truth over convention. The cochlea is not a FFT bin array, perception is not a linear readout; the estate decomposition follows accuracy not habit. Links to RTX AV brain lineage (MusicBrainAI, vis_brain).",
   "depends_on": [
    "xr-production-console"
-  ]
+  ],
+  "next_gate": "spike decision: pick one target unit (one comp, one eq) and prove circuit-grade emulation capture on it before any framework talk"
  }
 ]

@@ -190,7 +190,7 @@
   "lane": "r-d",
   "cluster": "world-engine",
   "state": "concept",
-  "maturity": 0,
+  "maturity": 1,
   "summary": "Offline in-game AI for the planet runtime, reincarnating the StormLink pattern: local qwen/ollama copilot, zero cloud. integrates into the unity/pc pipeline as a HOLOGRAM ENTITY in the world - voice interface in VR, text+voice on desktop. unlike stormworks (constrained to the http-callback bridge), this runtime is owned: the copilot is an in-process estate citizen with direct access to world state, terrain data, and the camera.",
   "local_path": null,
   "repos": {
@@ -228,7 +228,7 @@
   "lane": "r-d",
   "cluster": "world-engine",
   "state": "concept",
-  "maturity": 0,
+  "maturity": 1,
   "summary": "A geo-referenced exe launcher: applications keyed to real-world coordinates of their origin, launch permission gated by presence at those locations. ar is presentation, not core - the irreducible mechanic is travel-to-launch. operator example: mojang hq/subsidiary to launch minecraft.",
   "local_path": null,
   "repos": {
@@ -274,9 +274,6 @@
  },
  {
   "id": "render-context-profiles",
-  "title": "auto-triggering render profiles per use context",
-  "status": "registered",
-  "registered": "2026-12-22",
   "parent": "workstation-globe-unity",
   "harry_verbatim": "rendering profiles that trigger automatically - one for ground level walking/driving, one for flying, one for static/building control center stuff / basically rendering optimisation paths for those streams/profiles",
   "design": {
@@ -290,13 +287,33 @@
    "optimization_paths": "harry refinement: profiles are rendering OPTIMIZATION paths, not visual presets - budget allocation per context. ground: budget concentrated deep/dense near. flight: spread wide/coarse. control: static shell resident, zero churn, prewarmable. kills the anti-pattern of all lanes competing for the same fixed budget regardless of context"
   },
   "next_gate": "define the ground profile as first concrete implementation when base globe proves",
-  "why": "one renderer, multiple truths - what matters visually is completely different at 2m vs 2000m vs orbit; no single tuning serves all three"
+  "why": "one renderer, multiple truths - what matters visually is completely different at 2m vs 2000m vs orbit; no single tuning serves all three",
+  "name": "auto-triggering render profiles per use context",
+  "lane": "r-d",
+  "state": "concept",
+  "maturity": 1,
+  "summary": "Auto-triggering render profiles per use context - ground walking/driving vs flying vs static control-center. Optimization paths per stream, child of workstation-globe-unity.",
+  "cluster": "world-engine",
+  "repos": {
+   "dev": null,
+   "public": null,
+   "sdk": null
+  },
+  "contracts_out": [],
+  "contracts_in": [],
+  "claims": {},
+  "version": null,
+  "releases": [],
+  "priority": 3,
+  "artifacts": [],
+  "local_path": null,
+  "doctrine_notes": [
+   "registered 2026-12-22 as idea-intake; operator verbatim: \"rendering profiles that trigger automatically - one for ground level walking/driving, one for flying, one for static/building control center stuff / basically rendering optimisation paths for those st\"",
+   "2026-12-25: intake-format migration - title/status/registered shape mapped onto schema, originals preserved in git history"
+  ]
  },
  {
   "id": "beamng-earth-convergence",
-  "title": "ground level adopts beamng.earth data architecture - vector skeleton, procedural flesh, estate additives",
-  "status": "registered",
-  "registered": "2026-12-23",
   "parent": "workstation-globe-unity",
   "harry_verbatim": "we need procedural/ai gen for ground level, or hold this and add beam.ng-earth structure for the ground level base then add our additives on top / beamng earth is the other half of what we need for the ground level/driving",
   "estate_evidence": {
@@ -314,17 +331,60 @@
    "doctrine_alignment": "independently implements estate canon: everything files, disk cache offline-first, no middleman, per-source backoff. this is why the architecture feels familiar - it IS the estate shape, converged independently"
   },
   "next_gate": "read the beamng-earth-src pipeline code (how they decode/encode/serve), prove the unity renderer can consume one mapterhorn tile + one overture extract. format legibility before any integration promise",
-  "why": "ground truth cannot come from satellite imagery (resolution floor) or pure procedural (no ground truth) - it comes from vector+lidar data refined by procedural systems. beamng.earth proved it in production; we inherit the proof not the risk"
+  "why": "ground truth cannot come from satellite imagery (resolution floor) or pure procedural (no ground truth) - it comes from vector+lidar data refined by procedural systems. beamng.earth proved it in production; we inherit the proof not the risk",
+  "name": "ground level adopts beamng.earth data architecture - vector skeleton, procedural flesh, estate additives",
+  "lane": "r-d",
+  "state": "concept",
+  "maturity": 1,
+  "summary": "Ground level adopts beamng.earth data architecture: vector skeleton, procedural flesh, estate additives on top. Links beamng-earth entity to the globe lane ground tier.",
+  "cluster": "world-engine",
+  "repos": {
+   "dev": null,
+   "public": null,
+   "sdk": null
+  },
+  "contracts_out": [],
+  "contracts_in": [],
+  "claims": {},
+  "version": null,
+  "releases": [],
+  "priority": 3,
+  "artifacts": [],
+  "local_path": null,
+  "doctrine_notes": [
+   "registered 2026-12-23 as idea-intake; operator verbatim: \"we need procedural/ai gen for ground level, or hold this and add beam.ng-earth structure for the ground level base then add our additives on top / beamng earth is the other half of what we need for th\"",
+   "2026-12-25: intake-format migration - title/status/registered shape mapped onto schema, originals preserved in git history"
+  ]
  },
  {
   "id": "dirt-town-research",
-  "title": "research Dirt Town (skyturns) - deformable terrain physics done right",
-  "status": "registered",
-  "registered": "2026-12-23",
   "harry_verbatim": "i dont own it, but id love to look into/research a game called Dirt Town",
   "facts": "skyturns, early access 2026-12-04, 95 percent positive, 25usd, free demo exists. physics earthmoving: push/dig/grade/pack dirt, terrain deformation core mechanic, 4p co-op, workshop",
   "next_gate": "demo costs nothing - download, play 30min, write findings",
-  "why": "our substrate is read-only truth; writable earth is a missing layer - inherit the research not the risk"
+  "why": "our substrate is read-only truth; writable earth is a missing layer - inherit the research not the risk",
+  "name": "research Dirt Town (skyturns) - deformable terrain physics done right",
+  "lane": "r-d",
+  "state": "concept",
+  "maturity": 1,
+  "summary": "Research spike: Dirt Town (skyturns) - deformable terrain physics done right. Not estate-owned; study target for terrain deformation mechanics.",
+  "cluster": "world-engine",
+  "repos": {
+   "dev": null,
+   "public": null,
+   "sdk": null
+  },
+  "contracts_out": [],
+  "contracts_in": [],
+  "claims": {},
+  "version": null,
+  "releases": [],
+  "priority": 3,
+  "artifacts": [],
+  "local_path": null,
+  "doctrine_notes": [
+   "registered 2026-12-23 as idea-intake; operator verbatim: \"i dont own it, but id love to look into/research a game called Dirt Town\"",
+   "2026-12-25: intake-format migration - title/status/registered shape mapped onto schema, originals preserved in git history"
+  ]
  },
  {
   "id": "beamng-earth",
