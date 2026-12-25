@@ -35,7 +35,7 @@ convention is.**
 | `D:\Home Projects\` | **Third project root** — `Sentinal-Systems-website`, `TheClarityBox-main`, homelab dirs (`(HomeLab)*`, `HomeLabOrchstrator`), `diydropbox`, game/private dirs, assorted spikes | Same rules; `256-62-*` and duplicate ClarityBox trees pending dedupe. |
 | `D:\CascadeProjects\` | `windsurf-project` spike | Near-empty; do not grow — cascade work belongs in the C:/E: roots. |
 | `C:\Users\htsou\` | `homelab-tools`, `HomelabEcosystem`, `.osint-*` runtime dirs | Home-level infra only — never new projects. |
-| `Desktop\Sentinal-Doctrine\` + `Desktop\sentinal-systems-BIBLE\` | **The canon** — constitution, conventions, brand bridge. Upstream of `sentinal-ops\doctrine\`. | Holy documents. Edited rarely, never regenerated; queued for git-backed versioning. |
+| `CascadeProjects\Sentinal-Doctrine\` + `CascadeProjects\sentinal-systems-BIBLE\` | **The canon** — constitution, conventions, brand bridge. Upstream of `sentinal-ops\doctrine\`. | Holy documents. Edited rarely, never regenerated; git-backed since inception; relocated out of Desktop 2026-12-25. |
 | `Desktop\AV outbound\` | **Outbound staging** — files leaving the machine (releases for GitHub upload, docs for the VPS) | Ephemeral. Contents mirror a release; the source of truth stays in the repo. |
 | `E:\osint-builds\` | Build output drop for the workstation line | Generated output; existence registered, contents not tracked. |
 | `%LOCALAPPDATA%\<Product>\` | Runtime state: logs, `custom_modes/`, caches — per product | Generated data never enters the record; only its *existence* is registered. |

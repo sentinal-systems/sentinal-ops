@@ -201,9 +201,9 @@
   "state": "product",
   "maturity": 3,
   "summary": "The holy documents. Sentinal-Doctrine: DOCTRINE.md (constitution, admission test), PRODUCTS.md, AGENT-CHARTER, EXEC-OVERVIEW, INTUITION, FOUNDATION-YEAR, .sentinal-brand.json + bridge/ (brand-guard.mjs, scan.mjs — NameGuard machinery). sentinal-systems-BIBLE: RELEASE-PIPELINE, REPO-MODEL (DEV/OPS/OP split), AUDIT/DOC-CONVENTIONS — the build playbook proven on Workstation v0.1.1.",
-  "local_path": "C:\\Users\\htsou\\Desktop\\Sentinal-Doctrine",
+  "local_path": "C:\\Users\\htsou\\CascadeProjects\\Sentinal-Doctrine",
   "repos": {
-   "dev": null,
+   "dev": "sentinal-systems/DOCTRINE",
    "public": null,
    "sdk": null
   },
@@ -228,7 +228,8 @@
   "doctrine_notes": [
    "canon lives on Desktop — durable enough, but consider versioning it inside sentinal-ops or its own repo for git-backed audit trail",
    "Remote-only GitHub repo sentinal-systems/Sentinal-Systems-BIBLE (public, last push 2026-11-27) found by sentinal-copilot scan; name matches the BIBLE canon this entity owns — declare repos.public to link.",
-   "2026-12-13: canon moved - hosting-is-delivery/dependency-sovereignty doctrine + instruments-earn-voice (Doctrine 9.6) landed. notes refreshed to reality."
+   "2026-12-13: canon moved - hosting-is-delivery/dependency-sovereignty doctrine + instruments-earn-voice (Doctrine 9.6) landed. notes refreshed to reality.",
+   "2026-12-25: relocated Desktop->CascadeProjects - the bible out of the known-wrong home. repos block corrected: sentinal-systems/DOCTRINE remote existed undeclared"
   ],
   "parent": null,
   "class": "contract"

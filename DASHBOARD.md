@@ -1,6 +1,6 @@
 # SENTINAL SYSTEMS UK — Ops Dashboard
 
-_generated: 2026-12-25T01:03:06Z · 215 entities · 44 violations · 1 unverifiable_
+_generated: 2026-12-25T01:16:56Z · 214 entities · 37 violations · 2 unverifiable_
 
 ## PRODUCT
 
@@ -72,7 +72,7 @@ _generated: 2026-12-25T01:03:06Z · 215 entities · 44 violations · 1 unverifia
 | Entity | State | Maturity | Ver | Next gate | Doctrine |
 |---|---|---|---|---|---|
 | sentinal-ops | pipeline | ★★★ | — | Reconcile scanner depth extension + adjudication cadence | ok |
-| Sentinal Doctrine + BIBLE (the canon) | product | ★★★ | — | Reconcile sentinal-ops doctrine/RULES.json + registry against DOCTRINE.md, PR... | ok |
+| Sentinal Doctrine + BIBLE (the canon) | product | ★★★ | — | Reconcile sentinal-ops doctrine/RULES.json + registry against DOCTRINE.md, PR... | unverifiable |
 | New-GameProject Scaffolder | spike | ★ | — | Prove twice: use it for a real second project, absorb what breaks — per its o... | ok |
 | module-launcher | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
 | launch_control | r-d | ★ | — | Adjudicate vs Homelab Tools canonical repo — dedupe / absorb / archive. | ok |
@@ -217,9 +217,10 @@ _generated: 2026-12-25T01:03:06Z · 215 entities · 44 violations · 1 unverifia
 - **NOTE** `audiovisualizer-d` [local-path-exists]: working tree dirty (4 change(s))
 - **NOTE** `blender-pipeline` [local-path-exists]: working tree dirty (3 change(s))
 - **NOTE** `homelab-stack` [local-path-exists]: working tree dirty (24 change(s))
+- **UNVERIFIABLE** `sentinal-doctrine` [artifact-exists]: artifact missing: C:\Users\htsou\Desktop\sentinal-systems-BIBLE
 - **NOTE** `world-war-legion` [local-path-exists]: working tree dirty (1 change(s))
 - **NOTE** `hl-dx11` [local-path-exists]: working tree dirty (135 change(s))
-- **NOTE** `sentinal-ops` [local-path-exists]: working tree dirty (6 change(s))
+- **NOTE** `sentinal-ops` [local-path-exists]: working tree dirty (5 change(s))
 - **FAIL** `house-vitals` [schema-required]: field 'maturity' is null/empty
 - **FAIL** `house-vitals` [enum-valid]: 'class'='dashboard' not in enum
 - **NOTE** `osint-global-os` [local-path-exists]: working tree dirty (13 change(s))
@@ -243,15 +244,9 @@ _generated: 2026-12-25T01:03:06Z · 215 entities · 44 violations · 1 unverifia
 - **FAIL** `dirt-town-research` [schema-required]: missing field 'maturity'
 - **FAIL** `dirt-town-research` [schema-required]: missing field 'summary'
 - **NOTE** `beamng-earth` [local-path-exists]: working tree dirty (1 change(s))
-- **FAIL** `` [schema-required]: missing field 'id'
-- **FAIL** `` [schema-required]: missing field 'name'
-- **FAIL** `` [schema-required]: missing field 'lane'
-- **FAIL** `` [schema-required]: missing field 'state'
-- **FAIL** `` [schema-required]: missing field 'maturity'
-- **FAIL** `` [schema-required]: missing field 'summary'
-- **FAIL** `` [schema-required]: missing field 'next_gate'
 - **NOTE** `resonatex` [local-path-exists]: working tree dirty (1 change(s))
 - **NOTE** `stormlink` [local-path-exists]: working tree dirty (1 change(s))
+- **NOTE** `sentinal-copilot` [local-path-exists]: working tree dirty (1 change(s))
 - **NOTE** `win11-lean` [local-path-exists]: working tree dirty (12 change(s))
 - **NOTE** `xr-screen-viewer` [local-path-exists]: working tree dirty (1 change(s))
 - **FAIL** `xr-submarine-sim` [schema-required]: field 'maturity' is null/empty

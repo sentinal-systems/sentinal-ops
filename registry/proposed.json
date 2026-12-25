@@ -843,9 +843,9 @@
   "state": "spike",
   "maturity": 1,
   "summary": "Remote-only GitHub repo (sentinal-systems/Sentinal-Systems-BIBLE, public, last push 2026-11-27) — FUTUERE BUILD RULES TO FOLLOW PLEASE SIRS . No local checkout; contents unverified. Discovered by sentinal-copilot estate scan.",
-  "local_path": null,
+  "local_path": "C:\\Users\\htsou\\CascadeProjects\\sentinal-systems-BIBLE",
   "repos": {
-   "dev": "Sentinal-Systems-BIBLE",
+   "dev": "Visentrix/VISENTRIX-BIBLE",
    "public": null,
    "sdk": null
   },
@@ -857,7 +857,9 @@
   "priority": 3,
   "artifacts": [],
   "next_gate": "Operator triage: adopt, archive, or link to an existing entity.",
-  "doctrine_notes": [],
+  "doctrine_notes": [
+   "2026-12-25: relocated Desktop->CascadeProjects with the doctrine bible. repos corrected to actual remote Visentrix/VISENTRIX-BIBLE (legacy org) - OPEN CANON QUESTION: org migration to sentinal-systems owed, github-side operator decision"
+  ],
   "parent": null
  },
  {
