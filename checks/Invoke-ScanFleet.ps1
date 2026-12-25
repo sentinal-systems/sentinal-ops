@@ -48,8 +48,20 @@ if ($SkipAtlas) {
 } else {
   Step "atlas: Invoke-AtlasScan (minutes of runtime expected)"
   try {
+    # stream everything - NEVER buffer a long scans output (Select-Object -Last
+    # destroyed all evidence when run one died silently). progress lines get
+    # sampled to keep the log readable; every other line flows through live.
+    $progCount = 0
     & powershell -NoProfile -File "$AtlasRepo\checks\Invoke-AtlasScan.ps1" 2>&1 |
-      Select-Object -Last 3 | ForEach-Object { Step "  atlas: $_" }
+      ForEach-Object {
+        $line = "$_"
+        if ($line -match '^PROGRESS') {
+          $progCount++
+          if (($progCount % 25) -eq 0) { Step "  atlas: $line" }
+        } else {
+          Step "  atlas: $line"
+        }
+      }
     Step "atlas: census complete"
   } catch {
     Step "atlas: ERROR - $($_.Exception.Message)"
