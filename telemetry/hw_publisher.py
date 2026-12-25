@@ -7,8 +7,17 @@
 #   publisher.creds  -> {"username": "<staff user>", "password": "<pass>"}
 #   publisher.cookie -> written automatically after first login (7-day session)
 #
+# keeper-of-the-watchdog (since 2026-12-25): the watchdog supervises the
+# agent, but nothing supervised the watchdog - both died together 14:40
+# on the first scanfleet day and the node silently vanished from the
+# mirror. this publisher already cycles every 60s, so it keeps the
+# watchdog: every cycle, if no live process carries hw_watchdog.py in
+# its cmdline, relaunch it. chain: startup bat -> publisher (keeper)
+# -> watchdog (supervisor) -> agent (writer). the bat layer remains
+# fire-and-forget boot contract - beyond that, every layer is watched.
+#
 # run beside the watchdog; same contract: print to stdout, never die.
-import json, os, socket, sys, time, urllib.request, urllib.error
+import json, os, socket, subprocess, sys, time, urllib.request, urllib.error
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SNAP = os.path.join(HERE, "latest.json")
@@ -111,12 +120,45 @@ def drain_queue(cookie):
             return cookie, sent, f"net {e}"
     return cookie, sent, None
 
+WATCHDOG = os.path.join(HERE, "hw_watchdog.py")
+
+def watchdog_alive():
+    try:
+        import psutil
+        me = os.getpid()
+        for p in psutil.process_iter(["cmdline"]):
+            if p.pid == me:
+                continue
+            try:
+                cl = p.info.get("cmdline") or []
+                if any("hw_watchdog.py" in str(a) for a in cl):
+                    return True
+            except (psutil.NoSuchProcess, psutil.AccessDenied):
+                continue
+    except Exception:
+        pass
+    return False
+
+def keep_watchdog():
+    if watchdog_alive():
+        return
+    try:
+        pyw = os.path.join(os.path.dirname(sys.executable), "pythonw.exe")
+        exe = pyw if os.path.exists(pyw) else sys.executable
+        subprocess.Popen([exe, WATCHDOG],
+                         creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
+                         close_fds=True)
+        log("publisher: watchdog absent - relaunched (keeper)")
+    except Exception as e:
+        log(f"publisher: watchdog relaunch failed {e}")
+
 def main():
     os.makedirs(QUEUE_DIR, exist_ok=True)
     cookie = load_cookie()
     log(f"publisher: node={NODE} interval={INTERVAL}s -> {BASE}")
     while True:
         try:
+            keep_watchdog()
             # drain backlog first - oldest snapshots go up before fresh ones
             if os.listdir(QUEUE_DIR):
                 cookie, sent, err = drain_queue(cookie)
