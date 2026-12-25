@@ -1,325 +1,352 @@
 [
-  {
-    "id": "osint-global-os",
-    "name": "OSINT Global OS",
-    "lane": "pipeline",
-    "cluster": "world-engine",
-    "state": "product",
-    "maturity": 3,
-    "summary": "SAR/geospatial intelligence console — Fall→Flow→Find pipeline, 7-model prediction, climate integrity, local AI analyst. v1.2.0 stable.",
-    "local_path": "C:\\Users\\htsou\\CascadeProjects\\osint-global-os",
-    "repos": {
-      "dev": null,
-      "public": null,
-      "sdk": null
-    },
-    "contracts_out": [],
-    "contracts_in": [
-      "Sentinel world data"
-    ],
-    "claims": {
-      "version": "1.2.0"
-    },
-    "version": "1.2.0",
-    "releases": [],
-    "priority": 1,
-    "artifacts": [],
-    "next_gate": "Relationship to Workstation/HyperForge — consolidate vs federate the Earth lanes.",
-    "doctrine_notes": [],
-    "parent": null,
-    "class": "engine"
+ {
+  "id": "osint-global-os",
+  "name": "OSINT Global OS",
+  "lane": "pipeline",
+  "cluster": "world-engine",
+  "state": "product",
+  "maturity": 3,
+  "summary": "SAR/geospatial intelligence console — Fall→Flow→Find pipeline, 7-model prediction, climate integrity, local AI analyst. v1.2.0 stable.",
+  "local_path": "C:\\Users\\htsou\\CascadeProjects\\osint-global-os",
+  "repos": {
+   "dev": null,
+   "public": null,
+   "sdk": null
   },
-  {
-    "id": "terrain-scout",
-    "name": "Terrain Scout",
-    "lane": "pipeline",
-    "cluster": "world-engine",
-    "state": "pipeline",
-    "maturity": 2,
-    "summary": "SAR desktop console alpha — the Fall→Flow→Find pipeline osint-global-os grew from.",
-    "local_path": "C:\\Users\\htsou\\CascadeProjects\\terrain-scout",
-    "repos": {
-      "dev": null,
-      "public": null,
-      "sdk": null
-    },
-    "contracts_out": [],
-    "contracts_in": [],
-    "claims": {},
-    "version": null,
-    "releases": [],
-    "priority": 3,
-    "artifacts": [],
-    "next_gate": "Likely superseded by osint-global-os — confirm and archive.",
-    "doctrine_notes": [
-      "candidate for archival — verify supersession first"
-    ],
-    "parent": null,
-    "class": "engine"
+  "contracts_out": [],
+  "contracts_in": [
+   "Sentinel world data"
+  ],
+  "claims": {
+   "version": "1.2.0"
   },
-  {
-    "id": "vrestateviewer",
-    "name": "VR Estate Viewer",
-    "lane": "pipeline",
-    "cluster": "world-engine",
-    "state": "r-d",
-    "maturity": 2,
-    "summary": "DX12U+OpenXR property viewer cloned from AV architecture — proof the renderer stack ports to verticals.",
-    "local_path": "C:\\Users\\htsou\\CascadeProjects\\VREstateViewer",
-    "repos": {
-      "dev": null,
-      "public": null,
-      "sdk": null
-    },
-    "contracts_out": [],
-    "contracts_in": [
-      "cloned AV transport/renderer patterns"
-    ],
-    "claims": {},
-    "version": null,
-    "releases": [],
-    "priority": 2,
-    "artifacts": [],
-    "next_gate": "Dormant vertical — reactivate if property-viewer demand appears.",
-    "doctrine_notes": [],
-    "parent": null
+  "version": "1.2.0",
+  "releases": [],
+  "priority": 1,
+  "artifacts": [],
+  "next_gate": "Relationship to Workstation/HyperForge — consolidate vs federate the Earth lanes.",
+  "doctrine_notes": [],
+  "parent": null,
+  "class": "engine"
+ },
+ {
+  "id": "terrain-scout",
+  "name": "Terrain Scout",
+  "lane": "pipeline",
+  "cluster": "world-engine",
+  "state": "pipeline",
+  "maturity": 2,
+  "summary": "SAR desktop console alpha — the Fall→Flow→Find pipeline osint-global-os grew from.",
+  "local_path": "C:\\Users\\htsou\\CascadeProjects\\terrain-scout",
+  "repos": {
+   "dev": null,
+   "public": null,
+   "sdk": null
   },
-  {
-    "id": "fractal-canvas",
-    "name": "FractalCanvas",
-    "lane": "pipeline",
-    "cluster": "world-engine",
-    "state": "r-d",
-    "maturity": 2,
-    "summary": "Native wgpu 3D spatial painting — strokes in 3D space, symmetry, layers, OpenXR.",
-    "local_path": "C:\\Users\\htsou\\CascadeProjects\\fractal-canvas",
-    "repos": {
-      "dev": null,
-      "public": null,
-      "sdk": null
-    },
-    "contracts_out": [],
-    "contracts_in": [],
-    "claims": {},
-    "version": null,
-    "releases": [],
-    "priority": 2,
-    "artifacts": [],
-    "next_gate": "Strong native-app R&D; VR paint vertical when engine lane matures.",
-    "doctrine_notes": [],
-    "parent": null
+  "contracts_out": [],
+  "contracts_in": [],
+  "claims": {},
+  "version": null,
+  "releases": [],
+  "priority": 3,
+  "artifacts": [],
+  "next_gate": "Likely superseded by osint-global-os — confirm and archive.",
+  "doctrine_notes": [
+   "candidate for archival — verify supersession first"
+  ],
+  "parent": null,
+  "class": "engine"
+ },
+ {
+  "id": "vrestateviewer",
+  "name": "VR Estate Viewer",
+  "lane": "pipeline",
+  "cluster": "world-engine",
+  "state": "r-d",
+  "maturity": 2,
+  "summary": "DX12U+OpenXR property viewer cloned from AV architecture — proof the renderer stack ports to verticals.",
+  "local_path": "C:\\Users\\htsou\\CascadeProjects\\VREstateViewer",
+  "repos": {
+   "dev": null,
+   "public": null,
+   "sdk": null
   },
-  {
-    "id": "quest-low-light",
-    "name": "Quest Low-Light Vision",
-    "lane": "pipeline",
-    "cluster": "world-engine",
-    "state": "spike",
-    "maturity": 1,
-    "summary": "Quest 3s passthrough low-light enhancement — Unity, IR+RGB fusion.",
-    "local_path": "C:\\Users\\htsou\\CascadeProjects\\QuestLowLightVision",
-    "repos": {
-      "dev": null,
-      "public": null,
-      "sdk": null
-    },
-    "contracts_out": [],
-    "contracts_in": [],
-    "claims": {},
-    "version": null,
-    "releases": [],
-    "priority": 3,
-    "artifacts": [],
-    "next_gate": "Hardware spike — revisit when VisionPro/Quest lane opens.",
-    "doctrine_notes": [],
-    "parent": null
+  "contracts_out": [],
+  "contracts_in": [
+   "cloned AV transport/renderer patterns"
+  ],
+  "claims": {},
+  "version": null,
+  "releases": [],
+  "priority": 2,
+  "artifacts": [],
+  "next_gate": "Dormant vertical — reactivate if property-viewer demand appears.",
+  "doctrine_notes": [],
+  "parent": null
+ },
+ {
+  "id": "fractal-canvas",
+  "name": "FractalCanvas",
+  "lane": "pipeline",
+  "cluster": "world-engine",
+  "state": "r-d",
+  "maturity": 2,
+  "summary": "Native wgpu 3D spatial painting — strokes in 3D space, symmetry, layers, OpenXR.",
+  "local_path": "C:\\Users\\htsou\\CascadeProjects\\fractal-canvas",
+  "repos": {
+   "dev": null,
+   "public": null,
+   "sdk": null
   },
-  {
-    "id": "sandbox3d",
-    "name": "Sandbox3D",
-    "lane": "pipeline",
-    "cluster": "world-engine",
-    "state": "r-d",
-    "maturity": 1,
-    "summary": "C++/OpenGL voxel colony builder — logistics sim R&D feeding engine gameplay thinking.",
-    "local_path": "C:\\Users\\htsou\\CascadeProjects\\Sandbox3D",
-    "repos": {
-      "dev": null,
-      "public": null,
-      "sdk": null
-    },
-    "contracts_out": [],
-    "contracts_in": [],
-    "claims": {},
-    "version": null,
-    "releases": [],
-    "priority": 3,
-    "artifacts": [],
-    "next_gate": "Gameplay/sim R&D — colony systems may inform HyperForge civ layer.",
-    "doctrine_notes": [],
-    "parent": null
+  "contracts_out": [],
+  "contracts_in": [],
+  "claims": {},
+  "version": null,
+  "releases": [],
+  "priority": 2,
+  "artifacts": [],
+  "next_gate": "Strong native-app R&D; VR paint vertical when engine lane matures.",
+  "doctrine_notes": [],
+  "parent": null
+ },
+ {
+  "id": "quest-low-light",
+  "name": "Quest Low-Light Vision",
+  "lane": "pipeline",
+  "cluster": "world-engine",
+  "state": "spike",
+  "maturity": 1,
+  "summary": "Quest 3s passthrough low-light enhancement — Unity, IR+RGB fusion.",
+  "local_path": "C:\\Users\\htsou\\CascadeProjects\\QuestLowLightVision",
+  "repos": {
+   "dev": null,
+   "public": null,
+   "sdk": null
   },
-  {
-    "id": "canal-sim",
-    "name": "Canal Sim",
-    "lane": "pipeline",
-    "cluster": "world-engine",
-    "state": "spike",
-    "maturity": 1,
-    "summary": "Godot canal boat-life sim — OSM waterway data milestone pending.",
-    "local_path": "C:\\Users\\htsou\\CascadeProjects\\canal-sim",
-    "repos": {
-      "dev": null,
-      "public": null,
-      "sdk": null
-    },
-    "contracts_out": [],
-    "contracts_in": [],
-    "claims": {},
-    "version": null,
-    "releases": [],
-    "priority": 3,
-    "artifacts": [],
-    "next_gate": "OSM import prototype or park.",
-    "doctrine_notes": [],
-    "parent": null
+  "contracts_out": [],
+  "contracts_in": [],
+  "claims": {},
+  "version": null,
+  "releases": [],
+  "priority": 3,
+  "artifacts": [],
+  "next_gate": "Hardware spike — revisit when VisionPro/Quest lane opens.",
+  "doctrine_notes": [],
+  "parent": null
+ },
+ {
+  "id": "sandbox3d",
+  "name": "Sandbox3D",
+  "lane": "pipeline",
+  "cluster": "world-engine",
+  "state": "r-d",
+  "maturity": 1,
+  "summary": "C++/OpenGL voxel colony builder — logistics sim R&D feeding engine gameplay thinking.",
+  "local_path": "C:\\Users\\htsou\\CascadeProjects\\Sandbox3D",
+  "repos": {
+   "dev": null,
+   "public": null,
+   "sdk": null
   },
-  {
-    "id": "planet-copilot",
-    "name": "Planet Copilot (Hologram Entity)",
-    "lane": "spike",
-    "cluster": "world-engine",
-    "state": "registered",
-    "maturity": 0,
-    "summary": "Offline in-game AI for the planet runtime, reincarnating the StormLink pattern: local qwen/ollama copilot, zero cloud. integrates into the unity/pc pipeline as a HOLOGRAM ENTITY in the world - voice interface in VR, text+voice on desktop. unlike stormworks (constrained to the http-callback bridge), this runtime is owned: the copilot is an in-process estate citizen with direct access to world state, terrain data, and the camera.",
-    "local_path": null,
-    "repos": {
-      "dev": null,
-      "public": null,
-      "sdk": null
-    },
-    "contracts_out": [],
-    "contracts_in": [
-      "CITIZEN-CONTRACT"
-    ],
-    "claims": {},
-    "version": null,
-    "releases": [],
-    "priority": 3,
-    "artifacts": [],
-    "next_gate": "spike: text-in/text-out copilot panel in the owned renderer wired to localhost ollama qwen, with world-state context injection (camera position, altitude, visible terrain)",
-    "doctrine_notes": [
-      "registered 2026-12-22 - operator directive during cesium-eval session",
-      "stormlink canon carries over: the AI is the outer loop not the hands - advises/reports/plans at human speed, never frame-rate control",
-      "stormlink canon: everything as files/managed interfaces, no injection - trivially satisfied here since the runtime is ours",
-      "hologram entity = an embodied presence in the world (rendered entity you fly up to and talk to), not a chat panel - the vr voice lane makes it a crew member",
-      "voice lanes: whisper-class stt + local tts, both offline-capable on the rtx 5060 alongside rendering",
-      "ties to sentinel-phone-os: same offline-llm fleet doctrine - qwen variants as the house models",
-      "operator correction 2026-12-22: the entity is CALLED, not visited - it comes to you wherever you are in the world. summoning, not commuting"
-    ],
-    "parent": "stormlink",
-    "class": "copilot"
+  "contracts_out": [],
+  "contracts_in": [],
+  "claims": {},
+  "version": null,
+  "releases": [],
+  "priority": 3,
+  "artifacts": [],
+  "next_gate": "Gameplay/sim R&D — colony systems may inform HyperForge civ layer.",
+  "doctrine_notes": [],
+  "parent": null
+ },
+ {
+  "id": "canal-sim",
+  "name": "Canal Sim",
+  "lane": "pipeline",
+  "cluster": "world-engine",
+  "state": "spike",
+  "maturity": 1,
+  "summary": "Godot canal boat-life sim — OSM waterway data milestone pending.",
+  "local_path": "C:\\Users\\htsou\\CascadeProjects\\canal-sim",
+  "repos": {
+   "dev": null,
+   "public": null,
+   "sdk": null
   },
-  {
-    "id": "geo-anchored-software",
-    "name": "Geo-Anchored Software (AR Travel-to-Launch)",
-    "lane": "spike",
-    "cluster": "world-engine",
-    "state": "registered",
-    "maturity": 0,
-    "summary": "A geo-referenced exe launcher: applications keyed to real-world coordinates of their origin, launch permission gated by presence at those locations. ar is presentation, not core - the irreducible mechanic is travel-to-launch. operator example: mojang hq/subsidiary to launch minecraft.",
-    "local_path": null,
-    "repos": {
-      "dev": null,
-      "public": null,
-      "sdk": null
-    },
-    "contracts_out": [],
-    "contracts_in": [
-      "CITIZEN-CONTRACT"
-    ],
-    "claims": {},
-    "version": null,
-    "releases": [],
-    "priority": 3,
-    "artifacts": [],
-    "next_gate": "concept spike: provenance atlas + ownership verification model (how licenses are proven per store/platform - steam/retail/key custody) - the two-key launch gate: be there AND own it",
-    "doctrine_notes": [
-      "registered 2026-12-22 - operator directive, ar lane of the world engine",
-      "operator example verbatim: have to go to mojang head offices or subsidiarys to launch minecraft",
-      "natural fleet fit: sentinel-phone-os hardware lane (s24/a53) is the ar glass you carry; the planet data plane is the world the anchors live on",
-      "the inversion that makes it estate-shaped: launchers today are flat lists rented from stores - this makes software a place you go, owned geography instead of a menu",
-      "game-design seed: travel itself becomes the progression mechanic - rarity by distance, pilgrimage value, physical world as content gating",
-      "operator distillation 2026-12-22: basically a fancy exe launcher that uses geo references - buildable as a pc product FIRST with virtual travel on the planet substrate, physical gps becoming the hardcore/ar mode later. no hardware dependency to start",
-      "operator constraint 2026-12-22: must OWN the app to link/launch - no bootleg. the launcher is an ownership-verified keyring: license proof (store account linkage, install verification, key custody) is a hard gate alongside geographic presence. two keys to launch: BE THERE and OWN IT"
-    ],
-    "parent": null,
-    "class": "ar-concept",
-    "refinements": [
-      {
-        "date": "2026-12-23",
-        "harry_verbatim": "software houses as fast launch hubs for all their apps / go to where certain worlds are hosted - ship graveyard sim on the coast in india where the breaker yards are / around those launch points we want our own world simulations on top, a layer that adds depth and integration, the full cross-pollination people dream of",
-        "two_anchor_types": {
-          "provenance": "HQ hub unlocks the WHOLE catalog - one pilgrimage, a library",
-          "subject": "sims launch where their world IS - ship graveyard sim at alang gujarat. the sim and the place become the same object"
-        },
-        "overlay_layer": "anchors are not just gates - around each launch point the estates OWN simulations run on the shared substrate. cross-pollination: actions/state in one sim-visible layer inform others because they share geography. games as silos die; one world, many overlapping sim layers",
-        "why_deep": "this is the inversion of the industry model: their worlds are isolated instances, ours is one continuous earth where anchored software, estate sims, and live data overlap on the same ground"
-      }
-    ]
+  "contracts_out": [],
+  "contracts_in": [],
+  "claims": {},
+  "version": null,
+  "releases": [],
+  "priority": 3,
+  "artifacts": [],
+  "next_gate": "OSM import prototype or park.",
+  "doctrine_notes": [],
+  "parent": null
+ },
+ {
+  "id": "planet-copilot",
+  "name": "Planet Copilot (Hologram Entity)",
+  "lane": "spike",
+  "cluster": "world-engine",
+  "state": "registered",
+  "maturity": 0,
+  "summary": "Offline in-game AI for the planet runtime, reincarnating the StormLink pattern: local qwen/ollama copilot, zero cloud. integrates into the unity/pc pipeline as a HOLOGRAM ENTITY in the world - voice interface in VR, text+voice on desktop. unlike stormworks (constrained to the http-callback bridge), this runtime is owned: the copilot is an in-process estate citizen with direct access to world state, terrain data, and the camera.",
+  "local_path": null,
+  "repos": {
+   "dev": null,
+   "public": null,
+   "sdk": null
   },
-  {
-    "id": "render-context-profiles",
-    "title": "auto-triggering render profiles per use context",
-    "status": "registered",
-    "registered": "2026-12-22",
-    "parent": "workstation-globe-unity",
-    "harry_verbatim": "rendering profiles that trigger automatically - one for ground level walking/driving, one for flying, one for static/building control center stuff / basically rendering optimisation paths for those streams/profiles",
-    "design": {
-      "profiles": {
-        "ground": "walking/driving - deep lanes z14-z16 tight radius, procedural detail full strength, short fog, precision camera, solid-earth clamp critical",
-        "flight": "mid lanes dominate wide radius, far view distance, procedural only in final meters, speed-scaled movement",
-        "control": "static/building/control-center - shell+labels readability first, atmospheric perspective, smooth orbital camera, overlay lanes prominent"
-      },
-      "trigger": "automatic from altitude-above-terrain + speed + mode intent, WITH hysteresis so boundary flight doesnt flap profiles",
-      "architecture_note": "the lane table in TerrainStreamer is already data - profiles are just named lane-tables + shader uniforms + camera tuning swapped as one unit",
-      "optimization_paths": "harry refinement: profiles are rendering OPTIMIZATION paths, not visual presets - budget allocation per context. ground: budget concentrated deep/dense near. flight: spread wide/coarse. control: static shell resident, zero churn, prewarmable. kills the anti-pattern of all lanes competing for the same fixed budget regardless of context"
-    },
-    "next_gate": "define the ground profile as first concrete implementation when base globe proves",
-    "why": "one renderer, multiple truths - what matters visually is completely different at 2m vs 2000m vs orbit; no single tuning serves all three"
+  "contracts_out": [],
+  "contracts_in": [
+   "CITIZEN-CONTRACT"
+  ],
+  "claims": {},
+  "version": null,
+  "releases": [],
+  "priority": 3,
+  "artifacts": [],
+  "next_gate": "spike: text-in/text-out copilot panel in the owned renderer wired to localhost ollama qwen, with world-state context injection (camera position, altitude, visible terrain)",
+  "doctrine_notes": [
+   "registered 2026-12-22 - operator directive during cesium-eval session",
+   "stormlink canon carries over: the AI is the outer loop not the hands - advises/reports/plans at human speed, never frame-rate control",
+   "stormlink canon: everything as files/managed interfaces, no injection - trivially satisfied here since the runtime is ours",
+   "hologram entity = an embodied presence in the world (rendered entity you fly up to and talk to), not a chat panel - the vr voice lane makes it a crew member",
+   "voice lanes: whisper-class stt + local tts, both offline-capable on the rtx 5060 alongside rendering",
+   "ties to sentinel-phone-os: same offline-llm fleet doctrine - qwen variants as the house models",
+   "operator correction 2026-12-22: the entity is CALLED, not visited - it comes to you wherever you are in the world. summoning, not commuting"
+  ],
+  "parent": "stormlink",
+  "class": "copilot"
+ },
+ {
+  "id": "geo-anchored-software",
+  "name": "Geo-Anchored Software (AR Travel-to-Launch)",
+  "lane": "spike",
+  "cluster": "world-engine",
+  "state": "registered",
+  "maturity": 0,
+  "summary": "A geo-referenced exe launcher: applications keyed to real-world coordinates of their origin, launch permission gated by presence at those locations. ar is presentation, not core - the irreducible mechanic is travel-to-launch. operator example: mojang hq/subsidiary to launch minecraft.",
+  "local_path": null,
+  "repos": {
+   "dev": null,
+   "public": null,
+   "sdk": null
   },
-  {
-    "id": "beamng-earth-convergence",
-    "title": "ground level adopts beamng.earth data architecture - vector skeleton, procedural flesh, estate additives",
-    "status": "registered",
-    "registered": "2026-12-23",
-    "parent": "workstation-globe-unity",
-    "harry_verbatim": "we need procedural/ai gen for ground level, or hold this and add beam.ng-earth structure for the ground level base then add our additives on top / beamng earth is the other half of what we need for the ground level/driving",
-    "estate_evidence": {
-      "entities": [
-        "CascadeProjects/beamng-earth",
-        "CascadeProjects/beamng-earth-src",
-        "E:/BeamNG.Earth-cache"
-      ],
-      "cache_holds": "mapterhorn lidar dem z10-z14 (survey-grade alpine heights!), national orthophotos (naip/eox/japan/nsw), overture maps vector data, aws-terrarium, decoded+raw+v2 processed forms",
-      "architecture_proven": "their beta already ships: roads painted INTO terrain with grading/retaining walls, overture vector skeleton, land-cover-driven materials, canopy-model trees, 3-mile building lod, offline-capable disk cache with per-source backoff - the entire ground-level architecture PROVEN IN PRODUCTION, on disk, readable"
+  "contracts_out": [],
+  "contracts_in": [
+   "CITIZEN-CONTRACT"
+  ],
+  "claims": {},
+  "version": null,
+  "releases": [],
+  "priority": 3,
+  "artifacts": [],
+  "next_gate": "concept spike: provenance atlas + ownership verification model (how licenses are proven per store/platform - steam/retail/key custody) - the two-key launch gate: be there AND own it",
+  "doctrine_notes": [
+   "registered 2026-12-22 - operator directive, ar lane of the world engine",
+   "operator example verbatim: have to go to mojang head offices or subsidiarys to launch minecraft",
+   "natural fleet fit: sentinel-phone-os hardware lane (s24/a53) is the ar glass you carry; the planet data plane is the world the anchors live on",
+   "the inversion that makes it estate-shaped: launchers today are flat lists rented from stores - this makes software a place you go, owned geography instead of a menu",
+   "game-design seed: travel itself becomes the progression mechanic - rarity by distance, pilgrimage value, physical world as content gating",
+   "operator distillation 2026-12-22: basically a fancy exe launcher that uses geo references - buildable as a pc product FIRST with virtual travel on the planet substrate, physical gps becoming the hardcore/ar mode later. no hardware dependency to start",
+   "operator constraint 2026-12-22: must OWN the app to link/launch - no bootleg. the launcher is an ownership-verified keyring: license proof (store account linkage, install verification, key custody) is a hard gate alongside geographic presence. two keys to launch: BE THERE and OWN IT"
+  ],
+  "parent": null,
+  "class": "ar-concept",
+  "refinements": [
+   {
+    "date": "2026-12-23",
+    "harry_verbatim": "software houses as fast launch hubs for all their apps / go to where certain worlds are hosted - ship graveyard sim on the coast in india where the breaker yards are / around those launch points we want our own world simulations on top, a layer that adds depth and integration, the full cross-pollination people dream of",
+    "two_anchor_types": {
+     "provenance": "HQ hub unlocks the WHOLE catalog - one pilgrimage, a library",
+     "subject": "sims launch where their world IS - ship graveyard sim at alang gujarat. the sim and the place become the same object"
     },
-    "design": {
-      "split": "flight shell stays ours (multi-zoom lanes, proven tonight). ground level adopts the beamng.earth data architecture: overture/osm vector skeleton + mapterhorn lidar + national orthophotos, procedural systems keyed to vector truth. then estate additives on top: copilot, geo-anchored launcher, invisible-structure live data",
-      "data_plane": "E:/BeamNG.Earth-cache is ALREADY an estate mirror of exactly the right shape - first move is format legibility (can the unity renderer read mapterhorn/decoded tiles directly?), second is mirror federation (the dem fetch walks this cache as a third root)",
-      "doctrine_alignment": "independently implements estate canon: everything files, disk cache offline-first, no middleman, per-source backoff. this is why the architecture feels familiar - it IS the estate shape, converged independently"
-    },
-    "next_gate": "read the beamng-earth-src pipeline code (how they decode/encode/serve), prove the unity renderer can consume one mapterhorn tile + one overture extract. format legibility before any integration promise",
-    "why": "ground truth cannot come from satellite imagery (resolution floor) or pure procedural (no ground truth) - it comes from vector+lidar data refined by procedural systems. beamng.earth proved it in production; we inherit the proof not the risk"
+    "overlay_layer": "anchors are not just gates - around each launch point the estates OWN simulations run on the shared substrate. cross-pollination: actions/state in one sim-visible layer inform others because they share geography. games as silos die; one world, many overlapping sim layers",
+    "why_deep": "this is the inversion of the industry model: their worlds are isolated instances, ours is one continuous earth where anchored software, estate sims, and live data overlap on the same ground"
+   }
+  ]
+ },
+ {
+  "id": "render-context-profiles",
+  "title": "auto-triggering render profiles per use context",
+  "status": "registered",
+  "registered": "2026-12-22",
+  "parent": "workstation-globe-unity",
+  "harry_verbatim": "rendering profiles that trigger automatically - one for ground level walking/driving, one for flying, one for static/building control center stuff / basically rendering optimisation paths for those streams/profiles",
+  "design": {
+   "profiles": {
+    "ground": "walking/driving - deep lanes z14-z16 tight radius, procedural detail full strength, short fog, precision camera, solid-earth clamp critical",
+    "flight": "mid lanes dominate wide radius, far view distance, procedural only in final meters, speed-scaled movement",
+    "control": "static/building/control-center - shell+labels readability first, atmospheric perspective, smooth orbital camera, overlay lanes prominent"
+   },
+   "trigger": "automatic from altitude-above-terrain + speed + mode intent, WITH hysteresis so boundary flight doesnt flap profiles",
+   "architecture_note": "the lane table in TerrainStreamer is already data - profiles are just named lane-tables + shader uniforms + camera tuning swapped as one unit",
+   "optimization_paths": "harry refinement: profiles are rendering OPTIMIZATION paths, not visual presets - budget allocation per context. ground: budget concentrated deep/dense near. flight: spread wide/coarse. control: static shell resident, zero churn, prewarmable. kills the anti-pattern of all lanes competing for the same fixed budget regardless of context"
   },
-  {
-    "id": "dirt-town-research",
-    "title": "research Dirt Town (skyturns) - deformable terrain physics done right",
-    "status": "registered",
-    "registered": "2026-12-23",
-    "harry_verbatim": "i dont own it, but id love to look into/research a game called Dirt Town",
-    "facts": "skyturns, early access 2026-12-04, 95 percent positive, 25usd, free demo exists. physics earthmoving: push/dig/grade/pack dirt, terrain deformation core mechanic, 4p co-op, workshop",
-    "next_gate": "demo costs nothing - download, play 30min, write findings",
-    "why": "our substrate is read-only truth; writable earth is a missing layer - inherit the research not the risk"
-  }
+  "next_gate": "define the ground profile as first concrete implementation when base globe proves",
+  "why": "one renderer, multiple truths - what matters visually is completely different at 2m vs 2000m vs orbit; no single tuning serves all three"
+ },
+ {
+  "id": "beamng-earth-convergence",
+  "title": "ground level adopts beamng.earth data architecture - vector skeleton, procedural flesh, estate additives",
+  "status": "registered",
+  "registered": "2026-12-23",
+  "parent": "workstation-globe-unity",
+  "harry_verbatim": "we need procedural/ai gen for ground level, or hold this and add beam.ng-earth structure for the ground level base then add our additives on top / beamng earth is the other half of what we need for the ground level/driving",
+  "estate_evidence": {
+   "entities": [
+    "CascadeProjects/beamng-earth",
+    "CascadeProjects/beamng-earth-src",
+    "E:/BeamNG.Earth-cache"
+   ],
+   "cache_holds": "mapterhorn lidar dem z10-z14 (survey-grade alpine heights!), national orthophotos (naip/eox/japan/nsw), overture maps vector data, aws-terrarium, decoded+raw+v2 processed forms",
+   "architecture_proven": "their beta already ships: roads painted INTO terrain with grading/retaining walls, overture vector skeleton, land-cover-driven materials, canopy-model trees, 3-mile building lod, offline-capable disk cache with per-source backoff - the entire ground-level architecture PROVEN IN PRODUCTION, on disk, readable"
+  },
+  "design": {
+   "split": "flight shell stays ours (multi-zoom lanes, proven tonight). ground level adopts the beamng.earth data architecture: overture/osm vector skeleton + mapterhorn lidar + national orthophotos, procedural systems keyed to vector truth. then estate additives on top: copilot, geo-anchored launcher, invisible-structure live data",
+   "data_plane": "E:/BeamNG.Earth-cache is ALREADY an estate mirror of exactly the right shape - first move is format legibility (can the unity renderer read mapterhorn/decoded tiles directly?), second is mirror federation (the dem fetch walks this cache as a third root)",
+   "doctrine_alignment": "independently implements estate canon: everything files, disk cache offline-first, no middleman, per-source backoff. this is why the architecture feels familiar - it IS the estate shape, converged independently"
+  },
+  "next_gate": "read the beamng-earth-src pipeline code (how they decode/encode/serve), prove the unity renderer can consume one mapterhorn tile + one overture extract. format legibility before any integration promise",
+  "why": "ground truth cannot come from satellite imagery (resolution floor) or pure procedural (no ground truth) - it comes from vector+lidar data refined by procedural systems. beamng.earth proved it in production; we inherit the proof not the risk"
+ },
+ {
+  "id": "dirt-town-research",
+  "title": "research Dirt Town (skyturns) - deformable terrain physics done right",
+  "status": "registered",
+  "registered": "2026-12-23",
+  "harry_verbatim": "i dont own it, but id love to look into/research a game called Dirt Town",
+  "facts": "skyturns, early access 2026-12-04, 95 percent positive, 25usd, free demo exists. physics earthmoving: push/dig/grade/pack dirt, terrain deformation core mechanic, 4p co-op, workshop",
+  "next_gate": "demo costs nothing - download, play 30min, write findings",
+  "why": "our substrate is read-only truth; writable earth is a missing layer - inherit the research not the risk"
+ },
+ {
+  "id": "beamng-earth",
+  "name": "BeamNG.Earth (estate fork)",
+  "lane": "r-d",
+  "cluster": "world-engine",
+  "state": "r-d",
+  "maturity": 1,
+  "summary": "Estate fork of TecnaGamer/BeamNG.Earth (MIT, licensed-third-party) - real-world terrain driving for BeamNG. Upstream quiet, fork carries estate work. World-engine adjacency: terrain ingestion at driving scale.",
+  "local_path": "C:\\Users\\htsou\\CascadeProjects\\beamng-earth-src",
+  "repos": {
+   "dev": "sentinal-systems/BeamNG.Earth",
+   "public": null,
+   "sdk": null
+  },
+  "contracts_out": [],
+  "contracts_in": [],
+  "claims": {},
+  "version": null,
+  "releases": [],
+  "priority": 3,
+  "artifacts": [],
+  "next_gate": "Assess fork delta vs upstream - what estate work does it carry, is it world-engine terrain pipeline input?",
+  "doctrine_notes": [
+   "enrolled 2026-12-25 via reconcile adjudication round 1",
+   "upstream TecnaGamer/BeamNG.Earth is MIT licensed-third-party - usage permission confirmed by operator"
+  ]
+ }
 ]

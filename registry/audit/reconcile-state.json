@@ -9,7 +9,7 @@
  "73d815117a": {
   "status": "convicted",
   "first_seen": "2026-12-24T04:10:02.153Z",
-  "last_seen": "2026-12-25T00:23:32.747Z",
+  "last_seen": "2026-12-25T00:29:51.305Z",
   "kind": "untracked-project",
   "subject": "c:/users/htsou/cascadeprojects/beamng-earth-src",
   "note": "ENROLL: estate beamng fork, world-engine lane",
@@ -18,7 +18,7 @@
  "c6cdb26d02": {
   "status": "convicted",
   "first_seen": "2026-12-24T04:10:02.153Z",
-  "last_seen": "2026-12-25T00:23:32.747Z",
+  "last_seen": "2026-12-25T00:29:51.305Z",
   "kind": "untracked-project",
   "subject": "c:/users/htsou/cascadeprojects/semi-stage-op",
   "note": "lane checkout of semi-to-stage - complete the repos block in registry during enrollment pass",
@@ -34,7 +34,7 @@
  "53006840b8": {
   "status": "convicted",
   "first_seen": "2026-12-24T04:10:02.153Z",
-  "last_seen": "2026-12-25T00:23:32.747Z",
+  "last_seen": "2026-12-25T00:29:51.305Z",
   "kind": "untracked-project",
   "subject": "c:/users/htsou/cascadeprojects/sentinal-ops",
   "note": "ENROLL: sentinal-ops itself - the tracker must track itself",
@@ -43,7 +43,7 @@
  "8e6712db6c": {
   "status": "dismissed",
   "first_seen": "2026-12-24T04:10:02.153Z",
-  "last_seen": "2026-12-25T00:23:32.747Z",
+  "last_seen": "2026-12-25T00:35:04.857Z",
   "kind": "untracked-project",
   "subject": "c:/users/htsou/setup guide in-editor tutorial",
   "note": "unity in-editor tutorial scaffolding - pure stock template assets, zero authored content, reacquirable. operator verdict: dont bank",
@@ -52,7 +52,7 @@
  "2e05302c95": {
   "status": "convicted",
   "first_seen": "2026-12-24T04:10:02.153Z",
-  "last_seen": "2026-12-25T00:23:32.747Z",
+  "last_seen": "2026-12-25T00:31:02.539Z",
   "kind": "untracked-project",
   "subject": "c:/users/htsou/thetester!",
   "note": "ENROLL: thetester - authored-local",
@@ -91,7 +91,7 @@
  "aa5ab7b3f2": {
   "status": "convicted",
   "first_seen": "2026-12-24T04:10:02.153Z",
-  "last_seen": "2026-12-25T00:23:32.747Z",
+  "last_seen": "2026-12-25T00:29:51.305Z",
   "kind": "untracked-project",
   "subject": "e:/learnigntheropes1",
   "note": "unity learning project per operator - enroll as learning/archive class",
@@ -163,42 +163,42 @@
  "86c1d4bfca": {
   "status": "open",
   "first_seen": "2026-12-24T04:10:02.153Z",
-  "last_seen": "2026-12-25T00:23:32.747Z",
+  "last_seen": "2026-12-25T00:32:39.924Z",
   "kind": "tracking-stale",
   "subject": "sentinal-doctrine"
  },
  "b488b4e69d": {
   "status": "open",
   "first_seen": "2026-12-24T04:10:02.153Z",
-  "last_seen": "2026-12-25T00:23:32.747Z",
+  "last_seen": "2026-12-25T00:32:39.924Z",
   "kind": "tracking-stale",
   "subject": "dayztry1"
  },
  "b6386d8da2": {
   "status": "open",
   "first_seen": "2026-12-24T04:10:02.153Z",
-  "last_seen": "2026-12-25T00:23:32.747Z",
+  "last_seen": "2026-12-25T00:32:39.924Z",
   "kind": "tracking-stale",
   "subject": "hyperforge"
  },
  "37135e07d7": {
   "status": "open",
   "first_seen": "2026-12-24T04:10:02.153Z",
-  "last_seen": "2026-12-25T00:23:32.747Z",
+  "last_seen": "2026-12-25T00:32:39.924Z",
   "kind": "tracking-stale",
   "subject": "semi-to-stage"
  },
  "b9b689b43f": {
   "status": "open",
   "first_seen": "2026-12-24T04:10:02.153Z",
-  "last_seen": "2026-12-25T00:23:32.747Z",
+  "last_seen": "2026-12-25T00:32:39.924Z",
   "kind": "tracking-stale",
   "subject": "sentinal-copilot"
  },
  "04895f100e": {
   "status": "open",
   "first_seen": "2026-12-24T04:10:02.153Z",
-  "last_seen": "2026-12-25T00:23:32.747Z",
+  "last_seen": "2026-12-25T00:32:39.924Z",
   "kind": "tracking-stale",
   "subject": "xr-flight-sim"
  },
@@ -206,7 +206,7 @@
   "status": "dismissed",
   "first_seen": "2026-12-24T23:57:32.548Z",
   "auto": true,
-  "last_seen": "2026-12-25T00:23:32.747Z",
+  "last_seen": "2026-12-25T00:35:04.857Z",
   "kind": "noise-downloaded",
   "subject": "c:/users/htsou/cascadeprojects/beamng-earth"
  },
@@ -222,7 +222,7 @@
   "status": "dismissed",
   "first_seen": "2026-12-25T00:15:18.933Z",
   "auto": true,
-  "last_seen": "2026-12-25T00:23:32.747Z",
+  "last_seen": "2026-12-25T00:35:04.857Z",
   "kind": "lane-checkout",
   "subject": "c:/users/htsou/cascadeprojects/semi-stage-sdk"
  },
@@ -230,7 +230,7 @@
   "status": "dismissed",
   "first_seen": "2026-12-25T00:15:18.933Z",
   "auto": true,
-  "last_seen": "2026-12-25T00:23:32.747Z",
+  "last_seen": "2026-12-25T00:35:04.857Z",
   "kind": "lane-checkout",
   "subject": "e:/cascadeprojects/nameguard-op"
  },
@@ -238,7 +238,7 @@
   "status": "dismissed",
   "first_seen": "2026-12-25T00:15:18.933Z",
   "auto": true,
-  "last_seen": "2026-12-25T00:23:32.747Z",
+  "last_seen": "2026-12-25T00:35:04.857Z",
   "kind": "lane-checkout",
   "subject": "e:/cascadeprojects/nameguard-sdk"
  },
@@ -246,7 +246,7 @@
   "status": "dismissed",
   "first_seen": "2026-12-25T00:15:18.933Z",
   "auto": true,
-  "last_seen": "2026-12-25T00:23:32.747Z",
+  "last_seen": "2026-12-25T00:35:04.857Z",
   "kind": "lane-checkout",
   "subject": "e:/osint-sentinal-workstation-op"
  },
@@ -254,7 +254,7 @@
   "status": "dismissed",
   "first_seen": "2026-12-25T00:15:18.933Z",
   "auto": true,
-  "last_seen": "2026-12-25T00:23:32.747Z",
+  "last_seen": "2026-12-25T00:35:04.857Z",
   "kind": "lane-checkout",
   "subject": "e:/rtx-audio-visualizer-op"
  },
@@ -262,8 +262,23 @@
   "status": "dismissed",
   "first_seen": "2026-12-25T00:15:18.933Z",
   "auto": true,
-  "last_seen": "2026-12-25T00:23:32.747Z",
+  "last_seen": "2026-12-25T00:35:04.857Z",
   "kind": "lane-checkout",
   "subject": "e:/rtx-audio-visualizer-sdk"
+ },
+ "4cf41c7acf": {
+  "status": "open",
+  "first_seen": "2026-12-25T00:31:02.539Z",
+  "last_seen": "2026-12-25T00:31:02.539Z",
+  "kind": "tracked-but-missing",
+  "subject": "thetester"
+ },
+ "591a0b8496": {
+  "status": "dismissed",
+  "first_seen": "2026-12-25T00:31:02.539Z",
+  "auto": true,
+  "last_seen": "2026-12-25T00:35:04.857Z",
+  "kind": "lane-checkout",
+  "subject": "c:/users/htsou/cascadeprojects/semi-stage-op"
  }
 }

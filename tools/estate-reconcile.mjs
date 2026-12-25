@@ -156,18 +156,23 @@ for (const vol of VOLUMES) {
 // dead on arrival. the ONLY honest match is the registry's own declared
 // repos.dev/public/sdk values: the tracking already knows its lanes,
 // the scanner just has to read them.
-const laneLookup = new Map();  // repo-name lowercase -> {entity, lane}
+const laneLookup = new Map();  // bare repo-name lowercase -> {entity, lane}
 for (const e of entries) {
   const r = e.repos ?? {};
   for (const lane of ['dev', 'op', 'public', 'sdk']) {
     const v = r[lane];
-    if (v) laneLookup.set(String(v).toLowerCase(), { entity: e.id, lane });
+    if (!v) continue;
+    // registry values may be org-qualified ('sentinal-systems/Semi-Stage-OP')
+    // or bare ('Semi-Stage-SDK'); physical dirs carry only the bare name,
+    // so index by the tail either way.
+    const bare = String(v).split('/').pop().toLowerCase();
+    laneLookup.set(bare, { entity: e.id, lane });
   }
 }
 
 for (const p of physical) {
   if (tracked.has(p)) continue;
-  const base = p.split('/').pop();
+  const base = p.split('/').pop().toLowerCase();
   const laneMatch = laneLookup.get(base);
   if (laneMatch) {
     add('lane-checkout', p, `the ${laneMatch.lane} lane of tracked entity '${laneMatch.entity}' - known multi-home structure, not a finding`);

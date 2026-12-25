@@ -78,3 +78,9 @@ if __name__ == '__main__':
     cmd = sys.argv[1] if len(sys.argv) > 1 else 'status'
     filt = sys.argv[2] if len(sys.argv) > 2 else ('java' if cmd in ('mute','unmute') else None)
     {'mute': mute, 'unmute': unmute, 'status': status}.get(cmd, status)(filt) if filt else {'mute': mute, 'unmute': unmute}.get(cmd, lambda f: status(None))(filt)
+
+# MANUAL REVERSAL (no tools, no agent, no memory - pure explorer):
+#   1. open  C:\Users\htsou\.devin\extensions\
+#   2. any folder ending in .estate-muted - rename it, delete the suffix
+#   3. stop the auto-plug forever: delete  shell:startup\estate-extplug.bat
+#   (or double-click Desktop\RESTORE-JAVA-EXTENSIONS.bat which does both)
