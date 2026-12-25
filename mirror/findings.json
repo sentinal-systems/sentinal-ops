@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T23:18:44.580Z",
+  "generated_at": "2026-12-25T00:08:54.849Z",
   "build": "b4cc6a7fbaebc40a1bcbdc7968883dd602513515",
   "host": "HAZACER",
   "findings": [
@@ -8,16 +8,16 @@
       "signature": "bb06b077c03dfdab",
       "summary": "8 entities diverge from atlas [8 atlas-stale] — worst: av-predecessors(157%,atlas-stale: 195022 indexed file(s) modified after the atlas scan — resca) windsurf-spikes(157%,atlas-stale: 195022 indexed file(s) modified after the atlas scan — resca) game-tooling(157%,atlas-stale: 195022 indexed file(s) modified after the atlas scan — resca) monitoring-siblings(157%,atlas-stale: 195022 indexed file(s) modified after the atlas scan — resca) osint-dashboards(157%,atlas-stale: 195022 indexed file(s) modified after the atlas scan — resca)",
       "first_seen": 1798085668476,
-      "last_seen": 1798154324575,
-      "seen_count": 6
+      "last_seen": 1798157334740,
+      "seen_count": 7
     },
     {
       "kind": "github-gaps",
       "signature": "9c86e84b7a2c40e0",
       "summary": "github: 0 unregistered repos, 29 undeclared-remote of 63",
       "first_seen": 1797023325947,
-      "last_seen": 1798154324575,
-      "seen_count": 202
+      "last_seen": 1798157334740,
+      "seen_count": 203
     },
     {
       "kind": "hw-ram-crit",
@@ -32,8 +32,8 @@
       "signature": "da8884a243f6ad33",
       "summary": "ops: 0 violations, 7 queue items open, 50 findings",
       "first_seen": 1798085668476,
-      "last_seen": 1798154324575,
-      "seen_count": 6
+      "last_seen": 1798157334740,
+      "seen_count": 7
     },
     {
       "kind": "proposal-emit",
