@@ -13,7 +13,11 @@ import { execSync } from 'node:child_process';
 const OPS = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')), '..');
 const REG = path.join(OPS, 'registry');
 const OUT_DIR = path.join(REG, 'audit');
-const VOLUMES = ['C:/Users/htsou', 'D:/', 'E:/', 'F:/'];
+// scan-scope canon (operator-law 2026-12-25): FIXED volumes only.
+// removable media (F: thumb-stick rotation) stays UNTRACKED by deliberate
+// verdict - inventory of rotating media is meaningless in a fixed registry.
+// per-stick fingerprinting is a separate chartered lane if it ever builds.
+const VOLUMES = ['C:/Users/htsou', 'D:/', 'E:/'];
 const CONTAINER_HINTS = /project|cascade|homelab|repos|code|dev/i;
 // exclusion canon (operator-law 2026-12-24): consumer content is not estate.
 // steam libraries, game installs, app stores, downloaded SDKs/runtimes are
@@ -146,8 +150,29 @@ for (const vol of VOLUMES) {
   if (!fs.existsSync(vol)) continue;
   for (const proj of walkContainers(vol)) physical.add(norm(proj));
 }
+// dev/op/sdk lane resolution (doctrine canon: three-lane release model).
+// lane repos carry ARBITRARY names (dev is often the plain product name -
+// rtx av's dev repo is 'AudioVisuliserDX12U') so pattern-matching names is
+// dead on arrival. the ONLY honest match is the registry's own declared
+// repos.dev/public/sdk values: the tracking already knows its lanes,
+// the scanner just has to read them.
+const laneLookup = new Map();  // repo-name lowercase -> {entity, lane}
+for (const e of entries) {
+  const r = e.repos ?? {};
+  for (const lane of ['dev', 'op', 'public', 'sdk']) {
+    const v = r[lane];
+    if (v) laneLookup.set(String(v).toLowerCase(), { entity: e.id, lane });
+  }
+}
+
 for (const p of physical) {
   if (tracked.has(p)) continue;
+  const base = p.split('/').pop();
+  const laneMatch = laneLookup.get(base);
+  if (laneMatch) {
+    add('lane-checkout', p, `the ${laneMatch.lane} lane of tracked entity '${laneMatch.entity}' - known multi-home structure, not a finding`);
+    continue;
+  }
   const prov = classifyProvenance(p);
   if (prov.cls === 'downloaded') {
     // re-acquirable by doctrine - never actionable, logged quietly for audit
@@ -243,7 +268,7 @@ const state = loadState();
 // kinds that never need operator verdicts: noise classes are auto-quiet by
 // doctrine (re-acquirable, expected). they stay in the report for audit but
 // never enter the actionable queue.
-const AUTO_QUIET = new Set(['noise-downloaded']);
+const AUTO_QUIET = new Set(['noise-downloaded', 'lane-checkout']);
 
 for (const f of findings) {
   f.fp = fp(f);
