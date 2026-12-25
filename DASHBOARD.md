@@ -1,6 +1,6 @@
 # SENTINAL SYSTEMS UK — Ops Dashboard
 
-_generated: 2026-12-25T01:29:19Z · 214 entities · 0 violations · 2 unverifiable_
+_generated: 2026-12-25T01:29:56Z · 214 entities · 0 violations · 1 unverifiable_
 
 ## PRODUCT
 
@@ -142,7 +142,7 @@ _generated: 2026-12-25T01:29:19Z · 214 entities · 0 violations · 2 unverifiab
 
 | Entity | State | Maturity | Ver | Next gate | Doctrine |
 |---|---|---|---|---|---|
-| The Unicorn (original audio visualiser) | archived | ★★★ | — | Resurrection per RESURRECTION.md law: core 21 modes done deep, oracle = awe r... | unverifiable |
+| The Unicorn (original audio visualiser) | archived | ★★★ | — | Resurrection per RESURRECTION.md law: core 21 modes done deep, oracle = awe r... | ok |
 | SphereVegas | archived | ★ | — | none | ok |
 | GMA | archived | ★ | — | none | ok |
 | Cascade (E: root) | archived | ★ | — | none | ok |
@@ -212,7 +212,6 @@ _generated: 2026-12-25T01:29:19Z · 214 entities · 0 violations · 2 unverifiab
 
 ## FINDINGS
 
-- **UNVERIFIABLE** `av-unicorn` [artifact-exists]: artifact missing: projucer logs mar 19-21: AVSk3, avT4, avT5, try6, Try8
 - **NOTE** `iamtheone` [local-path-exists]: working tree dirty (2 change(s))
 - **NOTE** `audiovisualizer-d` [local-path-exists]: working tree dirty (4 change(s))
 - **NOTE** `blender-pipeline` [local-path-exists]: working tree dirty (3 change(s))
@@ -220,7 +219,6 @@ _generated: 2026-12-25T01:29:19Z · 214 entities · 0 violations · 2 unverifiab
 - **UNVERIFIABLE** `sentinal-doctrine` [artifact-exists]: artifact missing: C:\Users\htsou\Desktop\sentinal-systems-BIBLE
 - **NOTE** `world-war-legion` [local-path-exists]: working tree dirty (1 change(s))
 - **NOTE** `hl-dx11` [local-path-exists]: working tree dirty (135 change(s))
-- **NOTE** `sentinal-ops` [local-path-exists]: working tree dirty (3 change(s))
 - **NOTE** `osint-global-os` [local-path-exists]: working tree dirty (13 change(s))
 - **NOTE** `beamng-earth` [local-path-exists]: working tree dirty (1 change(s))
 - **NOTE** `resonatex` [local-path-exists]: working tree dirty (1 change(s))
