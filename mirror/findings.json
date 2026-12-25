@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-25T01:51:45.030Z",
+  "generated_at": "2026-12-25T01:54:23.378Z",
   "build": "e8c75c2e3c717bcf28268e82270e4bfd2112581a",
   "host": "HAZACER",
   "findings": [
     {
       "kind": "estate-drift",
-      "signature": "c813ea13fe3204a2",
-      "summary": "4 entities diverge from atlas [4 index-missing-files] — worst: xr-screen-viewer(-98%,index-missing-files: atlas saw newer content (2026-12-21T11:31:16.7813522Z) than ) game-tooling(-23%,index-missing-files: atlas saw newer content (2026-12-25T01:38:33.0094180Z) than ) monitoring-siblings(-23%,index-missing-files: atlas saw newer content (2026-12-25T01:40:18.2281031Z) than ) osint-dashboards(-23%,index-missing-files: atlas saw newer content (2026-12-25T01:41:23.6230489Z) than )",
-      "first_seen": 1798163505015,
-      "last_seen": 1798163505015,
+      "signature": "2613a7f7ad2f04f7",
+      "summary": "4 entities diverge from atlas [1 index-missing-files, 3 umbrella-churn] — worst: xr-screen-viewer(-98%,index-missing-files: atlas saw newer content (2026-12-21T11:31:16.7813522Z) than ) game-tooling(null%,umbrella-churn: spans a container root - perpetual write churn makes drift c) monitoring-siblings(null%,umbrella-churn: spans a container root - perpetual write churn makes drift c) osint-dashboards(null%,umbrella-churn: spans a container root - perpetual write churn makes drift c)",
+      "first_seen": 1798163663367,
+      "last_seen": 1798163663367,
       "seen_count": 1
     },
     {
@@ -16,16 +16,16 @@
       "signature": "66466585a4cbaa80",
       "summary": "github: 0 unregistered repos, 28 undeclared-remote of 63",
       "first_seen": 1798161362832,
-      "last_seen": 1798163505015,
-      "seen_count": 3
+      "last_seen": 1798163663367,
+      "seen_count": 4
     },
     {
       "kind": "hw-disk-low",
       "signature": "fcf02f1c4872ea75",
       "summary": "C: down to 18gb free — the working drive is not the archive, migration or cleanup owed",
       "first_seen": 1798157758260,
-      "last_seen": 1798163505015,
-      "seen_count": 5
+      "last_seen": 1798163663367,
+      "seen_count": 6
     },
     {
       "kind": "hw-ram-crit",
@@ -40,8 +40,8 @@
       "signature": "ef8c40c9e3170144",
       "summary": "ops: 1 violations, 7 queue items open, 30 findings",
       "first_seen": 1798162378469,
-      "last_seen": 1798163505015,
-      "seen_count": 2
+      "last_seen": 1798163663367,
+      "seen_count": 3
     },
     {
       "kind": "proposal-emit",
