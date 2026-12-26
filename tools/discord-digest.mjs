@@ -125,10 +125,11 @@ const alertFindings = findings
   .filter((f) => ALERT_KIND_RE.test(f.kind || '') && !seenSigs.has(f.signature));
 
 // ── assemble alerts ──
+// shout lane = health + security only. repo drift is work churn — it
+// belongs in the daily digest, never an alert.
 const warnings = [];
 if (downServices.length) warnings.push(`service down: ${downServices.map((s) => s.replace('sentinal-', '')).join(', ')}`);
 if (publishStale) warnings.push(`ops data ${publishAgeH.toFixed(0)}h old`);
-if (repoDrift) warnings.push(`${dirtyRepos.length} repos have uncommitted work`);
 if (authFails.length)
   warnings.push(`${authFails.length} failed admin login(s) — user: ${[...new Set(authFails.map((f) => f.username))].join(', ') || '?'}`);
 for (const f of alertFindings)
@@ -179,6 +180,7 @@ if (MODE === 'alert') {
 }
 
 // ── daily summary — always posts ──
+if (repoDrift) warnings.push(`${dirtyRepos.length} repos have uncommitted work`);
 const embed = {
   title: `Sentinal Systems — ${warnings.length ? '⚠ ' : ''}daily ops digest`,
   description: warnings.length ? `**Warnings:** ${warnings.join(' · ')}` : 'all clear',
