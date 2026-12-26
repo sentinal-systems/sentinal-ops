@@ -29,6 +29,12 @@ const ALERT_KIND_RE = new RegExp(
   'i',
 );
 const WEBHOOK = process.env.DISCORD_ADMIN_WEBHOOK;
+// staff-chat pull: digest logs in as a dev-role staff user and reads
+// /admin/chat — chat is in-memory only (by design), so the API is the
+// only way to see it. Optional; skipped silently without creds.
+const API_BASE = process.env.DIGEST_API_BASE || 'http://127.0.0.1:8787';
+const STAFF_USER = process.env.DIGEST_STAFF_USER || '';
+const STAFF_PASS = process.env.DIGEST_STAFF_PASS || '';
 const MENTIONS = (process.env.DISCORD_MENTION_IDS || '')
   .split(',').map((s) => s.trim()).filter(Boolean).map((id) => `<@${id}>`).join(' ');
 
@@ -124,6 +130,36 @@ const seenSigs = new Set(alertState.sigs || []);
 const alertFindings = findings
   .filter((f) => ALERT_KIND_RE.test(f.kind || '') && !seenSigs.has(f.signature));
 
+// ── staff chat — "unread" = messages in the last 24h (no read state
+// exists; chat is in-memory only). Pulled via the API, not disk. ──
+let chatLine = null;
+if (STAFF_USER && STAFF_PASS) {
+  try {
+    const login = await fetch(`${API_BASE}/auth/login`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ username: STAFF_USER, password: STAFF_PASS }),
+    });
+    const cookie = (login.headers.getSetCookie?.() || [login.headers.get('set-cookie')])
+      .filter(Boolean)[0]?.split(';')[0];
+    if (!login.ok || !cookie) throw new Error(`login ${login.status}`);
+    const chatRes = await fetch(`${API_BASE}/admin/chat`, { headers: { cookie } });
+    if (!chatRes.ok) throw new Error(`chat ${chatRes.status}`);
+    const msgs = (await chatRes.json()).messages || [];
+    const fresh = msgs.filter((m) => Date.parse(m.at || 0) > dayAgo);
+    if (fresh.length) {
+      const perUser = {};
+      for (const m of fresh) perUser[m.user] = (perUser[m.user] || 0) + 1;
+      const last = fresh[fresh.length - 1];
+      const hhmm = new Date(last.at).toISOString().slice(5, 16).replace('T', ' ');
+      chatLine = `${fresh.length} new — ${Object.entries(perUser).map(([u, n]) => `${u} ×${n}`).join(', ')}`
+        + `\nlast: ${last.user} @ ${hhmm} UTC`;
+    } else {
+      chatLine = 'quiet (24h)';
+    }
+  } catch (e) { chatLine = `unreadable (${e.message})`; }
+}
+
 // ── assemble alerts ──
 // shout lane = health + security only. repo drift is work churn — it
 // belongs in the daily digest, never an alert.
@@ -192,6 +228,7 @@ const embed = {
     { name: 'Downloads (24h)', value: `${recent.length} new · ${downloads.length} total`, inline: true },
     { name: 'Ops registry', value: `${state.entities.length} entities\n${stateLine}\npublished ${publishAgeH !== null ? publishAgeH.toFixed(0) + 'h ago' : 'unknown'}`, inline: true },
     { name: 'Estate repos', value: repoLine, inline: true },
+    ...(chatLine ? [{ name: 'Staff chat', value: chatLine.slice(0, 1024), inline: true }] : []),
     { name: 'Top pages', value: topPaths.slice(0, 1024) },
     { name: 'Downloads by product (all time)', value: topProducts.slice(0, 1024) },
   ],
