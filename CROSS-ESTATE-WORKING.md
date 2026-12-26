@@ -1,101 +1,101 @@
-# Cross-Estate Working — second operator onboarding
+# Cross-Estate Working — the house workflow contract
 
-Prep doc for bringing a second person (Chazza) into estate work.
-Written 2026-12-26, reflects the estate as it actually runs today.
+Internal prep doc: how work is *supposed* to flow across the estate so
+it can be run deliberately instead of rediscovered each session.
+Written 2026-12-26 from the live machinery, not memory.
 
-## Who you are in the system
+## The estate in one picture
 
-| Identity | Where | Role |
-|---|---|---|
-| `Chazza` | sentinal-systems.uk staff login | `admin` — full admin dashboard, all gates |
-| `Hazza` | same | `master` — same access + operator authority |
-| `telemetry` | same | `dev` — machine login for the publisher, not a person |
+```
+hazacer (this PC)                    GitHub                  VPS (217.160.156.197)
+┌─────────────────────────┐   ┌──────────────────┐   ┌────────────────────────────┐
+│ CascadeProjects/        │   │ sentinal-systems │   │ sentinal-systems-api :8787 │
+│  sentinal-ops  ─────────┼──▶│  sentinal-ops    │──▶│  (site API+auth+telemetry) │
+│  sentinal-ops-atlas     │   │  web-current     │   │ sentinal-ops :8080 → /ops/ │
+│  sentinal-copilot :8890 │   │  + project repos │   │ sentinal-globe, archive,   │
+│  registry/journal/      │   └──────────────────┘   │ nginx, systemd timers      │
+│  ledger/queue/doctrine  │                          │                            │
+│ D:/Home Projects/       │   push-only ▶▶▶▶▶▶▶▶▶▶▶ │ /var/lib/estate-telemetry  │
+│  website, XRFlightSim   │   (estate → VPS only;    │ /var/lib/sentinal-ops      │
+│ E:/ big data (DEM/cook) │    VPS never reaches in) │ dist-ops-web/data          │
+└─────────────────────────┘                          └────────────────────────────┘
+```
 
-Login is at the site (`sentinal-systems.uk` → admin sign-in). Sessions
-are cookie-based, 7-day TTL, survive service restarts. Failed logins
-are logged (`username` + hashed IP) and now shout to the staff Discord
-within the hour — expect that if you fat-finger it.
+## The work cycle — every unit of work runs this loop
 
-## The surfaces you can reach
+1. **Pull** — work comes from `sentinal-ops/queue.json` (ranked pull-list,
+   operator-owned) or a direct operator directive. Not vibes.
+2. **Read first** — estate doctrine: when the operator points at existing
+   code, it is the answer key. Query the copilot daemon
+   (`127.0.0.1:8890`) before hand-scanning — it already indexed the
+   estate; re-deriving is waste and drift.
+3. **Work on the right branch** — website repo: `devin`. Everything
+   else: `main`/`master` direct is fine *locally*, but see the writer
+   rules below.
+4. **Commit → deploy → ledger, in that order.** A live change without
+   a same-day `sentinal-ops/ledger/` entry is the sin. Undeployed work
+   doesn't get ledgered.
+5. **Journal the why** — `journal-append.mjs`, kinds: decision / note /
+   handoff. Copilot ingests within the hour; the next session reads it.
+   Session closeout gets a `handoff` entry listing DONE+VERIFIED and
+   open threads.
 
-- **Admin dashboard** — `sentinal-systems.uk` admin area. Tabs incl.
-  Ops (registry), Atlas (estate map), Machines (live hardware vitals),
-  Chat, Downloads/Traffic. This is the read-mostly window into
-  everything.
-- **`/ops/` landing** — `sentinal-systems.uk/ops/?code=<ops code>`.
-  Four tiles: OPS (registry), ATLAS (estate map), COPILOT (agent
-  findings/usage/journal), MACHINES (hardware telemetry). Get the code
-  from Hazza — it lives in `/etc/sentinal-ops.env` on the VPS, never
-  in a repo.
-- **Staff Discord** — where the digest posts. Daily 09:00 UTC summary;
-  hourly *alert* lane only fires on real problems (service down, auth
-  failures, security findings). If you see a shout, it's real.
+## Writer rules (who can write where)
 
-## The estate layout (where things live)
+- **Website repo** (`sentinalsystems-web-current`): `devin` = staging,
+  `master` = outward truth. Promotion is manual + operator-only
+  (`DEPLOYMENT.md`). Deploy = build → scp dist → move old to
+  `dist.bak-YYYYMMDD` → verify → snapshot.
+- **sentinal-ops**: TWO writers — this checkout and the VPS (generated
+  data lands there too). `ops-sync.ps1` fetches `vps/main` and rebases
+  before pushing; origin has two push URLs (GitHub + VPS bare). Rebase
+   conflict = stop, resolve by hand, never force.
+- **VPS files**: `/etc/*.env`, sessions, state files — write once via
+  scripts, never hand-edit casually; scrypt hashes must be minted with
+  `node index.js --hash` ON the box (shell `$` expansion corrupts them).
+- **Runtime state stays out of git** — `telemetry/*.jsonl`,
+  `latest.json`, `publisher.out`, dist bundles are generated, not source.
 
-- **Workstation (hazacer)** — `C:/Users/htsou/CascadeProjects/` (ops
-  tooling, most projects), `D:/Home Projects/` (website, sims),
-  `E:/` (big data — DEM caches, cooker state).
-- **VPS** — `217.160.156.197`, user `charlie`. Services:
-  - `sentinal-systems-api` — site API + auth + telemetry ingest (:8787)
-  - `sentinal-ops` — the /ops/ surface (:8080 via nginx)
-  - `sentinal-globe`, `archive-proxy`, nginx in front of everything
-- **GitHub** — `sentinal-systems` org holds the shared remotes.
-  sentinal-ops pushes to BOTH GitHub and the VPS bare repo — every push
-  is two destinations.
+## The measurement layers — name your instrument
 
-## The rules that keep two people from breaking each other
+ops registry, atlas byte-scan, and copilot index are **three different
+instruments** born separately. File counts and scope verdicts will never
+agree across them. Rule: never compare numbers across layers without
+naming which instrument produced them. Unification is future scope
+(target: estate deployable on a second machine).
 
-These exist because they already bit us once each:
+## Automation that already runs — don't re-create it
 
-1. **`devin` branch is the work lane; `master` is what's live.** Agent
-   and human work lands on `devin`, accumulates, waits. Promotion to
-   `master` is a manual operator decision (see
-   `sentinal-systems-app/DEPLOYMENT.md`). Never push straight to
-   `master` on the website repo.
-2. **Two-writer git on sentinal-ops** — the VPS pulls periodically and
-   is a second writer (generated data). `ops-sync.ps1` fetches + rebases
-   onto `vps/main` before pushing. If the rebase conflicts, stop and
-   ask — don't force it.
-3. **Ledger rule** — any change that touches the live VPS or site gets
-   a same-day entry in `sentinal-ops/ledger/`. Order: commit → deploy →
-   ledger. Undeployed work doesn't get ledgered; unledgered deploys are
-   the sin.
-4. **queue.json is the work list** — `sentinal-ops/queue.json`, ranked
-   pull-order over open items. If you take one, say so; if you finish
-   one, mark it `done`. It's the coordination point between sessions,
-   agents, and people.
-5. **Journal is the memory** — `journal-append.mjs` writes entries
-   (decision / note / handoff). Copilot ingests them within the hour.
-   If you did something non-obvious, journal the *why*, not the what.
-6. **CSP trap** — anything under `/ops/` inherits
-   `script-src 'self'`: inline `<script>` is silently blocked. Ops-surface
-   pages use external `.js` files, always. (This cost a debugging
-   session on Dec 10.)
-7. **Push-only outward** — the estate pushes telemetry/mirror data TO
-   the VPS; the VPS never reaches in. Nothing on the VPS stores an
-   estate IP or callback. Keep it that way.
-8. **Stale is shown, never hidden** — the Machines panel greys stale
-   nodes rather than dropping them. If hazacer is off, its tile goes
-   grey. That's information, not a bug.
+| Unit | Where | Cadence | Does |
+|---|---|---|---|
+| `sentinal-vitals.timer` | VPS | 60s | VPS self-vitals → telemetry |
+| `sentinal-discord-alert.timer` | VPS | hourly | shout lane: service down, auth fails, security findings |
+| `sentinal-discord-digest.timer` | VPS | daily 09:00 UTC | full ops summary to staff Discord |
+| ops publish/pull | VPS | cron-ish | pulls sentinal-ops, regenerates dist data |
+| `hw_agent` + watchdog | hazacer | continuous | local vitals → `telemetry/latest.json` |
+| `hw_publisher.py` | hazacer | 60s | logs in as `telemetry`, POSTs vitals up, queues on failure |
 
-## What "your lane" means
+When hazacer is off: its tile greys (by design — stale shown never
+hidden), everything VPS-local keeps working.
 
-- **Site/admin work** → `sentinalsystems-web-current` repo, `devin`
-  branch. Build is `npm run build` in `sentinal-systems-app`.
-- **Ops tooling** → `sentinal-ops` repo (CascadeProjects). Two push
-   remotes; ops-sync handles the VPS side.
-- **Never touch** — `/etc/*.env` files on the VPS (credentials),
-   `publisher.creds`, sessions/state files. Runtime state
-   (`telemetry/*.jsonl`, `latest.json`, `publisher.out`) is gitignored
-   on purpose — don't add it back.
+## Staff identity map
 
-## If something's on fire
+- `Hazza` — master. `Chazza` — admin (password reset 2026-12-26).
+- `telemetry` — dev role, machine login for the publisher only.
+- `/ops/` surface has its own `?code=` gate (`/etc/sentinal-ops.env`) —
+  separate from site staff auth, deliberately.
 
-- Site down / weird → the Discord alert lane probably already shouted.
-- Service restart on VPS: `sudo systemctl restart <service>` — units
-  are `sentinal-ops`, `sentinal-systems-api`, `sentinal-globe`, nginx.
-- Rollback pattern for the site dist: previous build is kept as
-  `dist.bak-YYYYMMDD` next to live on the VPS. Swap back, done.
-- When in doubt: journal what you saw, ledger what you changed, and
-  leave the estate better-instrumented than you found it.
+## Known traps (the short list that keeps costing sessions)
+
+- **CSP**: `/ops/` inherits `script-src 'self'` — inline `<script>`
+  silently dies. External `.js` only, always.
+- **scp dist trap**: scp `dist/` into an existing remote `dist/`
+  nests `dist/dist/` → 403s. Upload to a fresh name, swap on the box.
+- **scrypt hashes**: never pass through shell interpolation (see above).
+- **urllib 4xx**: raises HTTPError — handle status in the publisher,
+  don't assume a response object.
+- **Detached processes**: use `Start-Process` on Windows; bash-
+  backgrounded children die with the shell.
+- **Second operator note**: Chazza's access is live. If he starts
+  working lanes, his writes go through the same rules — `devin` for the
+  site, queue.json for pull-order, ledger for anything live.

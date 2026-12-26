@@ -8,7 +8,7 @@
   shell $-expansion corrupted two earlier attempts; hash+params must be
   written with no shell interpolation in the path). Login verified 200
   via the real /api/auth/login endpoint. Role: admin.
-- New doc `CROSS-ESTATE-WORKING.md` — second-operator onboarding:
+- New doc `CROSS-ESTATE-WORKING.md` — house workflow contract:
   identities/roles, surfaces (admin dashboard, /ops/ tiles, Discord
   lanes), estate layout, the 8 working rules (branch model, two-writer
   git, ledger rule, queue.json, journal, CSP trap, push-only outward,
