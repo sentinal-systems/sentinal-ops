@@ -44,3 +44,14 @@ tampering/violations only.
 ## Tunables (env, /etc/sentinal-discord.env)
 - `DIGEST_AUTH_BURST_MINUTES` (70), `DIGEST_ALERT_KINDS` (regex source),
   `DIGEST_STALE_PUBLISH_HOURS` (48), `DIGEST_DIRTY_WARN_REPOS` (10).
+
+## Addendum — staff chat surfaced in the daily post
+Chat is in-memory only in the API (by design — restart clears it), so
+the digest can't read it from disk. Instead it logs in via the API as
+the dev-role `telemetry` user (`DIGEST_STAFF_USER/PASS` in
+/etc/sentinal-discord.env) and GETs /admin/chat. Daily embed now has a
+"Staff chat" field: 24h count, per-sender breakdown, last message stamp.
+No message text leaves the box — sanitized egress preserved. Skips
+silently if creds absent. Verified end-to-end: `daily posted (204)`
+with the field populated. Note: service restart clears chat — "unread"
+evaporates with the process; inherent to the in-memory design.
