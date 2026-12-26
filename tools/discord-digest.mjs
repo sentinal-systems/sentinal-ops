@@ -1,23 +1,33 @@
 #!/usr/bin/env node
-// discord-digest — posts a sanitized ops summary to the staff Discord
-// webhook when something changed since the last post. Runs hourly on
-// the VPS via sentinal-discord-digest.timer.
+// discord-digest — two lanes to the staff Discord webhook:
+//   --daily   posts the full once-a-day ops summary (averages/24h stats).
+//             Runs via sentinal-discord-digest.timer (OnCalendar daily).
+//   --alert   hourly security/health check — posts ONLY on shout-worthy
+//             conditions: service down, auth-failure bursts, security-kind
+//             findings, stale publish, repo drift. Runs via
+//             sentinal-discord-alert.timer. Routine churn never posts.
 // Requires DISCORD_ADMIN_WEBHOOK in the environment (env file only —
 // never committed). Optional DISCORD_MENTION_IDS = comma-separated
-// user IDs to ping on change/alert posts. Output content is
-// sanitized: no server paths, no IPs, no secrets.
+// user IDs to ping on alert posts. Output content is sanitized:
+// no server paths, no IPs, no secrets.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname } from 'node:path';
-import { createHash } from 'node:crypto';
 import { execSync } from 'node:child_process';
+
+const MODE = process.argv[2] === 'alert' ? 'alert' : 'daily';
 
 const OPS_DIR = process.env.OPS_DATA_DIR || '/opt/sentinal-ops/web/dist-ops-web/data';
 const API_DATA = process.env.API_DATA_JSON || '/var/lib/sentinal-systems-api/data.json';
 const ACCESS_LOG = process.env.NGINX_ACCESS_LOG || '/var/log/nginx/access.log';
 const STATE_FILE = process.env.DIGEST_STATE_FILE || '/var/lib/sentinal-ops/discord-digest-state.json';
-const HEARTBEAT_HOURS = +(process.env.DIGEST_HEARTBEAT_HOURS || 24);
 const STALE_PUBLISH_HOURS = +(process.env.DIGEST_STALE_PUBLISH_HOURS || 48);
 const DIRTY_WARN_REPOS = +(process.env.DIGEST_DIRTY_WARN_REPOS || 10);
+const AUTH_BURST_MINUTES = +(process.env.DIGEST_AUTH_BURST_MINUTES || 70);
+// finding kinds that warrant an immediate shout (comma-separated regex source)
+const ALERT_KIND_RE = new RegExp(
+  process.env.DIGEST_ALERT_KINDS || 'violation|tamper|integrity|check-error|auth|injection',
+  'i',
+);
 const WEBHOOK = process.env.DISCORD_ADMIN_WEBHOOK;
 const MENTIONS = (process.env.DISCORD_MENTION_IDS || '')
   .split(',').map((s) => s.trim()).filter(Boolean).map((id) => `<@${id}>`).join(' ');
@@ -80,7 +90,7 @@ const svcLine = services.map((s) => {
   const st = svcStatus(s);
   return `${st === 'active' ? '🟢' : '🔴'} ${s.replace('sentinal-', '')}`;
 }).join('  ');
-const unhealthy = services.some((s) => svcStatus(s) !== 'active');
+const downServices = services.filter((s) => svcStatus(s) !== 'active');
 const publishStale = publishAgeH !== null && publishAgeH > STALE_PUBLISH_HOURS;
 
 // ── estate repo coverage (git drift metric) ──
@@ -96,52 +106,82 @@ const repoLine = repos.length
   ? `${repos.length} tracked · ${dirtyRepos.length} dirty (${dirtyFiles} files)`
   : 'no atlas data';
 
-// ── change detection + delta text ──
-const snap = {
-  published,
-  entities: state.entities.length,
-  byState,
-  downloadsTotal: downloads.length,
-  lastDownload: downloads[downloads.length - 1]?.timestamp || null,
-  repoCount: repos.length,
-  dirtyRepoCount: dirtyRepos.length,
-};
-const signature = createHash('sha256').update(JSON.stringify(snap)).digest('hex').slice(0, 16);
-
+// ── security signals ──
 const prev = read(STATE_FILE) || {};
-const diffs = [];
-if (prev.snapshot) {
-  if (prev.snapshot.published !== snap.published) diffs.push('ops republished');
-  if (snap.downloadsTotal > prev.snapshot.downloadsTotal)
-    diffs.push(`+${snap.downloadsTotal - prev.snapshot.downloadsTotal} download(s)`);
-  if (snap.entities !== prev.snapshot.entities)
-    diffs.push(`entities ${prev.snapshot.entities} → ${snap.entities}`);
-  if (JSON.stringify(prev.snapshot.byState) !== JSON.stringify(snap.byState)
-      && snap.entities === prev.snapshot.entities) diffs.push('entity states shifted');
-  if (snap.dirtyRepoCount !== prev.snapshot.dirtyRepoCount)
-    diffs.push(`dirty repos ${prev.snapshot.dirtyRepoCount} → ${snap.dirtyRepoCount}`);
-  if (snap.repoCount !== prev.snapshot.repoCount)
-    diffs.push(`repos ${prev.snapshot.repoCount} → ${snap.repoCount}`);
-}
-const stale = !prev.postedAt || (Date.now() - Date.parse(prev.postedAt)) > HEARTBEAT_HOURS * 3600000;
-const changed = prev.signature !== signature;
-const isHeartbeat = !changed && stale;
-const reason = changed ? (diffs.join(' · ') || 'changes detected') : isHeartbeat ? 'scheduled heartbeat' : null;
+const alertState = prev.alert || {};
 
-if (!reason && !unhealthy && !publishStale && !repoDrift) {
-  console.log('no changes — staying quiet');
-  process.exit(0);
-}
+// failed admin logins since the last alert check
+const authCut = Date.now() - AUTH_BURST_MINUTES * 60000;
+const authAfter = Date.parse(alertState.authMarker || 0) || 0;
+const authFails = (Array.isArray(api.authFailures) ? api.authFailures : [])
+  .filter((f) => Date.parse(f.time || 0) > Math.max(authCut, authAfter));
+const authNewest = authFails.length ? authFails[authFails.length - 1].time : null;
 
+// new security-kind findings since last alert (dedupe by signature)
+const mirror = read(`${OPS_DIR}/mirror.json`) || {};
+const findings = mirror.findings?.findings || mirror.findings?.entries || [];
+const seenSigs = new Set(alertState.sigs || []);
+const alertFindings = findings
+  .filter((f) => ALERT_KIND_RE.test(f.kind || '') && !seenSigs.has(f.signature));
+
+// ── assemble alerts ──
 const warnings = [];
-if (unhealthy) warnings.push('service down');
+if (downServices.length) warnings.push(`service down: ${downServices.map((s) => s.replace('sentinal-', '')).join(', ')}`);
 if (publishStale) warnings.push(`ops data ${publishAgeH.toFixed(0)}h old`);
 if (repoDrift) warnings.push(`${dirtyRepos.length} repos have uncommitted work`);
+if (authFails.length)
+  warnings.push(`${authFails.length} failed admin login(s) — user: ${[...new Set(authFails.map((f) => f.username))].join(', ') || '?'}`);
+for (const f of alertFindings)
+  warnings.push(`finding ${f.kind}: ${String(f.summary || '').replace(/\s+/g, ' ').slice(0, 140)}`);
 
+// ── post ──
+const post = async (embed, mention) => {
+  const res = await fetch(WEBHOOK, {
+    method: 'POST',
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ content: mention && MENTIONS ? MENTIONS : undefined, embeds: [embed] }),
+  });
+  console.log(`${MODE} ${res.ok ? 'posted' : 'failed'} (${res.status})`);
+  return res.ok;
+};
+
+const saveState = () => {
+  try {
+    mkdirSync(dirname(STATE_FILE), { recursive: true });
+    writeFileSync(STATE_FILE, JSON.stringify({
+      snapshot: { published, entities: state.entities.length, downloadsTotal: downloads.length },
+      postedAt: new Date().toISOString(),
+      alert: {
+        sigs: [...seenSigs, ...alertFindings.map((f) => f.signature)].slice(-500),
+        authMarker: authNewest || alertState.authMarker || null,
+      },
+    }));
+  } catch (e) { console.log(`state write failed: ${e.message}`); }
+};
+
+if (MODE === 'alert') {
+  if (!warnings.length) {
+    console.log('alert check clean — staying quiet');
+    // still persist seen sigs so old findings don't pile into a later alert
+    saveState();
+    process.exit(0);
+  }
+  const embed = {
+    title: 'Sentinal Systems — ops alert',
+    description: `**${warnings.length} alert(s):**\n${warnings.map((w) => `• ${w}`).join('\n')}`,
+    color: 0xe74c3c,
+    timestamp: new Date().toISOString(),
+    fields: [{ name: 'Services', value: svcLine }],
+  };
+  const ok = await post(embed, true);
+  if (ok) saveState();
+  process.exit(ok ? 0 : 1);
+}
+
+// ── daily summary — always posts ──
 const embed = {
-  title: `Sentinal Systems — ${warnings.length ? '⚠ ' : ''}ops digest`,
-  description: [reason || 'health alert', warnings.length ? `**Warnings:** ${warnings.join(' · ')}` : null]
-    .filter(Boolean).join('\n'),
+  title: `Sentinal Systems — ${warnings.length ? '⚠ ' : ''}daily ops digest`,
+  description: warnings.length ? `**Warnings:** ${warnings.join(' · ')}` : 'all clear',
   color: warnings.length ? 0xe74c3c : 0x4f8cff,
   timestamp: new Date().toISOString(),
   fields: [
@@ -154,23 +194,6 @@ const embed = {
     { name: 'Downloads by product (all time)', value: topProducts.slice(0, 1024) },
   ],
 };
-
-// ping on changes + alerts; heartbeats stay silent
-const content = (!isHeartbeat || warnings.length) && MENTIONS ? MENTIONS : undefined;
-
-const res = await fetch(WEBHOOK, {
-  method: 'POST',
-  headers: { 'content-type': 'application/json' },
-  body: JSON.stringify({ content, embeds: [embed] }),
-});
-console.log(`digest ${res.ok ? 'posted' : 'failed'} (${res.status}) — ${reason || 'health alert'}`);
-
-if (res.ok) {
-  try {
-    mkdirSync(dirname(STATE_FILE), { recursive: true });
-    writeFileSync(STATE_FILE, JSON.stringify({
-      signature, snapshot: snap, postedAt: new Date().toISOString(),
-    }));
-  } catch (e) { console.log(`state write failed: ${e.message}`); }
-}
-process.exit(res.ok ? 0 : 1);
+const ok = await post(embed, warnings.length > 0);
+if (ok) saveState();
+process.exit(ok ? 0 : 1);
