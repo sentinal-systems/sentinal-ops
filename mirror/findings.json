@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:08:40.644Z",
+  "generated_at": "2026-12-26T01:05:33.042Z",
   "build": "7616b9bc9c20148086e9fa86a8b3f389240fa88d",
   "host": "HAZACER",
   "findings": [
@@ -8,16 +8,16 @@
       "signature": "e230fdd62a218381",
       "summary": "4 entities diverge from atlas [1 remote-behind, 3 umbrella-churn] — worst: beamng-earth(-5%,remote-behind: sentinal-systems/BeamNG.Earth default branch has commits the) game-tooling(null%,umbrella-churn: spans a container root - perpetual write churn makes drift c) monitoring-siblings(null%,umbrella-churn: spans a container root - perpetual write churn makes drift c) osint-dashboards(null%,umbrella-churn: spans a container root - perpetual write churn makes drift c)",
       "first_seen": 1798224563443,
-      "last_seen": 1798243720319,
-      "seen_count": 13
+      "last_seen": 1798247133034,
+      "seen_count": 14
     },
     {
       "kind": "github-gaps",
       "signature": "66466585a4cbaa80",
       "summary": "github: 0 unregistered repos, 28 undeclared-remote of 63",
       "first_seen": 1798161362832,
-      "last_seen": 1798243720319,
-      "seen_count": 40
+      "last_seen": 1798247133034,
+      "seen_count": 41
     },
     {
       "kind": "hw-disk-low",
@@ -40,16 +40,16 @@
       "signature": "2f704b2d9b5fadff",
       "summary": "ollama unreachable — recall degraded to FTS-only, dispatch/embeddings impaired. start the service or accept degraded cognition",
       "first_seen": 1798225723007,
-      "last_seen": 1798243720319,
-      "seen_count": 12
+      "last_seen": 1798247133034,
+      "seen_count": 13
     },
     {
       "kind": "ops-digest",
       "signature": "a1e4393d13d87c3e",
       "summary": "ops: 1 violations, 7 queue items open, 33 findings",
       "first_seen": 1798222609229,
-      "last_seen": 1798243720319,
-      "seen_count": 15
+      "last_seen": 1798247133034,
+      "seen_count": 16
     },
     {
       "kind": "proposal-emit",
