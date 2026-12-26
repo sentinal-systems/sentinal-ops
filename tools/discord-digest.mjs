@@ -14,7 +14,7 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { execSync } from 'node:child_process';
 
-const MODE = process.argv[2] === 'alert' ? 'alert' : 'daily';
+const MODE = /^--?alert$/.test(process.argv[2] || '') ? 'alert' : 'daily';
 
 const OPS_DIR = process.env.OPS_DATA_DIR || '/opt/sentinal-ops/web/dist-ops-web/data';
 const API_DATA = process.env.API_DATA_JSON || '/var/lib/sentinal-systems-api/data.json';
