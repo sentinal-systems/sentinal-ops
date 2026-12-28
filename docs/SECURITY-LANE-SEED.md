@@ -137,3 +137,52 @@ the honest properties of one-skull purple:
    understood from estate work (the torn-read race is candidate zero)
 4. first external engagement: one narrow-scope program, treated as
    reconnaissance of the landscape, income irrelevant
+
+## Legitimate channels (researched 2026-12-28, verified current)
+
+OPERATOR CONSTRAINTS: minimal registration, paid on proof of results.
+NOT the certification-industrial route (CREST bodies, employment-style
+vetting, ongoing bureaucracy). this constraint SELECTS the channel:
+bug bounty platforms ARE the proof-of-results economy - no cv, no
+certs, no interviews. valid finding = payment. the only registration
+is one-time id verification, which is money-transmission law not
+gatekeeping, then the platforms are pure meritocracy. contrast:
+contracted pentesting (crest, insurance, client relationships) and
+vetted communities (synack/cobalt) are exactly the gated shape being
+avoided - deprioritized accordingly.
+
+THE PLATFORMS:
+- Intigriti: european, beginner-friendly flow, eu/uk-heavy programs.
+  natural first platform for a uk operator
+- HackerOne: largest. vdps (unpaid, track-record building) vs bbps
+  (paid). reputation/signal/impact scores gate private programs - an
+  internal trust ladder, note the estate rhyme. hacktivity feed =
+  public disclosed reports, the best free curriculum. id verification
+  (18+, physical id, ~72h) required for payouts; pseudonyms fine
+- Bugcrowd: second major, some exclusive programs
+- YesWeHack: european, regulated industries
+- Open Bug Bounty: non-profit - recognition not money, FAILS the
+  paid-on-proof constraint. deprioritized
+
+THE UK LEGAL FRAME - the part us guides skip, NON-NEGOTIABLE:
+- Computer Misuse Act 1990: unauthorized access criminal (s1),
+  unauthorized impairment (s3). custodial. NO explicit statutory
+  good-faith defense in uk law yet (us has had one since 2022)
+- the scope document is your authorization - but implied authorization
+  is UNTESTED in uk courts. practical protection = explicit written
+  scope + strict adherence + responsible disclosure, nothing less
+- december 2025: government formally announced CMA review toward
+  explicit researcher protections. until passed: discipline is the
+  only shield. scope docs banked in the estate ledger BEFORE any
+  testing - machine-legible authorization is the entire legal position
+- ncsc runs its own vdp on hackerone - the government itself uses
+  these platforms. mainstream legitimacy, not fringe
+
+ENTRY SEQUENCE when the lane activates:
+1. intigriti + hackerone accounts, id verification done early (72h lag)
+2. portswigger web security academy (free, uk, gold standard) +
+   hackthebox/tryhackme as legal practice - zero authorization ambiguity
+3. hacktivity as curriculum: read disclosed reports daily for a month
+   before firing a single probe
+4. vdps first (reputation), then first narrow-scope paid program
+   treated as reconnaissance. income follows the ladder
