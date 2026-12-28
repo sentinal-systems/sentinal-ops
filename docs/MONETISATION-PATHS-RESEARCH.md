@@ -118,3 +118,31 @@ Next decision for operator: whether Path A packaging gets scoped
 (what exactly is the paid tier, what stays free) or whether the sim
 lane keeps priority and monetisation waits for the fabric/sim.
 This research does not recommend — it enumerates.
+
+## Addendum 2026-12-28 — sponsor placements lane (vps, ~90-day horizon)
+
+operator direction: apps = NO marketing, ever. the website MAY carry thin
+marketing boxes/banners/placements that sponsors pay us for directly,
+positioned once footfall justifies it (~90 days out).
+
+KEY FINDING - the existing privacy policy already permits the right shape:
+policy 6 (Cookies) bans third-party analytics/advertising COOKIES, not
+advertising itself. direct-sold static placements served first-party from
+our own vps are compliant as written. ad networks (surveillance ad-tech)
+are correctly banned and unwanted anyway - they take the margin AND the
+data, tenant-not-vendor in our own house.
+
+the estates version is the premium version: tracker-free direct sponsorships
+are what privacy-conscious audiences pay attention to and what credible
+sponsors pay MORE for. click/exposure measurement can reuse the existing
+anonymous download-tracking pattern (aggregate counts, hourly rounding,
+nothing correlatable) - fully consistent with sections 1-6.
+
+TODO when the lane activates:
+- one clarifying sentence in policy 6 separating advertising cookies
+  (banned) from direct first-party sponsor placements (permitted)
+- placement inventory decision: which pages/zones, how many, sizes
+- rate card needs footfall evidence - the anonymous stats pipeline
+  already collecting provides it; ~90 days of data = the rate justification
+- sponsor vetting rules belong to the operator (values-first: who we will
+  and wont carry)
