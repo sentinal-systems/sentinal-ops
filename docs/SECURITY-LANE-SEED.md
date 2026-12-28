@@ -4,6 +4,28 @@ status: PARKED SEED, deliberately simmering. not a build order.
 written 2026-12-28 from operator discussion. rules of engagement first,
 capability second - consistent with estate red-line doctrine.
 
+## STRUCTURE: two distinct bodies (operator correction, same evening)
+
+WHITE HAT LANE - the external one. true white-hat: sanctioned breaching
+of EXTERNAL systems/standards for their security benefit, in monitored
+and recorded fashion. revenue-shaped even if never fully public. the
+work is challenge-shaped. the group is initially just the operator.
+estate-BOUND: branding, ledger, evidence chain, infrastructure all live
+in the house even when the engagements are external.
+
+PURPLE FUNCTION - the in-house one. internal security: self-test,
+hardening, mac-node-as-adversary ideas. related but SEPARATE - feeds
+the external lanes competence without being the lane itself.
+
+AGENT-DIRECTABILITY REQUIREMENT: the lane must be directable through
+the agent layer without reflexive locks jamming legitimate work. the
+answer is NOT removing safeguards - it is making authorization
+machine-legible: scope documents and engagement authorization banked
+in the estate ledger as verifiable artifacts. consent evidenced in
+writing is what separates professional testing from intrusion - the
+estates monitored-and-recorded discipline IS the unlock mechanism.
+the locks open with the right key rather than being bypassed.
+
 ## The proposition: integration, not competition
 
 the security lane does not need its own time budget. it feeds off work
