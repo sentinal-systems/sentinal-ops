@@ -68,9 +68,15 @@ if (all.length === 0) {
 }
 lines.push('reminder: your only native clock is this injection. for fresh time mid-session query http://127.0.0.1:8890/time (copilot) or re-derive from file timestamps - never guess durations.')
 
-process.stdout.write(JSON.stringify({
-  hookSpecificOutput: {
-    hookEventName: 'SessionStart',
-    additionalContext: lines.join('\n'),
-  },
-}))
+// dual mode: --plain for mid-session glances (the pocket watch),
+// hook JSON for the SessionStart injection (the alarm clock)
+if (process.argv.includes('--plain')) {
+  process.stdout.write(lines.join('\n') + '\n')
+} else {
+  process.stdout.write(JSON.stringify({
+    hookSpecificOutput: {
+      hookEventName: 'SessionStart',
+      additionalContext: lines.join('\n'),
+    },
+  }))
+}
