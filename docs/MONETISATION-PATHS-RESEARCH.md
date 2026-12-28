@@ -76,6 +76,16 @@ stability commitments) — real work, and premature if the user-facing
 quality isn't there. pi-ai is closest to ready because it was BORN
 standalone-documented.
 
+CORRECTION (operator challenge, same day, sustained): pi-ai is NOT
+chargeable and ranking it so was loose scope. it is assembly instructions
+for other peoples parts - copyable at zero cost, therefore free-shaped
+by nature. correct classification: a FOOTFALL INSTRUMENT, designed
+freeware. THE GENERAL LAW the challenge exposed: nobody charges for
+information, they charge for OPERATION - continuously-run capability
+the customer cannot regenerate themselves. the copyable/operated test:
+copyable = free-shaped, operated = charge-shaped. if the local-ai lane
+ever charges it is the owned operational layer, not any build document.
+
 ### PATH C — content as accelerant, not product (free, immediate)
 The verification-first methodology and forensic engineering content
 (the dirt town autopsy IS a compelling artifact) as public writing.
