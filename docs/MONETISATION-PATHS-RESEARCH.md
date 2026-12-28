@@ -142,7 +142,15 @@ TODO when the lane activates:
 - one clarifying sentence in policy 6 separating advertising cookies
   (banned) from direct first-party sponsor placements (permitted)
 - placement inventory decision: which pages/zones, how many, sizes
-- rate card needs footfall evidence - the anonymous stats pipeline
-  already collecting provides it; ~90 days of data = the rate justification
+- rate card needs footfall evidence - CORRECTED 2026-12-28 same day:
+  the validated baseline ALREADY EXISTS. stats ran 90+ days, device
+  exclusion was proven BEFORE the counter reset, so current numbers
+  (150 uniques/30d organic) are real strangers not test noise.
+  downloads are the one soft metric: scales with our own release
+  testing (inflates), partially offset by github-hosted binaries
+  bypassing first-party counting (deflates). fix before any rate card:
+  counted redirect or first-party hosting for all binaries, plus
+  release-test window exclusion. the 90-day horizon is therefore about
+  footfall GROWTH making placements worth selling, not data collection
 - sponsor vetting rules belong to the operator (values-first: who we will
   and wont carry)
