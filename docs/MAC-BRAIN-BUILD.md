@@ -135,3 +135,21 @@ git IS the cross-network substrate, same as canon always said:
 4. airgap toggle exercised both directions and journaled
 5. survives a reboot unattended (launchd + pmset proven)
 6. one full week always-on without operator intervention
+
+## The round-trip canon (operator 2026-12-28) - this lane is bidirectional
+
+the mac is not just a verification satellite: it is the V2 PROVING GROUND.
+the main rig keeps running v1 as the known-good baseline - untouched,
+stable, serving. the unified ops/atlas/copilot brain (v2 architecture)
+gets built and proven on the mac against real workloads and real sync.
+when v2 proves out, it comes BACK to the main rig as a promotion, not a
+rewrite: v1 baselines are already measured, so v2s improvement is
+demonstrable rather than claimed. blue-green deployment at estate scale -
+the spare-path instinct applied to the brain itself. the experiment can
+never cost the working system, because the working system never stops.
+
+unification note: copilot already INGESTS registry/atlas (read-only).
+full unification in v2 means deciding what the one brain actually is -
+ingest-and-project (current) vs deeper consolidation. that decision is
+deliberately deferred to the mac build itself: prove the shape on the
+spare path, then write down what was learned.
