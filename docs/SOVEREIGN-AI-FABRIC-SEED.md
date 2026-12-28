@@ -97,3 +97,28 @@ distributed work; wrong for interactive control, which stays subnet-local.
 - single-player-first analogue: in-house tier is the proving ground,
   public tier ships only what in-house has already verified
 - does not preempt the sim lane or any spine work. parked seed.
+
+## The world-spine corollary (operator canon 2026-12-28)
+
+The name is the tell: sentinel, one vowel from sentience — the dream held
+at arm's length. Viewpoints, not sentience. But IF machine cognition is
+ever achieved, it cannot be born into raw real-world output. A mind
+theorising about reality it cannot verify is an oracle guessing. It
+needs first a closed world where ground truth is KNOWN — every cause,
+every effect, every conserved quantity measurable because we wrote the
+conservation laws ourselves.
+
+**The globe is that world.** Terrain obeying mass conservation, physics
+ticking deterministically, weather replayable exactly — a proto-mind of
+woven thin nodes can form theories inside it and have them PROVEN or
+BROKEN against known truth. Then the delta between what works in the
+spine and what the real world demands IS the implementation spec:
+sensors, actuators, tolerances, latencies fall out of measured divergence
+instead of upfront imagination.
+
+This makes the estate's existing canons retroactively load-bearing:
+mass conservation, entries-parsed-never-fabricated, validation culture —
+they are not quality discipline, they are what makes the globe a truthful
+world worth theorising in. **A world spine that lies to its inhabitants
+is worse than no world.** The fabric is the cognition-weaving; the globe
+is the world it weaves within. Two lanes, one organism.
