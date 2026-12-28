@@ -49,6 +49,42 @@ the estate already does, and feeds back into it. positioning strategy:
    the layers the swarm cannot see
 ```
 
+## The bidirectional correction (operator, same day - the first scope was thin)
+
+the lane is NOT a pipeline (offense-learn then defense-apply). it is
+bidirectional in two senses at once:
+
+1. offense <-> defense is a LOOP not a progression: every defensive
+   design immediately suggests its own attack; every attack insight
+   rewrites defensive posture. purple-team reality - the two inform
+   each other continuously. the lane has no phases, it has a flywheel
+
+2. estate <-> lane is ALSO bidirectional: security tools are estate
+   products waiting to happen. defcon-0us-anticheat ALREADY EXISTS in
+   the registry - the lane is partially active and was uncounted in the
+   first scope. lab findings become hardening for our own surfaces,
+   techniques become features, write-ups become footfall
+
+## The purple-team shape of a solo estate (operator framing)
+
+white-hat properly defined: legitimately attempting to breach external
+systems/standards in a MONITORED AND RECORDED fashion for their security
+benefit. the in-house version is purple team - and in a solo estate it
+is one skull playing red and blue both.
+
+the honest properties of one-skull purple:
+- ADVANTAGE: the tightest possible feedback loop in existence. zero
+  communication loss, zero handoff cost, perfect information both sides.
+  and the estate is natively built for the monitored-and-recorded part:
+  the ledger/telemetry IS the evidence pipeline most teams have to build
+- LIMITATION: you cannot truly surprise yourself - self-attack has a
+  blind-spot problem because attacker and defender share assumptions.
+  partial mitigations: execute attack playbooks sourced EXTERNALLY
+  (public techniques you didnt invent), time-delayed attacks (write the
+  plan, shelve it, execute when the details have faded), eventually the
+  mac-verify node as a semi-independent adversary - a second viewpoint
+  with different failure modes than the skull that wrote the defense
+
 ## Relationship to existing lanes
 
 - sim lane / monetisation stay PRIMARY. this lane is additive or nothing
