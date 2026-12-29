@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-29T20:16:09.166Z",
+  "generated_at": "2026-12-29T20:48:34.495Z",
   "build": "21c7e32f9ad907196573df03b64e9fa878ced19d",
   "host": "HAZACER",
   "findings": [
     {
       "kind": "estate-drift",
-      "signature": "c9d0aa976e8e963b",
-      "summary": "8 entities diverge from atlas [4 atlas-stale, 1 remote-behind, 3 umbrella-churn] — worst: win11-lean(22%,atlas-stale: 6 indexed file(s) modified after the atlas scan — rescan atl) sentinal-ops(8%,atlas-stale: 29 indexed file(s) modified after the atlas scan — rescan at) gameproject-scaffolder(8%,atlas-stale: 2 indexed file(s) modified after the atlas scan — rescan atl) beamng-earth(-5%,remote-behind: sentinal-systems/BeamNG.Earth default branch has commits the) sentinal-copilot(5%,atlas-stale: 10 indexed file(s) modified after the atlas scan — rescan at)",
-      "first_seen": 1798506806288,
-      "last_seen": 1798575368973,
-      "seen_count": 5
+      "signature": "064f8c12abe757d3",
+      "summary": "7 entities diverge from atlas [4 atlas-stale, 3 umbrella-churn] — worst: win11-lean(22%,atlas-stale: 6 indexed file(s) modified after the atlas scan — rescan atl) sentinal-ops(8%,atlas-stale: 29 indexed file(s) modified after the atlas scan — rescan at) gameproject-scaffolder(8%,atlas-stale: 2 indexed file(s) modified after the atlas scan — rescan atl) sentinal-copilot(5%,atlas-stale: 10 indexed file(s) modified after the atlas scan — rescan at) game-tooling(null%,umbrella-churn: spans a container root - perpetual write churn makes drift c)",
+      "first_seen": 1798577314474,
+      "last_seen": 1798577314474,
+      "seen_count": 1
     },
     {
       "kind": "github-gaps",
       "signature": "4a8baac1fcb44dfc",
       "summary": "github: 2 unregistered repos, 30 undeclared-remote of 66",
       "first_seen": 1798430762548,
-      "last_seen": 1798575368973,
-      "seen_count": 25
+      "last_seen": 1798577314474,
+      "seen_count": 26
     },
     {
       "kind": "hw-disk-low",
@@ -30,18 +30,18 @@
     {
       "kind": "hw-ram-crit",
       "signature": "81b5f3c841fd1e3d",
-      "summary": "ram at 99.3% (15.6/15.7gb) — machine-critical territory, lockup risk. top offender: llama-server.exe",
+      "summary": "ram at 96.3% (15.1/15.7gb) — machine-critical territory, lockup risk. top offender: Devin.exe",
       "first_seen": 1798065938222,
-      "last_seen": 1798478871618,
-      "seen_count": 12
+      "last_seen": 1798577314474,
+      "seen_count": 13
     },
     {
       "kind": "ops-digest",
       "signature": "a1e4393d13d87c3e",
       "summary": "ops: 1 violations, 7 queue items open, 33 findings",
       "first_seen": 1798222609229,
-      "last_seen": 1798575368973,
-      "seen_count": 94
+      "last_seen": 1798577314474,
+      "seen_count": 95
     },
     {
       "kind": "proposal-emit",
