@@ -4,7 +4,7 @@
 // prints hookSpecificOutput JSON on stdout for the SessionStart hook.
 // compute-on-read from immutable append-only history; entries parsed, never fabricated.
 
-import { readdirSync, readFileSync, existsSync } from 'node:fs'
+import { readdirSync, readFileSync, existsSync, mkdirSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 
 const JOURNAL_DIR = resolve('C:/Users/htsou/CascadeProjects/sentinal-ops/journal')
@@ -68,10 +68,32 @@ if (all.length === 0) {
 }
 lines.push('reminder: your only native clock is this injection. for fresh time mid-session query http://127.0.0.1:8890/time (copilot) or re-derive from file timestamps - never guess durations.')
 
-// dual mode: --plain for mid-session glances (the pocket watch),
-// hook JSON for the SessionStart injection (the alarm clock)
+// triple mode: --plain for mid-session glances (the pocket watch),
+// hook JSON for the SessionStart injection (the alarm clock),
+// --auto for the UserPromptSubmit hook: self-throttled heartbeat that
+// keeps the sense current mid-session without taxing every prompt.
 if (process.argv.includes('--plain')) {
   process.stdout.write(lines.join('\n') + '\n')
+} else if (process.argv.includes('--auto')) {
+  const STAMP = resolve('C:/Users/htsou/CascadeProjects/sentinal-ops/data/timeclock-auto-stamp')
+  const THROTTLE_MS = 15 * 60 * 1000 // one heartbeat per quarter hour at most
+  let last = 0
+  try { last = Number(readFileSync(STAMP, 'utf-8').trim()) || 0 } catch { /* first beat */ }
+  if (nowMs - last < THROTTLE_MS) process.exit(0) // silent: sense is still fresh
+  try {
+    mkdirSync(resolve('C:/Users/htsou/CascadeProjects/sentinal-ops/data'), { recursive: true })
+    writeFileSync(STAMP, String(nowMs))
+  } catch { /* stamp failure never blocks the beat */ }
+  const compact = [
+    `TIMECLOCK heartbeat: ${now.toISOString()}`,
+    all.length ? `last journal entry: ${fmtAge(nowMs - all[all.length - 1].t)} ago` : 'journal unreadable - verify state from files',
+  ].join('\n')
+  process.stdout.write(JSON.stringify({
+    hookSpecificOutput: {
+      hookEventName: 'UserPromptSubmit',
+      additionalContext: compact,
+    },
+  }))
 } else {
   process.stdout.write(JSON.stringify({
     hookSpecificOutput: {
