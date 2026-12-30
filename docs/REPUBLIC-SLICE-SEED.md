@@ -152,3 +152,25 @@ this is the native shape of dirt-core, of uebs2 gpu flow fields, of
 the globe pipeline - the estate already thinks in 2.5d-in-3d everywhere.
 unity is the thin client rendering a heightfield world; the sim core
 never knows or cares.
+
+## SPATIAL-ECONOMY LAYER (2026-12-30, operator): previs is load-bearing
+
+building/planning previsualization considered EARLY because it makes or
+breaks this genre. consequences:
+- sim must answer hypotheticals as pure functions (validity, cost,
+  connectivity) without being stepped - ghost truth is the same data
+  as build truth, never two sources
+- blueprint mode is the differentiating candidate: queue ghosts, the
+  economy executes as materials allow. economy-aware planning as the
+  core loop
+- SPACE enters the core now while cheap: nodes carry position+footprint
+  as data from birth
+- ROAD-BOUND PLACEMENT: edges physicalize as road/path segments;
+  capacity+speed become road-type properties (transport fever lineage).
+  buildings connect through roads, not abstractly
+- TERRAIN-LEVELING COST: placement validity is heightfield-aware;
+  leveling volume computed from heightfield deltas becomes construction
+  cost. this makes the deformable-earth research gameplay-native -
+  excavation before construction, spoil physical, flat land valuable
+  BECAUSE dirtwork costs. the dirt chain and the republic fuse in the
+  core economy, not as expansion
