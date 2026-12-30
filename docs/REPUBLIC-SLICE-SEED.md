@@ -88,3 +88,33 @@ the estate answer is the usual one: do not build the game, build the
 slice that proves the architecture and let it earn expansion.
 grade-shooting canon: ambition ignorant-(a) scale, foundation
 experienced-(c).
+
+## Sim-first architecture law (added 2026-12-30, archaeology-derived)
+
+the flow-network sim core must run HEADLESS - plain C#, no Unity
+dependency, unit-testable in batchmode, instruments inside. presentation
+is a thin replaceable shell on top, never load-bearing. lean: pure
+dotnet testbed for the core (iteration speed on economy logic is the
+whole game early), unity becomes a thin client later.
+
+## The archaeology verdict (2026-12-30 estate excavation)
+
+three predecessors, one identical wall:
+- SettlementBuilder (godot, ~700 lines): era progression, population
+  unlocks, placement, camera, HUD - and a DATA-DRIVEN building catalogue
+  already (declarative instinct predated the doctrine). then stops:
+  zero economy sim, zero logistics, zero construction process
+- hydro-tycoon (three.js, ~620 lines): terrain + camera + placement UI.
+  same shape exactly
+- crane-sim: machine physics spike, different lane
+
+every one built presentation then hit the sim layer and died. the stall
+was not design failure - pre-toolchain (no unity/blender-cli) and
+pre-transport-doctrine. both gaps now closed. operator canon: skill
+level is a moving floor by nature; revisiting things is worth more in
+year two, not less. the layer that killed them is now the home turf.
+
+harvest notes: presentation-side approaches are reference-grade even
+where not code-portable (godot/js vs unity). the declarative-catalogue
+instinct is validated early - the slice's data-driven law is not new
+risk, it is a confirmed intuition.
