@@ -298,9 +298,9 @@
   "lane": "r-d",
   "cluster": "game-tooling",
   "state": "spike",
-  "maturity": 1,
-  "summary": "Remote-only GitHub repo (harrythebear18-lab/UeBs2-Pathing-Battle-AI-Mod, public) — Unreal Engine battle AI pathing mod. No local checkout; contents unverified. Discovered by sentinal-copilot estate scan 2026-12-05.",
-  "local_path": null,
+  "maturity": 2,
+  "summary": "BepInEx mod for Ultimate Epic Battle Simulator 2 (Unity mono game - NOT unreal, corrected). PROVEN WORKING: sorted dispersion/pathing in-game per operator. 6,300 lines c# across 13 files at D:/UEBS2Mod: priority search scheduling replacing round-robin, threat-weighted strategic targeting, adaptive gpu navgrid tuning, flow field manipulation, two-stage ai battle agent (qwen vl vision + qwen coder proposing flow-field ops in real time). mass-agent layer is estate-proven not aspirational - cornerstone of the republic-slice fusion (REPUBLIC-SLICE-SEED.md).",
+  "local_path": "D:/UEBS2Mod",
   "repos": {
    "dev": "UeBs2-Pathing-Battle-AI-Mod",
    "public": null,
@@ -313,7 +313,7 @@
   "releases": [],
   "priority": 3,
   "artifacts": [],
-  "next_gate": "Operator triage: adopt into game-tooling, archive, or link to an existing entity.",
+  "next_gate": "harvest for republic-slice fusion: flow-field/navgrid patterns and mass-agent scheduling transfer directly. registry corrected 2026-12-30 after physical excavation.",
   "doctrine_notes": [],
   "parent": null
  },
