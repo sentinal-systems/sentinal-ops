@@ -118,3 +118,37 @@ harvest notes: presentation-side approaches are reference-grade even
 where not code-portable (godot/js vs unity). the declarative-catalogue
 instinct is validated early - the slice's data-driven law is not new
 risk, it is a confirmed intuition.
+
+## THE FUSION (2026-12-30 late, operator): this was always one project
+
+operator verdict: the republic slice fuses with the uebs2-own-game spike
+(D:/UEBS2Mod - 6.3k lines, proven: priority search scheduling, threat-
+weighted targeting, gpu navgrid tuning, flow field manipulation,
+two-stage ai battle agent) PLUS transport fever/cities skylines
+transport-tycoon and city-building vibes.
+
+this matches PRE-EXISTING doctrine (lessons.jsonl midsim-economy-vibes,
+2025-12-21, operator-vision): world sim target texture = seafarer +
+stormworks + squad/arma mid-sim fidelity; persistent economy, CIVILIAN
+AND WAR economies running simultaneously; full logistics chains
+extraction->transport->manufacture->front. economy persistence implies
+continuous always-on world - orbit-pyramid streaming + entity tick-sim
+are prerequisites, not features.
+
+the unification: economy = flow networks of typed resources; crowds =
+flow fields of agents at scale. same shape. citizens are agents not
+statistics - thousands physically present, walking to the pit, crowding
+stations, and the same agents become armies when the war economy turns.
+one agent system carries both layers; flow fields underneath everything.
+
+## RUNTIME LAW (2026-12-30, operator): 3d-capable but 2.5d in 3d
+
+full 3d rendering, terrain elevation, free builder camera - but the
+interaction and navigation plane is the ground surface. agents live in
+x,z and sample y from terrain; no volumetric navigation exists in this
+game. the heightfield is the universal substrate: terrain, flow fields,
+crowd navigation and economy are all planar grids + height sampling.
+this is the native shape of dirt-core, of uebs2 gpu flow fields, of
+the globe pipeline - the estate already thinks in 2.5d-in-3d everywhere.
+unity is the thin client rendering a heightfield world; the sim core
+never knows or cares.
