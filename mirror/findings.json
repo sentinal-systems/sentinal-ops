@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:09:17.537Z",
+  "generated_at": "2026-12-31T16:56:59.719Z",
   "build": "21c7e32f9ad907196573df03b64e9fa878ced19d",
   "host": "HAZACER",
   "findings": [
@@ -8,16 +8,16 @@
       "signature": "c9d0aa976e8e963b",
       "summary": "8 entities diverge from atlas [4 atlas-stale, 1 remote-behind, 3 umbrella-churn] — worst: win11-lean(59%,atlas-stale: 16 indexed file(s) modified after the atlas scan — rescan at) sentinal-ops(12%,atlas-stale: 36 indexed file(s) modified after the atlas scan — rescan at) gameproject-scaffolder(8%,atlas-stale: 2 indexed file(s) modified after the atlas scan — rescan atl) beamng-earth(-5%,remote-behind: sentinal-systems/BeamNG.Earth default branch has commits the) sentinal-copilot(5%,atlas-stale: 10 indexed file(s) modified after the atlas scan — rescan at)",
       "first_seen": 1798729255649,
-      "last_seen": 1798733357382,
-      "seen_count": 4
+      "last_seen": 1798736219710,
+      "seen_count": 5
     },
     {
       "kind": "github-gaps",
       "signature": "4a8baac1fcb44dfc",
       "summary": "github: 2 unregistered repos, 30 undeclared-remote of 66",
       "first_seen": 1798430762548,
-      "last_seen": 1798733357382,
-      "seen_count": 62
+      "last_seen": 1798736219710,
+      "seen_count": 63
     },
     {
       "kind": "hw-disk-low",
@@ -40,8 +40,8 @@
       "signature": "a1e4393d13d87c3e",
       "summary": "ops: 1 violations, 7 queue items open, 33 findings",
       "first_seen": 1798222609229,
-      "last_seen": 1798733357382,
-      "seen_count": 131
+      "last_seen": 1798736219710,
+      "seen_count": 132
     },
     {
       "kind": "proposal-emit",
