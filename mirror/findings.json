@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-31T00:40:42.954Z",
+  "generated_at": "2026-12-31T01:11:23.742Z",
   "build": "21c7e32f9ad907196573df03b64e9fa878ced19d",
   "host": "HAZACER",
   "findings": [
     {
       "kind": "estate-drift",
       "signature": "c9d0aa976e8e963b",
-      "summary": "8 entities diverge from atlas [4 atlas-stale, 1 remote-behind, 3 umbrella-churn] — worst: win11-lean(37%,atlas-stale: 10 indexed file(s) modified after the atlas scan — rescan at) sentinal-ops(9%,atlas-stale: 31 indexed file(s) modified after the atlas scan — rescan at) gameproject-scaffolder(8%,atlas-stale: 2 indexed file(s) modified after the atlas scan — rescan atl) beamng-earth(-5%,remote-behind: sentinal-systems/BeamNG.Earth default branch has commits the) sentinal-copilot(5%,atlas-stale: 10 indexed file(s) modified after the atlas scan — rescan at)",
+      "summary": "8 entities diverge from atlas [4 atlas-stale, 1 remote-behind, 3 umbrella-churn] — worst: win11-lean(59%,atlas-stale: 16 indexed file(s) modified after the atlas scan — rescan at) sentinal-ops(12%,atlas-stale: 36 indexed file(s) modified after the atlas scan — rescan at) gameproject-scaffolder(8%,atlas-stale: 2 indexed file(s) modified after the atlas scan — rescan atl) beamng-earth(-5%,remote-behind: sentinal-systems/BeamNG.Earth default branch has commits the) sentinal-copilot(5%,atlas-stale: 10 indexed file(s) modified after the atlas scan — rescan at)",
       "first_seen": 1798578538187,
-      "last_seen": 1798677642945,
-      "seen_count": 26
+      "last_seen": 1798679483673,
+      "seen_count": 27
     },
     {
       "kind": "github-gaps",
       "signature": "4a8baac1fcb44dfc",
       "summary": "github: 2 unregistered repos, 30 undeclared-remote of 66",
       "first_seen": 1798430762548,
-      "last_seen": 1798677642945,
-      "seen_count": 52
+      "last_seen": 1798679483673,
+      "seen_count": 53
     },
     {
       "kind": "hw-disk-low",
@@ -40,8 +40,8 @@
       "signature": "a1e4393d13d87c3e",
       "summary": "ops: 1 violations, 7 queue items open, 33 findings",
       "first_seen": 1798222609229,
-      "last_seen": 1798677642945,
-      "seen_count": 121
+      "last_seen": 1798679483673,
+      "seen_count": 122
     },
     {
       "kind": "proposal-emit",
