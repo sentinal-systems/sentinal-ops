@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T06:08:39.379Z",
+  "generated_at": "2027-01-02T14:30:45.188Z",
   "build": "21c7e32f9ad907196573df03b64e9fa878ced19d",
   "host": "HAZACER",
   "findings": [
@@ -8,16 +8,16 @@
       "signature": "c9d0aa976e8e963b",
       "summary": "8 entities diverge from atlas [4 atlas-stale, 1 remote-behind, 3 umbrella-churn] — worst: win11-lean(96%,atlas-stale: 26 indexed file(s) modified after the atlas scan — rescan at) sentinal-ops(17%,atlas-stale: 46 indexed file(s) modified after the atlas scan — rescan at) gameproject-scaffolder(8%,atlas-stale: 2 indexed file(s) modified after the atlas scan — rescan atl) beamng-earth(-5%,remote-behind: sentinal-systems/BeamNG.Earth default branch has commits the) sentinal-copilot(5%,atlas-stale: 10 indexed file(s) modified after the atlas scan — rescan at)",
       "first_seen": 1798744151221,
-      "last_seen": 1798870119304,
-      "seen_count": 25
+      "last_seen": 1798900245041,
+      "seen_count": 26
     },
     {
       "kind": "github-gaps",
       "signature": "4a8baac1fcb44dfc",
       "summary": "github: 2 unregistered repos, 30 undeclared-remote of 66",
       "first_seen": 1798430762548,
-      "last_seen": 1798870119304,
-      "seen_count": 91
+      "last_seen": 1798900245041,
+      "seen_count": 92
     },
     {
       "kind": "hw-disk-low",
@@ -30,18 +30,18 @@
     {
       "kind": "hw-ram-crit",
       "signature": "81b5f3c841fd1e3d",
-      "summary": "ram at 96.3% (15.1/15.7gb) — machine-critical territory, lockup risk. top offender: Devin.exe",
+      "summary": "ram at 91.2% (14.3/15.7gb) — machine-critical territory, lockup risk. top offender: opera.exe",
       "first_seen": 1798065938222,
-      "last_seen": 1798577314474,
-      "seen_count": 13
+      "last_seen": 1798900245041,
+      "seen_count": 14
     },
     {
       "kind": "ops-digest",
       "signature": "a1e4393d13d87c3e",
       "summary": "ops: 1 violations, 7 queue items open, 33 findings",
       "first_seen": 1798222609229,
-      "last_seen": 1798870119304,
-      "seen_count": 160
+      "last_seen": 1798900245041,
+      "seen_count": 161
     },
     {
       "kind": "proposal-emit",
